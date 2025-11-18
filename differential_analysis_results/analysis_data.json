@@ -1,0 +1,1022 @@
+{
+  "resnet.conv1": {
+    "mean_abs_diff_mean": 1.8608401250839233,
+    "mean_abs_diff_std": 0.19228333064367514,
+    "max_abs_diff_mean": 32.73504280090332,
+    "max_abs_diff_std": 4.138922035829336,
+    "correlation_mean": 0.024145138737428806,
+    "correlation_std": 0.12381784217721502,
+    "relative_diff_mean": 1.4272890377044678,
+    "relative_diff_std": 0.10782706152810016,
+    "pct_significant_diff_mean": 69.79300362723215,
+    "pct_significant_diff_std": 2.0379966606081616,
+    "shape": [
+      1,
+      64,
+      112,
+      112
+    ],
+    "layer_type": "convolutional"
+  },
+  "resnet.bn1": {
+    "mean_abs_diff_mean": 0.2755740821361542,
+    "mean_abs_diff_std": 0.0270022606139942,
+    "max_abs_diff_mean": 3.9133895587921144,
+    "max_abs_diff_std": 0.4628252960531152,
+    "correlation_mean": 0.5632014606799592,
+    "correlation_std": 0.05811760481655528,
+    "relative_diff_mean": 0.7977703046798706,
+    "relative_diff_std": 0.06273423567088428,
+    "pct_significant_diff_mean": 17.281703404017858,
+    "pct_significant_diff_std": 2.9902940401378357,
+    "shape": [
+      1,
+      64,
+      112,
+      112
+    ],
+    "layer_type": "batch_norm"
+  },
+  "resnet.relu": {
+    "mean_abs_diff_mean": 0.18995624125003815,
+    "mean_abs_diff_std": 0.017363823913507912,
+    "max_abs_diff_mean": 3.486289520263672,
+    "max_abs_diff_std": 0.39953475573969394,
+    "correlation_mean": 0.46481413987123377,
+    "correlation_std": 0.06828925353815192,
+    "relative_diff_mean": 0.7360733795166016,
+    "relative_diff_std": 0.059567012478115654,
+    "pct_significant_diff_mean": 9.059689891581632,
+    "pct_significant_diff_std": 1.8706623795152382,
+    "shape": [
+      1,
+      64,
+      112,
+      112
+    ],
+    "layer_type": "activation"
+  },
+  "resnet.maxpool": {
+    "mean_abs_diff_mean": 0.22793816328048705,
+    "mean_abs_diff_std": 0.024123467093306226,
+    "max_abs_diff_mean": 3.2204033756256103,
+    "max_abs_diff_std": 0.42855005106286476,
+    "correlation_mean": 0.5425718847337503,
+    "correlation_std": 0.0743361245059005,
+    "relative_diff_mean": 0.5700188148021698,
+    "relative_diff_std": 0.06046350054651064,
+    "pct_significant_diff_mean": 13.00928730867347,
+    "pct_significant_diff_std": 2.4369328537422974,
+    "shape": [
+      1,
+      64,
+      56,
+      56
+    ],
+    "layer_type": "pooling"
+  },
+  "resnet.layer1.0.conv1": {
+    "mean_abs_diff_mean": 0.8906209588050842,
+    "mean_abs_diff_std": 0.11555570538645746,
+    "max_abs_diff_mean": 9.656046104431152,
+    "max_abs_diff_std": 1.1224102394386957,
+    "correlation_mean": 0.7660983529933086,
+    "correlation_std": 0.054250027021296436,
+    "relative_diff_mean": 0.5555887711048126,
+    "relative_diff_std": 0.06501264217349594,
+    "pct_significant_diff_mean": 59.039361447704074,
+    "pct_significant_diff_std": 4.543890320144606,
+    "shape": [
+      1,
+      64,
+      56,
+      56
+    ],
+    "layer_type": "convolutional"
+  },
+  "resnet.layer1.0.bn1": {
+    "mean_abs_diff_mean": 0.34479569911956787,
+    "mean_abs_diff_std": 0.04510388159628462,
+    "max_abs_diff_mean": 4.390117053985596,
+    "max_abs_diff_std": 0.6722071814667882,
+    "correlation_mean": 0.40497312638247357,
+    "correlation_std": 0.08369567874787812,
+    "relative_diff_mean": 1.0711173677444459,
+    "relative_diff_std": 0.09106014715269231,
+    "pct_significant_diff_mean": 22.26311383928571,
+    "pct_significant_diff_std": 4.400729123401427,
+    "shape": [
+      1,
+      64,
+      56,
+      56
+    ],
+    "layer_type": "batch_norm"
+  },
+  "resnet.layer1.0.relu": {
+    "mean_abs_diff_mean": 0.33839737296104433,
+    "mean_abs_diff_std": 0.02894239836683802,
+    "max_abs_diff_mean": 3.9255582332611083,
+    "max_abs_diff_std": 0.4074501604442528,
+    "correlation_mean": 0.39278821571949396,
+    "correlation_std": 0.07583062957128182,
+    "relative_diff_mean": 0.7459827923774719,
+    "relative_diff_std": 0.06322166708003141,
+    "pct_significant_diff_mean": 23.902742346938776,
+    "pct_significant_diff_std": 3.0051703650333015,
+    "shape": [
+      1,
+      64,
+      56,
+      56
+    ],
+    "layer_type": "activation"
+  },
+  "resnet.layer1.0.conv2": {
+    "mean_abs_diff_mean": 0.43472442150115964,
+    "mean_abs_diff_std": 0.05499545221410714,
+    "max_abs_diff_mean": 4.013951597213745,
+    "max_abs_diff_std": 0.5982453399987626,
+    "correlation_mean": 0.4977186177136258,
+    "correlation_std": 0.06707065627007444,
+    "relative_diff_mean": 0.9689491748809814,
+    "relative_diff_std": 0.07152870915253301,
+    "pct_significant_diff_mean": 32.640844228316325,
+    "pct_significant_diff_std": 5.198498702753065,
+    "shape": [
+      1,
+      64,
+      56,
+      56
+    ],
+    "layer_type": "convolutional"
+  },
+  "resnet.layer1.0.bn2": {
+    "mean_abs_diff_mean": 0.33456130027770997,
+    "mean_abs_diff_std": 0.03699651729841115,
+    "max_abs_diff_mean": 3.607419557571411,
+    "max_abs_diff_std": 0.36384601030602937,
+    "correlation_mean": 0.31210925474726253,
+    "correlation_std": 0.07441584224064099,
+    "relative_diff_mean": 1.134074308872223,
+    "relative_diff_std": 0.07560636885914833,
+    "pct_significant_diff_mean": 22.01219706632653,
+    "pct_significant_diff_std": 4.122673808588386,
+    "shape": [
+      1,
+      64,
+      56,
+      56
+    ],
+    "layer_type": "batch_norm"
+  },
+  "resnet.layer1.1.conv1": {
+    "mean_abs_diff_mean": 0.9067458033561706,
+    "mean_abs_diff_std": 0.08092645086741848,
+    "max_abs_diff_mean": 8.32820936203003,
+    "max_abs_diff_std": 0.9217012576132695,
+    "correlation_mean": 0.6434285027244846,
+    "correlation_std": 0.05409431420723093,
+    "relative_diff_mean": 0.7633836722373962,
+    "relative_diff_std": 0.05655431403713433,
+    "pct_significant_diff_mean": 62.34992825255102,
+    "pct_significant_diff_std": 2.9106206307935296,
+    "shape": [
+      1,
+      64,
+      56,
+      56
+    ],
+    "layer_type": "convolutional"
+  },
+  "resnet.layer1.1.bn1": {
+    "mean_abs_diff_mean": 0.34222735166549684,
+    "mean_abs_diff_std": 0.030558679830251435,
+    "max_abs_diff_mean": 3.1032081031799317,
+    "max_abs_diff_std": 0.35577239504162544,
+    "correlation_mean": 0.27670443780083676,
+    "correlation_std": 0.0774140288517248,
+    "relative_diff_mean": 1.1732919120788574,
+    "relative_diff_std": 0.06675801536580676,
+    "pct_significant_diff_mean": 23.059889190051017,
+    "pct_significant_diff_std": 3.4262782370305556,
+    "shape": [
+      1,
+      64,
+      56,
+      56
+    ],
+    "layer_type": "batch_norm"
+  },
+  "resnet.layer1.1.relu": {
+    "mean_abs_diff_mean": 0.4548700952529907,
+    "mean_abs_diff_std": 0.027721309384003755,
+    "max_abs_diff_mean": 5.69564058303833,
+    "max_abs_diff_std": 0.5315144850670157,
+    "correlation_mean": 0.2682008482978587,
+    "correlation_std": 0.04575456818884149,
+    "relative_diff_mean": 0.891477780342102,
+    "relative_diff_std": 0.04629978298537158,
+    "pct_significant_diff_mean": 34.92291135204081,
+    "pct_significant_diff_std": 2.333428629782023,
+    "shape": [
+      1,
+      64,
+      56,
+      56
+    ],
+    "layer_type": "activation"
+  },
+  "resnet.layer1.1.conv2": {
+    "mean_abs_diff_mean": 0.39911391735076907,
+    "mean_abs_diff_std": 0.05037197879588245,
+    "max_abs_diff_mean": 3.3707465648651125,
+    "max_abs_diff_std": 0.5516375370792743,
+    "correlation_mean": 0.3583474509775909,
+    "correlation_std": 0.0355564753811819,
+    "relative_diff_mean": 1.1464396619796753,
+    "relative_diff_std": 0.04849005065045218,
+    "pct_significant_diff_mean": 29.384028220663268,
+    "pct_significant_diff_std": 4.722801841846212,
+    "shape": [
+      1,
+      64,
+      56,
+      56
+    ],
+    "layer_type": "convolutional"
+  },
+  "resnet.layer1.1.bn2": {
+    "mean_abs_diff_mean": 0.4204967713356018,
+    "mean_abs_diff_std": 0.04152111910316508,
+    "max_abs_diff_mean": 5.727820682525635,
+    "max_abs_diff_std": 0.613363407980361,
+    "correlation_mean": 0.17356510214475812,
+    "correlation_std": 0.038027362630328194,
+    "relative_diff_mean": 1.2574725770950317,
+    "relative_diff_std": 0.04265569057465852,
+    "pct_significant_diff_mean": 30.021245216836736,
+    "pct_significant_diff_std": 4.160346305974703,
+    "shape": [
+      1,
+      64,
+      56,
+      56
+    ],
+    "layer_type": "batch_norm"
+  },
+  "resnet.layer2.0.conv1": {
+    "mean_abs_diff_mean": 1.1948125314712525,
+    "mean_abs_diff_std": 0.06872015405230644,
+    "max_abs_diff_mean": 10.764117088317871,
+    "max_abs_diff_std": 0.9766393741516498,
+    "correlation_mean": 0.31359575206231666,
+    "correlation_std": 0.03714497757549351,
+    "relative_diff_mean": 1.0717640972137452,
+    "relative_diff_std": 0.03074537155243484,
+    "pct_significant_diff_mean": 71.74772799744898,
+    "pct_significant_diff_std": 1.7610936035867326,
+    "shape": [
+      1,
+      128,
+      28,
+      28
+    ],
+    "layer_type": "convolutional"
+  },
+  "resnet.layer2.0.bn1": {
+    "mean_abs_diff_mean": 0.33495142340660095,
+    "mean_abs_diff_std": 0.019020893990751526,
+    "max_abs_diff_mean": 3.1811972427368165,
+    "max_abs_diff_std": 0.383099885727542,
+    "correlation_mean": 0.16242818352878502,
+    "correlation_std": 0.03432907743504702,
+    "relative_diff_mean": 1.2470029640197753,
+    "relative_diff_std": 0.033698262911591885,
+    "pct_significant_diff_mean": 22.533561862244895,
+    "pct_significant_diff_std": 2.342027355623249,
+    "shape": [
+      1,
+      128,
+      28,
+      28
+    ],
+    "layer_type": "batch_norm"
+  },
+  "resnet.layer2.0.relu": {
+    "mean_abs_diff_mean": 0.22024439990520478,
+    "mean_abs_diff_std": 0.012107860376282571,
+    "max_abs_diff_mean": 4.431999969482422,
+    "max_abs_diff_std": 0.5339615556209467,
+    "correlation_mean": 0.14808081534908676,
+    "correlation_std": 0.059236476246678674,
+    "relative_diff_mean": 1.2693074226379395,
+    "relative_diff_std": 0.062053392071010245,
+    "pct_significant_diff_mean": 13.599808673469388,
+    "pct_significant_diff_std": 1.367205097418656,
+    "shape": [
+      1,
+      128,
+      28,
+      28
+    ],
+    "layer_type": "activation"
+  },
+  "resnet.layer2.0.conv2": {
+    "mean_abs_diff_mean": 0.41320947408676145,
+    "mean_abs_diff_std": 0.024220234340710335,
+    "max_abs_diff_mean": 3.7519171047210693,
+    "max_abs_diff_std": 0.37656237472482895,
+    "correlation_mean": 0.48157662418058883,
+    "correlation_std": 0.05567473637614609,
+    "relative_diff_mean": 0.9285513281822204,
+    "relative_diff_std": 0.05010942665122493,
+    "pct_significant_diff_mean": 31.082828443877546,
+    "pct_significant_diff_std": 2.6238674222417093,
+    "shape": [
+      1,
+      128,
+      28,
+      28
+    ],
+    "layer_type": "convolutional"
+  },
+  "resnet.layer2.0.bn2": {
+    "mean_abs_diff_mean": 0.33504451751708986,
+    "mean_abs_diff_std": 0.018606132474825655,
+    "max_abs_diff_mean": 4.552057952880859,
+    "max_abs_diff_std": 0.6512824461152198,
+    "correlation_mean": 0.16245080525583347,
+    "correlation_std": 0.058096043308883745,
+    "relative_diff_mean": 1.280103120803833,
+    "relative_diff_std": 0.05050004610918705,
+    "pct_significant_diff_mean": 21.963807397959187,
+    "pct_significant_diff_std": 2.056314695170786,
+    "shape": [
+      1,
+      128,
+      28,
+      28
+    ],
+    "layer_type": "batch_norm"
+  },
+  "resnet.layer2.0.downsample.0": {
+    "mean_abs_diff_mean": 0.3263506293296814,
+    "mean_abs_diff_std": 0.023063872556510125,
+    "max_abs_diff_mean": 3.8677617168426512,
+    "max_abs_diff_std": 0.6281510356203087,
+    "correlation_mean": 0.5699116847401002,
+    "correlation_std": 0.04650262002806299,
+    "relative_diff_mean": 0.9036774635314941,
+    "relative_diff_std": 0.048078872143725616,
+    "pct_significant_diff_mean": 21.016701211734695,
+    "pct_significant_diff_std": 2.6073324872740633,
+    "shape": [
+      1,
+      128,
+      28,
+      28
+    ],
+    "layer_type": "other"
+  },
+  "resnet.layer2.0.downsample.1": {
+    "mean_abs_diff_mean": 0.22097235500812532,
+    "mean_abs_diff_std": 0.015520735183328364,
+    "max_abs_diff_mean": 3.350588083267212,
+    "max_abs_diff_std": 0.41840711280128157,
+    "correlation_mean": 0.1807024140821541,
+    "correlation_std": 0.0843684024948597,
+    "relative_diff_mean": 1.2048511266708375,
+    "relative_diff_std": 0.06341990453265389,
+    "pct_significant_diff_mean": 11.055006377551022,
+    "pct_significant_diff_std": 1.6164817119048152,
+    "shape": [
+      1,
+      128,
+      28,
+      28
+    ],
+    "layer_type": "other"
+  },
+  "resnet.layer2.1.conv1": {
+    "mean_abs_diff_mean": 0.7381069445610047,
+    "mean_abs_diff_std": 0.04334620353599006,
+    "max_abs_diff_mean": 6.275241756439209,
+    "max_abs_diff_std": 0.8652480025764739,
+    "correlation_mean": 0.4001471835299131,
+    "correlation_std": 0.03946194894477776,
+    "relative_diff_mean": 0.961963894367218,
+    "relative_diff_std": 0.037382910089895666,
+    "pct_significant_diff_mean": 55.90405771683673,
+    "pct_significant_diff_std": 2.5102280722738044,
+    "shape": [
+      1,
+      128,
+      28,
+      28
+    ],
+    "layer_type": "convolutional"
+  },
+  "resnet.layer2.1.bn1": {
+    "mean_abs_diff_mean": 0.3315939688682556,
+    "mean_abs_diff_std": 0.019294712857391996,
+    "max_abs_diff_mean": 3.1062170028686524,
+    "max_abs_diff_std": 0.2886221886188647,
+    "correlation_mean": 0.17583716365350666,
+    "correlation_std": 0.05456596729075363,
+    "relative_diff_mean": 1.0451068043708802,
+    "relative_diff_std": 0.040493305459663884,
+    "pct_significant_diff_mean": 21.931760204081634,
+    "pct_significant_diff_std": 2.444425804106559,
+    "shape": [
+      1,
+      128,
+      28,
+      28
+    ],
+    "layer_type": "batch_norm"
+  },
+  "resnet.layer2.1.relu": {
+    "mean_abs_diff_mean": 0.2306996476650238,
+    "mean_abs_diff_std": 0.013687191812774219,
+    "max_abs_diff_mean": 5.711569290161133,
+    "max_abs_diff_std": 0.958025536572366,
+    "correlation_mean": 0.14434380415917636,
+    "correlation_std": 0.05133815391612886,
+    "relative_diff_mean": 1.3228684902191161,
+    "relative_diff_std": 0.05775138898995686,
+    "pct_significant_diff_mean": 15.287308673469386,
+    "pct_significant_diff_std": 1.4318629101291027,
+    "shape": [
+      1,
+      128,
+      28,
+      28
+    ],
+    "layer_type": "activation"
+  },
+  "resnet.layer2.1.conv2": {
+    "mean_abs_diff_mean": 0.30093966841697695,
+    "mean_abs_diff_std": 0.0199047309111378,
+    "max_abs_diff_mean": 2.8090889167785646,
+    "max_abs_diff_std": 0.3553079623419073,
+    "correlation_mean": 0.31829366817034715,
+    "correlation_std": 0.05532311485445068,
+    "relative_diff_mean": 1.1364096069335938,
+    "relative_diff_std": 0.04599642671375032,
+    "pct_significant_diff_mean": 18.187539859693878,
+    "pct_significant_diff_std": 2.427486725668397,
+    "shape": [
+      1,
+      128,
+      28,
+      28
+    ],
+    "layer_type": "convolutional"
+  },
+  "resnet.layer2.1.bn2": {
+    "mean_abs_diff_mean": 0.287867271900177,
+    "mean_abs_diff_std": 0.017325641927592873,
+    "max_abs_diff_mean": 4.252217063903808,
+    "max_abs_diff_std": 0.4791088917976986,
+    "correlation_mean": 0.24720910046166827,
+    "correlation_std": 0.05368662879865733,
+    "relative_diff_mean": 1.0435568261146546,
+    "relative_diff_std": 0.04216748812501358,
+    "pct_significant_diff_mean": 16.776426977040817,
+    "pct_significant_diff_std": 1.7503112581531646,
+    "shape": [
+      1,
+      128,
+      28,
+      28
+    ],
+    "layer_type": "batch_norm"
+  },
+  "resnet.layer3.0.conv1": {
+    "mean_abs_diff_mean": 0.870126621723175,
+    "mean_abs_diff_std": 0.06501309917641578,
+    "max_abs_diff_mean": 8.28890537261963,
+    "max_abs_diff_std": 1.0493549532376765,
+    "correlation_mean": 0.35405423275947234,
+    "correlation_std": 0.0709383015006307,
+    "relative_diff_mean": 1.0172521543502808,
+    "relative_diff_std": 0.06349167528275379,
+    "pct_significant_diff_mean": 60.80285395408164,
+    "pct_significant_diff_std": 2.798506333577748,
+    "shape": [
+      1,
+      256,
+      14,
+      14
+    ],
+    "layer_type": "convolutional"
+  },
+  "resnet.layer3.0.bn1": {
+    "mean_abs_diff_mean": 0.32615053296089175,
+    "mean_abs_diff_std": 0.023652375931152304,
+    "max_abs_diff_mean": 3.299284658432007,
+    "max_abs_diff_std": 0.4909388848316524,
+    "correlation_mean": 0.22006567302568622,
+    "correlation_std": 0.08561706581208758,
+    "relative_diff_mean": 1.1295306396484375,
+    "relative_diff_std": 0.07343058137881166,
+    "pct_significant_diff_mean": 21.104113520408163,
+    "pct_significant_diff_std": 2.9336827302531017,
+    "shape": [
+      1,
+      256,
+      14,
+      14
+    ],
+    "layer_type": "batch_norm"
+  },
+  "resnet.layer3.0.relu": {
+    "mean_abs_diff_mean": 0.16396122872829438,
+    "mean_abs_diff_std": 0.016123316235923283,
+    "max_abs_diff_mean": 4.240780467987061,
+    "max_abs_diff_std": 0.5060055682787495,
+    "correlation_mean": 0.21919292963867387,
+    "correlation_std": 0.1014050761271425,
+    "relative_diff_mean": 1.240252742767334,
+    "relative_diff_std": 0.1067373565653398,
+    "pct_significant_diff_mean": 8.453045280612246,
+    "pct_significant_diff_std": 1.5111561176712733,
+    "shape": [
+      1,
+      256,
+      14,
+      14
+    ],
+    "layer_type": "activation"
+  },
+  "resnet.layer3.0.conv2": {
+    "mean_abs_diff_mean": 0.638205816745758,
+    "mean_abs_diff_std": 0.0606022190918352,
+    "max_abs_diff_mean": 6.585331420898438,
+    "max_abs_diff_std": 0.740757354994902,
+    "correlation_mean": 0.387120455728835,
+    "correlation_std": 0.09020458597073604,
+    "relative_diff_mean": 1.0434860515594482,
+    "relative_diff_std": 0.08558560250956948,
+    "pct_significant_diff_mean": 47.935108418367356,
+    "pct_significant_diff_std": 4.083529943021493,
+    "shape": [
+      1,
+      256,
+      14,
+      14
+    ],
+    "layer_type": "convolutional"
+  },
+  "resnet.layer3.0.bn2": {
+    "mean_abs_diff_mean": 0.33710199475288394,
+    "mean_abs_diff_std": 0.031839773032658995,
+    "max_abs_diff_mean": 4.087963514328003,
+    "max_abs_diff_std": 0.44880708915171846,
+    "correlation_mean": 0.27110462583943984,
+    "correlation_std": 0.1085880609401641,
+    "relative_diff_mean": 1.1841710209846497,
+    "relative_diff_std": 0.10026237849264989,
+    "pct_significant_diff_mean": 22.037228954081634,
+    "pct_significant_diff_std": 3.599682720776941,
+    "shape": [
+      1,
+      256,
+      14,
+      14
+    ],
+    "layer_type": "batch_norm"
+  },
+  "resnet.layer3.0.downsample.0": {
+    "mean_abs_diff_mean": 0.17099495828151703,
+    "mean_abs_diff_std": 0.010396876653793545,
+    "max_abs_diff_mean": 1.8639343976974487,
+    "max_abs_diff_std": 0.3767322043265399,
+    "correlation_mean": 0.3474042149979,
+    "correlation_std": 0.053383719686979234,
+    "relative_diff_mean": 1.1090828037261964,
+    "relative_diff_std": 0.05400712257650046,
+    "pct_significant_diff_mean": 3.92562181122449,
+    "pct_significant_diff_std": 0.7920367950678705,
+    "shape": [
+      1,
+      256,
+      14,
+      14
+    ],
+    "layer_type": "other"
+  },
+  "resnet.layer3.0.downsample.1": {
+    "mean_abs_diff_mean": 0.09803223341703415,
+    "mean_abs_diff_std": 0.006029680273784015,
+    "max_abs_diff_mean": 1.527589430809021,
+    "max_abs_diff_std": 0.24708638148753392,
+    "correlation_mean": 0.4807116248634532,
+    "correlation_std": 0.04827989374305359,
+    "relative_diff_mean": 0.9213864636421204,
+    "relative_diff_std": 0.049779430856274474,
+    "pct_significant_diff_mean": 0.9422831632653061,
+    "pct_significant_diff_std": 0.20891879730125915,
+    "shape": [
+      1,
+      256,
+      14,
+      14
+    ],
+    "layer_type": "other"
+  },
+  "resnet.layer3.1.conv1": {
+    "mean_abs_diff_mean": 0.9672081732749939,
+    "mean_abs_diff_std": 0.09613129485709218,
+    "max_abs_diff_mean": 8.564353523254395,
+    "max_abs_diff_std": 0.9993051592109258,
+    "correlation_mean": 0.5410979362793146,
+    "correlation_std": 0.08245883417852665,
+    "relative_diff_mean": 0.8511562299728394,
+    "relative_diff_std": 0.07731724167012942,
+    "pct_significant_diff_mean": 61.91541772959184,
+    "pct_significant_diff_std": 3.714354515080103,
+    "shape": [
+      1,
+      256,
+      14,
+      14
+    ],
+    "layer_type": "convolutional"
+  },
+  "resnet.layer3.1.bn1": {
+    "mean_abs_diff_mean": 0.2816029644012451,
+    "mean_abs_diff_std": 0.027206903881136193,
+    "max_abs_diff_mean": 2.9207629013061522,
+    "max_abs_diff_std": 0.34242657748860034,
+    "correlation_mean": 0.37725476285029425,
+    "correlation_std": 0.10692576832495328,
+    "relative_diff_mean": 0.8582099676132202,
+    "relative_diff_std": 0.07217602388964578,
+    "pct_significant_diff_mean": 16.439971301020407,
+    "pct_significant_diff_std": 3.1327237399739225,
+    "shape": [
+      1,
+      256,
+      14,
+      14
+    ],
+    "layer_type": "batch_norm"
+  },
+  "resnet.layer3.1.relu": {
+    "mean_abs_diff_mean": 0.1438571935892105,
+    "mean_abs_diff_std": 0.014705812238383126,
+    "max_abs_diff_mean": 4.876205615997314,
+    "max_abs_diff_std": 0.7947390150489984,
+    "correlation_mean": 0.25565279177395,
+    "correlation_std": 0.08868255602762898,
+    "relative_diff_mean": 1.2342542243003845,
+    "relative_diff_std": 0.09723684223165463,
+    "pct_significant_diff_mean": 7.894451530612245,
+    "pct_significant_diff_std": 1.1876026150118857,
+    "shape": [
+      1,
+      256,
+      14,
+      14
+    ],
+    "layer_type": "activation"
+  },
+  "resnet.layer3.1.conv2": {
+    "mean_abs_diff_mean": 0.5341879081726074,
+    "mean_abs_diff_std": 0.05911718252497924,
+    "max_abs_diff_mean": 5.842013339996338,
+    "max_abs_diff_std": 0.9549605986346741,
+    "correlation_mean": 0.44943566354620823,
+    "correlation_std": 0.13049771260652973,
+    "relative_diff_mean": 0.9501577687263488,
+    "relative_diff_std": 0.10632983409246151,
+    "pct_significant_diff_mean": 37.44905931122449,
+    "pct_significant_diff_std": 5.681761333789985,
+    "shape": [
+      1,
+      256,
+      14,
+      14
+    ],
+    "layer_type": "convolutional"
+  },
+  "resnet.layer3.1.bn2": {
+    "mean_abs_diff_mean": 0.255182346701622,
+    "mean_abs_diff_std": 0.026204841586618195,
+    "max_abs_diff_mean": 3.974421977996826,
+    "max_abs_diff_std": 0.5740038853592557,
+    "correlation_mean": 0.47665911199155986,
+    "correlation_std": 0.11350256401331237,
+    "relative_diff_mean": 0.8358832025527954,
+    "relative_diff_std": 0.08052045587553325,
+    "pct_significant_diff_mean": 14.394850127551022,
+    "pct_significant_diff_std": 2.435887973001146,
+    "shape": [
+      1,
+      256,
+      14,
+      14
+    ],
+    "layer_type": "batch_norm"
+  },
+  "resnet.layer4.0.conv1": {
+    "mean_abs_diff_mean": 0.8666507482528687,
+    "mean_abs_diff_std": 0.10590658171306562,
+    "max_abs_diff_mean": 9.809109935760498,
+    "max_abs_diff_std": 2.822033753121542,
+    "correlation_mean": 0.5106494516118775,
+    "correlation_std": 0.08247761701362769,
+    "relative_diff_mean": 0.779793381690979,
+    "relative_diff_std": 0.09015148004171236,
+    "pct_significant_diff_mean": 57.53571428571429,
+    "pct_significant_diff_std": 3.8533589765628538,
+    "shape": [
+      1,
+      512,
+      7,
+      7
+    ],
+    "layer_type": "convolutional"
+  },
+  "resnet.layer4.0.bn1": {
+    "mean_abs_diff_mean": 0.24614426255226135,
+    "mean_abs_diff_std": 0.02874280181699995,
+    "max_abs_diff_mean": 2.54112277507782,
+    "max_abs_diff_std": 0.4609547492937077,
+    "correlation_mean": 0.3647257491715446,
+    "correlation_std": 0.10617952916712732,
+    "relative_diff_mean": 0.7569827151298523,
+    "relative_diff_std": 0.09151119564389298,
+    "pct_significant_diff_mean": 12.471779336734693,
+    "pct_significant_diff_std": 3.1952944605586557,
+    "shape": [
+      1,
+      512,
+      7,
+      7
+    ],
+    "layer_type": "batch_norm"
+  },
+  "resnet.layer4.0.relu": {
+    "mean_abs_diff_mean": 0.09099210292100907,
+    "mean_abs_diff_std": 0.014916416592721988,
+    "max_abs_diff_mean": 4.955853519439697,
+    "max_abs_diff_std": 1.0952911411587882,
+    "correlation_mean": 0.21807226243114503,
+    "correlation_std": 0.0986691896093347,
+    "relative_diff_mean": 1.4767996215820312,
+    "relative_diff_std": 0.117055787845731,
+    "pct_significant_diff_mean": 5.481505102040817,
+    "pct_significant_diff_std": 0.9755738044874588,
+    "shape": [
+      1,
+      512,
+      7,
+      7
+    ],
+    "layer_type": "activation"
+  },
+  "resnet.layer4.0.conv2": {
+    "mean_abs_diff_mean": 0.5404560995101929,
+    "mean_abs_diff_std": 0.1284183236477469,
+    "max_abs_diff_mean": 4.94924563407898,
+    "max_abs_diff_std": 1.5478173865645204,
+    "correlation_mean": 0.5076466687433626,
+    "correlation_std": 0.11463057972320355,
+    "relative_diff_mean": 0.8218788146972656,
+    "relative_diff_std": 0.11307911867304427,
+    "pct_significant_diff_mean": 36.70982142857143,
+    "pct_significant_diff_std": 7.36075879349908,
+    "shape": [
+      1,
+      512,
+      7,
+      7
+    ],
+    "layer_type": "convolutional"
+  },
+  "resnet.layer4.0.bn2": {
+    "mean_abs_diff_mean": 0.3324377238750458,
+    "mean_abs_diff_std": 0.0753746712382241,
+    "max_abs_diff_mean": 3.40816143989563,
+    "max_abs_diff_std": 0.6807342565010337,
+    "correlation_mean": 0.39267274012133546,
+    "correlation_std": 0.13312655159600562,
+    "relative_diff_mean": 0.971112093925476,
+    "relative_diff_std": 0.12537517408656104,
+    "pct_significant_diff_mean": 21.606505102040813,
+    "pct_significant_diff_std": 6.879443574309772,
+    "shape": [
+      1,
+      512,
+      7,
+      7
+    ],
+    "layer_type": "batch_norm"
+  },
+  "resnet.layer4.0.downsample.0": {
+    "mean_abs_diff_mean": 0.20313082933425902,
+    "mean_abs_diff_std": 0.023361723453320327,
+    "max_abs_diff_mean": 2.5170804977416994,
+    "max_abs_diff_std": 0.45059941475438126,
+    "correlation_mean": 0.4107942318565926,
+    "correlation_std": 0.08694003264225661,
+    "relative_diff_mean": 0.9523687982559204,
+    "relative_diff_std": 0.09430419252629792,
+    "pct_significant_diff_mean": 7.464923469387755,
+    "pct_significant_diff_std": 2.3563160440820483,
+    "shape": [
+      1,
+      512,
+      7,
+      7
+    ],
+    "layer_type": "other"
+  },
+  "resnet.layer4.0.downsample.1": {
+    "mean_abs_diff_mean": 0.24934057474136354,
+    "mean_abs_diff_std": 0.02823410760030951,
+    "max_abs_diff_mean": 2.9679250049591066,
+    "max_abs_diff_std": 0.6742321303003339,
+    "correlation_mean": 0.2581948751911592,
+    "correlation_std": 0.10015151019988616,
+    "relative_diff_mean": 0.8554874801635742,
+    "relative_diff_std": 0.09073478107145376,
+    "pct_significant_diff_mean": 12.738042091836736,
+    "pct_significant_diff_std": 3.0524335003361474,
+    "shape": [
+      1,
+      512,
+      7,
+      7
+    ],
+    "layer_type": "other"
+  },
+  "resnet.layer4.1.conv1": {
+    "mean_abs_diff_mean": 1.183846309185028,
+    "mean_abs_diff_std": 0.2752460324316788,
+    "max_abs_diff_mean": 10.30339635848999,
+    "max_abs_diff_std": 3.3301981648659837,
+    "correlation_mean": 0.44381357530212134,
+    "correlation_std": 0.12947176685804307,
+    "relative_diff_mean": 0.7726441955566407,
+    "relative_diff_std": 0.10828346958538898,
+    "pct_significant_diff_mean": 63.03332270408164,
+    "pct_significant_diff_std": 5.089938886840287,
+    "shape": [
+      1,
+      512,
+      7,
+      7
+    ],
+    "layer_type": "convolutional"
+  },
+  "resnet.layer4.1.bn1": {
+    "mean_abs_diff_mean": 0.20959554433822633,
+    "mean_abs_diff_std": 0.04767362615743555,
+    "max_abs_diff_mean": 2.159941840171814,
+    "max_abs_diff_std": 0.3943810370857421,
+    "correlation_mean": 0.4513395118368021,
+    "correlation_std": 0.12808730599167173,
+    "relative_diff_mean": 0.7351279044151307,
+    "relative_diff_std": 0.10580589220620455,
+    "pct_significant_diff_mean": 9.909438775510205,
+    "pct_significant_diff_std": 5.440521550053877,
+    "shape": [
+      1,
+      512,
+      7,
+      7
+    ],
+    "layer_type": "batch_norm"
+  },
+  "resnet.layer4.1.relu": {
+    "mean_abs_diff_mean": 0.7478479027748108,
+    "mean_abs_diff_std": 0.24929591842596663,
+    "max_abs_diff_mean": 9.850077133178711,
+    "max_abs_diff_std": 2.3772540072690185,
+    "correlation_mean": 0.46917061836444274,
+    "correlation_std": 0.1818956397074457,
+    "relative_diff_mean": 1.0296979880332946,
+    "relative_diff_std": 0.1868554760965991,
+    "pct_significant_diff_mean": 37.18207908163266,
+    "pct_significant_diff_std": 6.746647526099666,
+    "shape": [
+      1,
+      512,
+      7,
+      7
+    ],
+    "layer_type": "activation"
+  },
+  "resnet.layer4.1.conv2": {
+    "mean_abs_diff_mean": 0.7981111836433411,
+    "mean_abs_diff_std": 0.25374466924229155,
+    "max_abs_diff_mean": 6.606284189224243,
+    "max_abs_diff_std": 1.7978295776753643,
+    "correlation_mean": 0.5366121729859641,
+    "correlation_std": 0.17154995622293817,
+    "relative_diff_mean": 1.0687611246109008,
+    "relative_diff_std": 0.18535909783502846,
+    "pct_significant_diff_mean": 45.12420280612245,
+    "pct_significant_diff_std": 9.419855867961019,
+    "shape": [
+      1,
+      512,
+      7,
+      7
+    ],
+    "layer_type": "convolutional"
+  },
+  "resnet.layer4.1.bn2": {
+    "mean_abs_diff_mean": 0.9985532259941101,
+    "mean_abs_diff_std": 0.3151227273217202,
+    "max_abs_diff_mean": 7.770803680419922,
+    "max_abs_diff_std": 2.028277135219536,
+    "correlation_mean": 0.5213428744006732,
+    "correlation_std": 0.17565046269722706,
+    "relative_diff_mean": 1.0120914959907532,
+    "relative_diff_std": 0.18801649586608848,
+    "pct_significant_diff_mean": 51.502232142857146,
+    "pct_significant_diff_std": 9.021019240935045,
+    "shape": [
+      1,
+      512,
+      7,
+      7
+    ],
+    "layer_type": "batch_norm"
+  },
+  "resnet.avgpool": {
+    "mean_abs_diff_mean": 0.44509567379951476,
+    "mean_abs_diff_std": 0.2847155657098461,
+    "max_abs_diff_mean": 1.6597100853919984,
+    "max_abs_diff_std": 1.0244688582541257,
+    "correlation_mean": 0.7512245298128333,
+    "correlation_std": 0.2169323298159525,
+    "relative_diff_mean": 0.5868494325876236,
+    "relative_diff_std": 0.28251363542041197,
+    "pct_significant_diff_mean": 28.5078125,
+    "pct_significant_diff_std": 18.60289625363313,
+    "shape": [
+      1,
+      512,
+      1,
+      1
+    ],
+    "layer_type": "pooling"
+  },
+  "resnet.fc.1": {
+    "mean_abs_diff_mean": 1.0227635872364045,
+    "mean_abs_diff_std": 0.7480136906448909,
+    "max_abs_diff_mean": 4.3525629806518555,
+    "max_abs_diff_std": 3.1032277653966225,
+    "correlation_mean": 0.9479902004072349,
+    "correlation_std": 0.05003684171772061,
+    "relative_diff_mean": 0.4923622691631317,
+    "relative_diff_std": 0.27761294040749634,
+    "pct_significant_diff_mean": 56.921875,
+    "pct_significant_diff_std": 28.344686709301225,
+    "shape": [
+      1,
+      512
+    ],
+    "layer_type": "fully_connected"
+  },
+  "resnet.fc.2": {
+    "mean_abs_diff_mean": 0.35575391113758087,
+    "mean_abs_diff_std": 0.246087851687443,
+    "max_abs_diff_mean": 4.24074047088623,
+    "max_abs_diff_std": 3.146046312752119,
+    "correlation_mean": 0.9177735993982676,
+    "correlation_std": 0.0804034620344519,
+    "relative_diff_mean": 0.5785115805268287,
+    "relative_diff_std": 0.31183439775100213,
+    "pct_significant_diff_mean": 18.0078125,
+    "pct_significant_diff_std": 7.370711809460807,
+    "shape": [
+      1,
+      512
+    ],
+    "layer_type": "fully_connected"
+  },
+  "resnet.fc.4": {
+    "mean_abs_diff_mean": 2.4669726347923278,
+    "mean_abs_diff_std": 1.7660660867064901,
+    "max_abs_diff_mean": 4.474508543014526,
+    "max_abs_diff_std": 3.1916421828405452,
+    "correlation_mean": 0.8988933941425895,
+    "correlation_std": 0.10888251860168856,
+    "relative_diff_mean": 0.6414733219146729,
+    "relative_diff_std": 0.361901902140872,
+    "pct_significant_diff_mean": 79.0,
+    "pct_significant_diff_std": 22.0,
+    "shape": [
+      1,
+      4
+    ],
+    "layer_type": "fully_connected"
+  }
+}

@@ -1,0 +1,3472 @@
+{
+  "resnet.avgpool": {
+    "layer_name": "resnet.avgpool",
+    "n_neurons": 512,
+    "stripe_neurons": [
+      {
+        "neuron_idx": 0,
+        "zebra_activation": 2.3228604793548584,
+        "zebroid_activation": 0.8053147196769714,
+        "horse_activation": 0.01697603426873684,
+        "correlation": 0.7141243038537121
+      },
+      {
+        "neuron_idx": 8,
+        "zebra_activation": 1.7697395086288452,
+        "zebroid_activation": 0.9437354803085327,
+        "horse_activation": 0.1569787561893463,
+        "correlation": 0.6203801978800227
+      },
+      {
+        "neuron_idx": 16,
+        "zebra_activation": 2.100980281829834,
+        "zebroid_activation": 1.0822285413742065,
+        "horse_activation": 0.2665039896965027,
+        "correlation": 0.5568054092114711
+      },
+      {
+        "neuron_idx": 19,
+        "zebra_activation": 2.081956624984741,
+        "zebroid_activation": 0.8633025884628296,
+        "horse_activation": 0.41721925139427185,
+        "correlation": 0.6082386987518371
+      },
+      {
+        "neuron_idx": 26,
+        "zebra_activation": 1.9556922912597656,
+        "zebroid_activation": 0.6958543062210083,
+        "horse_activation": 0.0036988630890846252,
+        "correlation": 0.7132490897780421
+      },
+      {
+        "neuron_idx": 27,
+        "zebra_activation": 1.8919092416763306,
+        "zebroid_activation": 0.9538148641586304,
+        "horse_activation": 1.4354774951934814,
+        "correlation": 0.6661647354788307
+      },
+      {
+        "neuron_idx": 35,
+        "zebra_activation": 2.122019052505493,
+        "zebroid_activation": 1.49913489818573,
+        "horse_activation": 0.04384521767497063,
+        "correlation": 0.8730805459575754
+      },
+      {
+        "neuron_idx": 36,
+        "zebra_activation": 2.053154468536377,
+        "zebroid_activation": 1.0944952964782715,
+        "horse_activation": 0.0011684487108141184,
+        "correlation": 0.8464492049644065
+      },
+      {
+        "neuron_idx": 37,
+        "zebra_activation": 2.78656005859375,
+        "zebroid_activation": 1.133953332901001,
+        "horse_activation": 0.001017539412714541,
+        "correlation": 0.7205346024323617
+      },
+      {
+        "neuron_idx": 38,
+        "zebra_activation": 0.366311639547348,
+        "zebroid_activation": 0.5352452993392944,
+        "horse_activation": 2.4269073009490967,
+        "correlation": 0.7220404077349917
+      },
+      {
+        "neuron_idx": 40,
+        "zebra_activation": 2.4119486808776855,
+        "zebroid_activation": 0.909741222858429,
+        "horse_activation": 0.0005781804211437702,
+        "correlation": 0.6101863571564652
+      },
+      {
+        "neuron_idx": 41,
+        "zebra_activation": 2.3654911518096924,
+        "zebroid_activation": 0.8278703689575195,
+        "horse_activation": 0.033800896257162094,
+        "correlation": 0.673721327005448
+      },
+      {
+        "neuron_idx": 42,
+        "zebra_activation": 2.3317959308624268,
+        "zebroid_activation": 0.8255122900009155,
+        "horse_activation": 0.42475253343582153,
+        "correlation": 0.5817488105828423
+      },
+      {
+        "neuron_idx": 43,
+        "zebra_activation": 2.1055305004119873,
+        "zebroid_activation": 0.565014660358429,
+        "horse_activation": 0.2970057725906372,
+        "correlation": 0.5532384571103331
+      },
+      {
+        "neuron_idx": 44,
+        "zebra_activation": 2.5541558265686035,
+        "zebroid_activation": 0.9601027369499207,
+        "horse_activation": 0.10196592658758163,
+        "correlation": 0.7010418096768102
+      },
+      {
+        "neuron_idx": 47,
+        "zebra_activation": 2.9099364280700684,
+        "zebroid_activation": 1.1116875410079956,
+        "horse_activation": 0.03157300874590874,
+        "correlation": 0.6414657091417199
+      },
+      {
+        "neuron_idx": 49,
+        "zebra_activation": 1.7147071361541748,
+        "zebroid_activation": 1.1340363025665283,
+        "horse_activation": 0.21826858818531036,
+        "correlation": 0.7098971570688051
+      },
+      {
+        "neuron_idx": 56,
+        "zebra_activation": 0.606265664100647,
+        "zebroid_activation": 0.3348919153213501,
+        "horse_activation": 1.1776336431503296,
+        "correlation": 0.6301603043246685
+      },
+      {
+        "neuron_idx": 67,
+        "zebra_activation": 2.3622255325317383,
+        "zebroid_activation": 1.1411151885986328,
+        "horse_activation": 0.3045111894607544,
+        "correlation": 0.582222902484397
+      },
+      {
+        "neuron_idx": 70,
+        "zebra_activation": 2.3973240852355957,
+        "zebroid_activation": 0.9500605463981628,
+        "horse_activation": 0.012694376520812511,
+        "correlation": 0.6768777967456329
+      },
+      {
+        "neuron_idx": 71,
+        "zebra_activation": 1.9696766138076782,
+        "zebroid_activation": 0.7579699158668518,
+        "horse_activation": 0.015894487500190735,
+        "correlation": 0.6418466738720076
+      },
+      {
+        "neuron_idx": 73,
+        "zebra_activation": 2.5877254009246826,
+        "zebroid_activation": 0.6753942370414734,
+        "horse_activation": 0.001237003831192851,
+        "correlation": 0.6157347662932477
+      },
+      {
+        "neuron_idx": 74,
+        "zebra_activation": 2.469550609588623,
+        "zebroid_activation": 0.9072513580322266,
+        "horse_activation": 0.025840800255537033,
+        "correlation": 0.6254976158691217
+      },
+      {
+        "neuron_idx": 76,
+        "zebra_activation": 2.6843292713165283,
+        "zebroid_activation": 0.8236708641052246,
+        "horse_activation": 0.02368978038430214,
+        "correlation": 0.6211856179889991
+      },
+      {
+        "neuron_idx": 78,
+        "zebra_activation": 1.7967808246612549,
+        "zebroid_activation": 0.7800222039222717,
+        "horse_activation": 0.0007263518054969609,
+        "correlation": 0.5438088054408631
+      },
+      {
+        "neuron_idx": 79,
+        "zebra_activation": 0.5161057114601135,
+        "zebroid_activation": 0.6783274412155151,
+        "horse_activation": 1.643255591392517,
+        "correlation": 0.8787277792959735
+      },
+      {
+        "neuron_idx": 80,
+        "zebra_activation": 1.7801815271377563,
+        "zebroid_activation": 0.5939282774925232,
+        "horse_activation": 0.5345174670219421,
+        "correlation": 0.5954893893755869
+      },
+      {
+        "neuron_idx": 82,
+        "zebra_activation": 0.3239479959011078,
+        "zebroid_activation": 0.3557141423225403,
+        "horse_activation": 0.012090419419109821,
+        "correlation": 0.8917371810568009
+      },
+      {
+        "neuron_idx": 85,
+        "zebra_activation": 2.4139583110809326,
+        "zebroid_activation": 0.8681579828262329,
+        "horse_activation": 0.010721638798713684,
+        "correlation": 0.6871376913693155
+      },
+      {
+        "neuron_idx": 86,
+        "zebra_activation": 2.557115077972412,
+        "zebroid_activation": 1.2375257015228271,
+        "horse_activation": 0.040188584476709366,
+        "correlation": 0.7201778080809332
+      },
+      {
+        "neuron_idx": 89,
+        "zebra_activation": 1.3037638664245605,
+        "zebroid_activation": 0.43188896775245667,
+        "horse_activation": 0.1484115868806839,
+        "correlation": 0.598093426971462
+      },
+      {
+        "neuron_idx": 90,
+        "zebra_activation": 2.3419463634490967,
+        "zebroid_activation": 0.7705289721488953,
+        "horse_activation": 0.025926679372787476,
+        "correlation": 0.7077635073462323
+      },
+      {
+        "neuron_idx": 93,
+        "zebra_activation": 2.6520566940307617,
+        "zebroid_activation": 1.4338880777359009,
+        "horse_activation": 0.004338669124990702,
+        "correlation": 0.738497430208641
+      },
+      {
+        "neuron_idx": 97,
+        "zebra_activation": 1.760657548904419,
+        "zebroid_activation": 0.838726818561554,
+        "horse_activation": 0.03988783061504364,
+        "correlation": 0.7739705019529293
+      },
+      {
+        "neuron_idx": 99,
+        "zebra_activation": 2.3436379432678223,
+        "zebroid_activation": 0.8354753255844116,
+        "horse_activation": 0.0,
+        "correlation": 0.7972232479000658
+      },
+      {
+        "neuron_idx": 100,
+        "zebra_activation": 2.825340747833252,
+        "zebroid_activation": 1.0289522409439087,
+        "horse_activation": 0.011675280518829823,
+        "correlation": 0.5890186899393332
+      },
+      {
+        "neuron_idx": 102,
+        "zebra_activation": 2.7455549240112305,
+        "zebroid_activation": 1.0755999088287354,
+        "horse_activation": 0.0030426171142607927,
+        "correlation": 0.6893959355357355
+      },
+      {
+        "neuron_idx": 104,
+        "zebra_activation": 2.6604199409484863,
+        "zebroid_activation": 1.438486099243164,
+        "horse_activation": 0.1813569962978363,
+        "correlation": 0.7444801437542741
+      },
+      {
+        "neuron_idx": 106,
+        "zebra_activation": 2.3618454933166504,
+        "zebroid_activation": 1.051978349685669,
+        "horse_activation": 0.006259301211684942,
+        "correlation": 0.7287820376451898
+      },
+      {
+        "neuron_idx": 107,
+        "zebra_activation": 1.1583114862442017,
+        "zebroid_activation": 0.7249186038970947,
+        "horse_activation": 0.34192410111427307,
+        "correlation": 0.7518329137854436
+      },
+      {
+        "neuron_idx": 108,
+        "zebra_activation": 2.6082072257995605,
+        "zebroid_activation": 0.8902902603149414,
+        "horse_activation": 0.08759702742099762,
+        "correlation": 0.5822256295828458
+      },
+      {
+        "neuron_idx": 109,
+        "zebra_activation": 2.423787832260132,
+        "zebroid_activation": 1.0094069242477417,
+        "horse_activation": 0.15681365132331848,
+        "correlation": 0.5534223105926901
+      },
+      {
+        "neuron_idx": 110,
+        "zebra_activation": 2.499924421310425,
+        "zebroid_activation": 1.0533639192581177,
+        "horse_activation": 0.08394782245159149,
+        "correlation": 0.6234353210660767
+      },
+      {
+        "neuron_idx": 111,
+        "zebra_activation": 1.066249966621399,
+        "zebroid_activation": 0.556654691696167,
+        "horse_activation": 1.2752907276153564,
+        "correlation": 0.7812261286010038
+      },
+      {
+        "neuron_idx": 112,
+        "zebra_activation": 1.4144243001937866,
+        "zebroid_activation": 0.4927253723144531,
+        "horse_activation": 0.12179490178823471,
+        "correlation": 0.720754886919983
+      },
+      {
+        "neuron_idx": 114,
+        "zebra_activation": 2.1704962253570557,
+        "zebroid_activation": 0.7758322358131409,
+        "horse_activation": 0.04241640120744705,
+        "correlation": 0.5534025589062047
+      },
+      {
+        "neuron_idx": 117,
+        "zebra_activation": 2.2715554237365723,
+        "zebroid_activation": 0.6886688470840454,
+        "horse_activation": 0.1050727590918541,
+        "correlation": 0.6483292002347543
+      },
+      {
+        "neuron_idx": 119,
+        "zebra_activation": 2.5977940559387207,
+        "zebroid_activation": 1.4351142644882202,
+        "horse_activation": 0.0005673925625160336,
+        "correlation": 0.8264624381252955
+      },
+      {
+        "neuron_idx": 120,
+        "zebra_activation": 3.0405044555664062,
+        "zebroid_activation": 1.1914050579071045,
+        "horse_activation": 0.07461309432983398,
+        "correlation": 0.7170439167871658
+      },
+      {
+        "neuron_idx": 125,
+        "zebra_activation": 1.6456186771392822,
+        "zebroid_activation": 0.5997004508972168,
+        "horse_activation": 1.3259496688842773,
+        "correlation": 0.5333727137596139
+      },
+      {
+        "neuron_idx": 126,
+        "zebra_activation": 0.3553907573223114,
+        "zebroid_activation": 0.4558294713497162,
+        "horse_activation": 3.0483338832855225,
+        "correlation": 0.7625733037857586
+      },
+      {
+        "neuron_idx": 127,
+        "zebra_activation": 1.3544496297836304,
+        "zebroid_activation": 0.6582943797111511,
+        "horse_activation": 0.07667015492916107,
+        "correlation": 0.7775828584280899
+      },
+      {
+        "neuron_idx": 133,
+        "zebra_activation": 2.3372669219970703,
+        "zebroid_activation": 0.8789180517196655,
+        "horse_activation": 0.35850104689598083,
+        "correlation": 0.6004229379208845
+      },
+      {
+        "neuron_idx": 134,
+        "zebra_activation": 2.83266019821167,
+        "zebroid_activation": 1.0473660230636597,
+        "horse_activation": 0.002831433666869998,
+        "correlation": 0.8037842171433818
+      },
+      {
+        "neuron_idx": 135,
+        "zebra_activation": 2.8536376953125,
+        "zebroid_activation": 1.0055267810821533,
+        "horse_activation": 0.053932398557662964,
+        "correlation": 0.731864941434038
+      },
+      {
+        "neuron_idx": 138,
+        "zebra_activation": 2.111865520477295,
+        "zebroid_activation": 1.2432701587677002,
+        "horse_activation": 0.0448504239320755,
+        "correlation": 0.8024897507656495
+      },
+      {
+        "neuron_idx": 145,
+        "zebra_activation": 2.223078727722168,
+        "zebroid_activation": 0.8450290560722351,
+        "horse_activation": 0.0028855116106569767,
+        "correlation": 0.7366338079261181
+      },
+      {
+        "neuron_idx": 146,
+        "zebra_activation": 0.5299028754234314,
+        "zebroid_activation": 0.5390478372573853,
+        "horse_activation": 0.004627232439815998,
+        "correlation": 0.7933740917789143
+      },
+      {
+        "neuron_idx": 147,
+        "zebra_activation": 2.3209071159362793,
+        "zebroid_activation": 0.6712048649787903,
+        "horse_activation": 0.04091325029730797,
+        "correlation": 0.5883145029710646
+      },
+      {
+        "neuron_idx": 151,
+        "zebra_activation": 1.3379267454147339,
+        "zebroid_activation": 1.2390486001968384,
+        "horse_activation": 0.051922835409641266,
+        "correlation": 0.5097838457737969
+      },
+      {
+        "neuron_idx": 155,
+        "zebra_activation": 2.7739696502685547,
+        "zebroid_activation": 1.371260404586792,
+        "horse_activation": 0.0019542030058801174,
+        "correlation": 0.6602581305526072
+      },
+      {
+        "neuron_idx": 156,
+        "zebra_activation": 2.256901264190674,
+        "zebroid_activation": 0.9025442004203796,
+        "horse_activation": 0.011226492002606392,
+        "correlation": 0.7788792291916531
+      },
+      {
+        "neuron_idx": 157,
+        "zebra_activation": 3.0060460567474365,
+        "zebroid_activation": 1.2578922510147095,
+        "horse_activation": 0.05747945234179497,
+        "correlation": 0.856628659027405
+      },
+      {
+        "neuron_idx": 169,
+        "zebra_activation": 0.5398672223091125,
+        "zebroid_activation": 0.6948846578598022,
+        "horse_activation": 2.718413829803467,
+        "correlation": 0.6929187939804355
+      },
+      {
+        "neuron_idx": 179,
+        "zebra_activation": 2.153991222381592,
+        "zebroid_activation": 1.1960192918777466,
+        "horse_activation": 0.1933535933494568,
+        "correlation": 0.6531059997648503
+      },
+      {
+        "neuron_idx": 182,
+        "zebra_activation": 0.6665230393409729,
+        "zebroid_activation": 0.9084348678588867,
+        "horse_activation": 3.0057787895202637,
+        "correlation": 0.7571374086464884
+      },
+      {
+        "neuron_idx": 183,
+        "zebra_activation": 2.1723520755767822,
+        "zebroid_activation": 0.8967021107673645,
+        "horse_activation": 0.0029693692922592163,
+        "correlation": 0.5965993487174277
+      },
+      {
+        "neuron_idx": 184,
+        "zebra_activation": 1.4118702411651611,
+        "zebroid_activation": 0.6451090574264526,
+        "horse_activation": 0.0005120545974932611,
+        "correlation": 0.6316824138201501
+      },
+      {
+        "neuron_idx": 189,
+        "zebra_activation": 2.60575270652771,
+        "zebroid_activation": 0.9203051328659058,
+        "horse_activation": 0.004659685306251049,
+        "correlation": 0.6358154086774715
+      },
+      {
+        "neuron_idx": 191,
+        "zebra_activation": 2.234835386276245,
+        "zebroid_activation": 1.0572483539581299,
+        "horse_activation": 0.03820754215121269,
+        "correlation": 0.7612470063773425
+      },
+      {
+        "neuron_idx": 194,
+        "zebra_activation": 1.9984642267227173,
+        "zebroid_activation": 0.772432267665863,
+        "horse_activation": 0.17876121401786804,
+        "correlation": 0.6419226851458564
+      },
+      {
+        "neuron_idx": 196,
+        "zebra_activation": 2.428579092025757,
+        "zebroid_activation": 1.217340111732483,
+        "horse_activation": 0.0004126576823182404,
+        "correlation": 0.8454843737463902
+      },
+      {
+        "neuron_idx": 198,
+        "zebra_activation": 2.429701566696167,
+        "zebroid_activation": 1.2143280506134033,
+        "horse_activation": 0.0060566626489162445,
+        "correlation": 0.8606303465948181
+      },
+      {
+        "neuron_idx": 199,
+        "zebra_activation": 2.049182176589966,
+        "zebroid_activation": 0.9146384000778198,
+        "horse_activation": 0.5108606219291687,
+        "correlation": 0.6210342040471502
+      },
+      {
+        "neuron_idx": 200,
+        "zebra_activation": 2.09417462348938,
+        "zebroid_activation": 0.8048402667045593,
+        "horse_activation": 0.0038891322910785675,
+        "correlation": 0.5650338592000811
+      },
+      {
+        "neuron_idx": 204,
+        "zebra_activation": 0.9298985600471497,
+        "zebroid_activation": 0.46430301666259766,
+        "horse_activation": 0.07860349118709564,
+        "correlation": 0.7377590161349986
+      },
+      {
+        "neuron_idx": 220,
+        "zebra_activation": 1.4133431911468506,
+        "zebroid_activation": 0.4764630198478699,
+        "horse_activation": 0.1883629858493805,
+        "correlation": 0.5583718849590447
+      },
+      {
+        "neuron_idx": 223,
+        "zebra_activation": 2.520479679107666,
+        "zebroid_activation": 0.8758109211921692,
+        "horse_activation": 0.2607437074184418,
+        "correlation": 0.609958768205757
+      },
+      {
+        "neuron_idx": 225,
+        "zebra_activation": 2.195111036300659,
+        "zebroid_activation": 1.1044952869415283,
+        "horse_activation": 0.0,
+        "correlation": 0.5870093095291644
+      },
+      {
+        "neuron_idx": 228,
+        "zebra_activation": 0.4467863440513611,
+        "zebroid_activation": 0.7827463746070862,
+        "horse_activation": 2.98439884185791,
+        "correlation": 0.9297592793707714
+      },
+      {
+        "neuron_idx": 230,
+        "zebra_activation": 1.7411458492279053,
+        "zebroid_activation": 0.8035217523574829,
+        "horse_activation": 0.3882627487182617,
+        "correlation": 0.6991399218576698
+      },
+      {
+        "neuron_idx": 232,
+        "zebra_activation": 2.391174793243408,
+        "zebroid_activation": 1.225705862045288,
+        "horse_activation": 0.0006599958869628608,
+        "correlation": 0.7007605331207368
+      },
+      {
+        "neuron_idx": 233,
+        "zebra_activation": 2.8685803413391113,
+        "zebroid_activation": 0.9990383386611938,
+        "horse_activation": 0.16174516081809998,
+        "correlation": 0.6190256458660766
+      },
+      {
+        "neuron_idx": 234,
+        "zebra_activation": 2.030639410018921,
+        "zebroid_activation": 0.8834966421127319,
+        "horse_activation": 0.005473555065691471,
+        "correlation": 0.8797252137040467
+      },
+      {
+        "neuron_idx": 235,
+        "zebra_activation": 2.3509278297424316,
+        "zebroid_activation": 0.959683895111084,
+        "horse_activation": 0.12533290684223175,
+        "correlation": 0.7248009320513135
+      },
+      {
+        "neuron_idx": 239,
+        "zebra_activation": 2.7653918266296387,
+        "zebroid_activation": 1.2267491817474365,
+        "horse_activation": 0.1429685652256012,
+        "correlation": 0.6302627106465655
+      },
+      {
+        "neuron_idx": 241,
+        "zebra_activation": 2.3184008598327637,
+        "zebroid_activation": 0.9773062467575073,
+        "horse_activation": 0.003336516674607992,
+        "correlation": 0.6581480979688201
+      },
+      {
+        "neuron_idx": 242,
+        "zebra_activation": 2.3105814456939697,
+        "zebroid_activation": 0.5978809595108032,
+        "horse_activation": 0.027439553290605545,
+        "correlation": 0.5984292965500347
+      },
+      {
+        "neuron_idx": 243,
+        "zebra_activation": 2.355673313140869,
+        "zebroid_activation": 0.6563576459884644,
+        "horse_activation": 0.004219726659357548,
+        "correlation": 0.5307319171967065
+      },
+      {
+        "neuron_idx": 244,
+        "zebra_activation": 2.780454158782959,
+        "zebroid_activation": 1.194748044013977,
+        "horse_activation": 0.038829728960990906,
+        "correlation": 0.7766899151625966
+      },
+      {
+        "neuron_idx": 245,
+        "zebra_activation": 2.8604378700256348,
+        "zebroid_activation": 1.20052170753479,
+        "horse_activation": 0.0,
+        "correlation": 0.7413020034581175
+      },
+      {
+        "neuron_idx": 246,
+        "zebra_activation": 2.743194103240967,
+        "zebroid_activation": 1.1620172262191772,
+        "horse_activation": 0.10374157130718231,
+        "correlation": 0.6396269490997236
+      },
+      {
+        "neuron_idx": 249,
+        "zebra_activation": 1.35243558883667,
+        "zebroid_activation": 0.6690607666969299,
+        "horse_activation": 0.016103185713291168,
+        "correlation": 0.7139596624459211
+      },
+      {
+        "neuron_idx": 251,
+        "zebra_activation": 2.5034940242767334,
+        "zebroid_activation": 0.9409699440002441,
+        "horse_activation": 0.027878817170858383,
+        "correlation": 0.5778673053221837
+      },
+      {
+        "neuron_idx": 252,
+        "zebra_activation": 1.8782007694244385,
+        "zebroid_activation": 0.8736383318901062,
+        "horse_activation": 0.022049853578209877,
+        "correlation": 0.5214967437562325
+      },
+      {
+        "neuron_idx": 253,
+        "zebra_activation": 2.2978644371032715,
+        "zebroid_activation": 1.2991464138031006,
+        "horse_activation": 1.091282844543457,
+        "correlation": 0.6983625812188925
+      },
+      {
+        "neuron_idx": 257,
+        "zebra_activation": 1.3865880966186523,
+        "zebroid_activation": 0.35435205698013306,
+        "horse_activation": 0.20601825416088104,
+        "correlation": 0.6090924281780541
+      },
+      {
+        "neuron_idx": 260,
+        "zebra_activation": 1.961308240890503,
+        "zebroid_activation": 0.5955784320831299,
+        "horse_activation": 0.0014550996711477637,
+        "correlation": 0.5856731426692372
+      },
+      {
+        "neuron_idx": 268,
+        "zebra_activation": 2.4544854164123535,
+        "zebroid_activation": 0.915477454662323,
+        "horse_activation": 0.000474780477816239,
+        "correlation": 0.705498242441001
+      },
+      {
+        "neuron_idx": 269,
+        "zebra_activation": 2.1991536617279053,
+        "zebroid_activation": 1.341933012008667,
+        "horse_activation": 0.033797942101955414,
+        "correlation": 0.7489033210065985
+      },
+      {
+        "neuron_idx": 275,
+        "zebra_activation": 2.41517972946167,
+        "zebroid_activation": 0.992560088634491,
+        "horse_activation": 0.18311668932437897,
+        "correlation": 0.6122555703598873
+      },
+      {
+        "neuron_idx": 276,
+        "zebra_activation": 2.3592281341552734,
+        "zebroid_activation": 1.0382444858551025,
+        "horse_activation": 0.003587328363209963,
+        "correlation": 0.8058209519939038
+      },
+      {
+        "neuron_idx": 282,
+        "zebra_activation": 2.467282295227051,
+        "zebroid_activation": 1.110213041305542,
+        "horse_activation": 0.012470846995711327,
+        "correlation": 0.594458603553735
+      },
+      {
+        "neuron_idx": 287,
+        "zebra_activation": 2.2679636478424072,
+        "zebroid_activation": 0.8970485925674438,
+        "horse_activation": 0.012281862087547779,
+        "correlation": 0.710349067198092
+      },
+      {
+        "neuron_idx": 290,
+        "zebra_activation": 1.8642809391021729,
+        "zebroid_activation": 0.616927981376648,
+        "horse_activation": 0.007255483418703079,
+        "correlation": 0.6142780541323687
+      },
+      {
+        "neuron_idx": 293,
+        "zebra_activation": 2.688140869140625,
+        "zebroid_activation": 1.1771928071975708,
+        "horse_activation": 0.0007720799185335636,
+        "correlation": 0.7350499338011168
+      },
+      {
+        "neuron_idx": 296,
+        "zebra_activation": 2.5556588172912598,
+        "zebroid_activation": 1.216737985610962,
+        "horse_activation": 0.01750163361430168,
+        "correlation": 0.7087740470587249
+      },
+      {
+        "neuron_idx": 300,
+        "zebra_activation": 2.400895595550537,
+        "zebroid_activation": 1.0420291423797607,
+        "horse_activation": 0.06589604914188385,
+        "correlation": 0.6987079441208028
+      },
+      {
+        "neuron_idx": 301,
+        "zebra_activation": 2.732269048690796,
+        "zebroid_activation": 1.5361865758895874,
+        "horse_activation": 0.013179915025830269,
+        "correlation": 0.8286029900002386
+      },
+      {
+        "neuron_idx": 302,
+        "zebra_activation": 2.12640380859375,
+        "zebroid_activation": 0.8608129620552063,
+        "horse_activation": 0.0001537036441732198,
+        "correlation": 0.6844647885619866
+      },
+      {
+        "neuron_idx": 304,
+        "zebra_activation": 2.959669589996338,
+        "zebroid_activation": 1.373684287071228,
+        "horse_activation": 0.2733401656150818,
+        "correlation": 0.7427603080517967
+      },
+      {
+        "neuron_idx": 308,
+        "zebra_activation": 1.6886249780654907,
+        "zebroid_activation": 0.8204087018966675,
+        "horse_activation": 0.08802561461925507,
+        "correlation": 0.6029676561462592
+      },
+      {
+        "neuron_idx": 309,
+        "zebra_activation": 1.5991246700286865,
+        "zebroid_activation": 0.9854273796081543,
+        "horse_activation": 0.4074581265449524,
+        "correlation": 0.7709026305670896
+      },
+      {
+        "neuron_idx": 312,
+        "zebra_activation": 2.7495224475860596,
+        "zebroid_activation": 1.2294604778289795,
+        "horse_activation": 0.04777171090245247,
+        "correlation": 0.5998847493463253
+      },
+      {
+        "neuron_idx": 313,
+        "zebra_activation": 2.07542085647583,
+        "zebroid_activation": 1.3010401725769043,
+        "horse_activation": 0.007595129311084747,
+        "correlation": 0.7878201557604884
+      },
+      {
+        "neuron_idx": 314,
+        "zebra_activation": 2.0309150218963623,
+        "zebroid_activation": 0.5270823836326599,
+        "horse_activation": 0.0011497510131448507,
+        "correlation": 0.6506068412901944
+      },
+      {
+        "neuron_idx": 320,
+        "zebra_activation": 2.5813257694244385,
+        "zebroid_activation": 1.3369090557098389,
+        "horse_activation": 0.10642381757497787,
+        "correlation": 0.7129154694453419
+      },
+      {
+        "neuron_idx": 323,
+        "zebra_activation": 0.6202150583267212,
+        "zebroid_activation": 0.8084311485290527,
+        "horse_activation": 0.28056424856185913,
+        "correlation": 0.5124636190992485
+      },
+      {
+        "neuron_idx": 325,
+        "zebra_activation": 2.497257709503174,
+        "zebroid_activation": 1.1545050144195557,
+        "horse_activation": 0.21552495658397675,
+        "correlation": 0.6776402191731157
+      },
+      {
+        "neuron_idx": 326,
+        "zebra_activation": 2.132999897003174,
+        "zebroid_activation": 1.3128963708877563,
+        "horse_activation": 0.9274970889091492,
+        "correlation": 0.6616416703026745
+      },
+      {
+        "neuron_idx": 330,
+        "zebra_activation": 2.518739700317383,
+        "zebroid_activation": 1.1179105043411255,
+        "horse_activation": 0.15432485938072205,
+        "correlation": 0.6549894077630078
+      },
+      {
+        "neuron_idx": 332,
+        "zebra_activation": 2.5146515369415283,
+        "zebroid_activation": 1.3810315132141113,
+        "horse_activation": 0.5523208379745483,
+        "correlation": 0.6025765979280227
+      },
+      {
+        "neuron_idx": 337,
+        "zebra_activation": 2.464218854904175,
+        "zebroid_activation": 0.6379029750823975,
+        "horse_activation": 0.0006199554773047566,
+        "correlation": 0.6105644095219487
+      },
+      {
+        "neuron_idx": 341,
+        "zebra_activation": 2.562791347503662,
+        "zebroid_activation": 0.9417559504508972,
+        "horse_activation": 0.014346009120345116,
+        "correlation": 0.7321185534204048
+      },
+      {
+        "neuron_idx": 342,
+        "zebra_activation": 2.3674187660217285,
+        "zebroid_activation": 1.0159542560577393,
+        "horse_activation": 0.0019553652964532375,
+        "correlation": 0.5762416741478135
+      },
+      {
+        "neuron_idx": 343,
+        "zebra_activation": 2.795940399169922,
+        "zebroid_activation": 0.8280717134475708,
+        "horse_activation": 0.26760849356651306,
+        "correlation": 0.5627701119909786
+      },
+      {
+        "neuron_idx": 356,
+        "zebra_activation": 2.3747763633728027,
+        "zebroid_activation": 0.7858924269676208,
+        "horse_activation": 0.04281524941325188,
+        "correlation": 0.5863932606879709
+      },
+      {
+        "neuron_idx": 357,
+        "zebra_activation": 2.563758373260498,
+        "zebroid_activation": 1.202345609664917,
+        "horse_activation": 0.4944727420806885,
+        "correlation": 0.7246179540712209
+      },
+      {
+        "neuron_idx": 362,
+        "zebra_activation": 1.1883982419967651,
+        "zebroid_activation": 0.48037490248680115,
+        "horse_activation": 0.4435637891292572,
+        "correlation": 0.5682082462575748
+      },
+      {
+        "neuron_idx": 364,
+        "zebra_activation": 2.4222512245178223,
+        "zebroid_activation": 1.36045503616333,
+        "horse_activation": 0.0992450937628746,
+        "correlation": 0.9240320360976918
+      },
+      {
+        "neuron_idx": 365,
+        "zebra_activation": 1.7049270868301392,
+        "zebroid_activation": 0.5999695062637329,
+        "horse_activation": 0.005091615486890078,
+        "correlation": 0.7149726897642411
+      },
+      {
+        "neuron_idx": 371,
+        "zebra_activation": 2.6485610008239746,
+        "zebroid_activation": 1.4333677291870117,
+        "horse_activation": 0.0,
+        "correlation": 0.7357177756623424
+      },
+      {
+        "neuron_idx": 372,
+        "zebra_activation": 0.34468892216682434,
+        "zebroid_activation": 0.6814790964126587,
+        "horse_activation": 2.375058650970459,
+        "correlation": 0.8984113937578325
+      },
+      {
+        "neuron_idx": 373,
+        "zebra_activation": 1.8357274532318115,
+        "zebroid_activation": 0.5579110383987427,
+        "horse_activation": 0.011295872740447521,
+        "correlation": 0.7096280165304448
+      },
+      {
+        "neuron_idx": 375,
+        "zebra_activation": 2.260760545730591,
+        "zebroid_activation": 0.7817074656486511,
+        "horse_activation": 0.8173694610595703,
+        "correlation": 0.6122543534879759
+      },
+      {
+        "neuron_idx": 379,
+        "zebra_activation": 1.7796916961669922,
+        "zebroid_activation": 0.7441906929016113,
+        "horse_activation": 1.0875718593597412,
+        "correlation": 0.6176251907813417
+      },
+      {
+        "neuron_idx": 381,
+        "zebra_activation": 2.7094597816467285,
+        "zebroid_activation": 0.8993144035339355,
+        "horse_activation": 0.059689830988645554,
+        "correlation": 0.5634476196666588
+      },
+      {
+        "neuron_idx": 382,
+        "zebra_activation": 2.6265439987182617,
+        "zebroid_activation": 0.902604877948761,
+        "horse_activation": 0.07835914194583893,
+        "correlation": 0.5913416980709939
+      },
+      {
+        "neuron_idx": 392,
+        "zebra_activation": 1.6956716775894165,
+        "zebroid_activation": 0.7464879751205444,
+        "horse_activation": 0.022125480696558952,
+        "correlation": 0.887911042157311
+      },
+      {
+        "neuron_idx": 393,
+        "zebra_activation": 2.1321964263916016,
+        "zebroid_activation": 0.9802532196044922,
+        "horse_activation": 1.0646101236343384,
+        "correlation": 0.5388695767829783
+      },
+      {
+        "neuron_idx": 398,
+        "zebra_activation": 1.8634250164031982,
+        "zebroid_activation": 1.0762207508087158,
+        "horse_activation": 0.7812320590019226,
+        "correlation": 0.5217134114665063
+      },
+      {
+        "neuron_idx": 401,
+        "zebra_activation": 1.9598219394683838,
+        "zebroid_activation": 0.7300890684127808,
+        "horse_activation": 0.012113385833799839,
+        "correlation": 0.7632053102277518
+      },
+      {
+        "neuron_idx": 406,
+        "zebra_activation": 2.66644024848938,
+        "zebroid_activation": 0.9691123962402344,
+        "horse_activation": 0.022532520815730095,
+        "correlation": 0.5933841142568246
+      },
+      {
+        "neuron_idx": 407,
+        "zebra_activation": 1.2860583066940308,
+        "zebroid_activation": 0.7424612045288086,
+        "horse_activation": 0.0025782568845897913,
+        "correlation": 0.8085279456419296
+      },
+      {
+        "neuron_idx": 411,
+        "zebra_activation": 0.35727792978286743,
+        "zebroid_activation": 0.4935033321380615,
+        "horse_activation": 2.2043261528015137,
+        "correlation": 0.7576937276502157
+      },
+      {
+        "neuron_idx": 413,
+        "zebra_activation": 0.6966970562934875,
+        "zebroid_activation": 0.9129160046577454,
+        "horse_activation": 0.19780682027339935,
+        "correlation": 0.6814997926528251
+      },
+      {
+        "neuron_idx": 415,
+        "zebra_activation": 2.0251903533935547,
+        "zebroid_activation": 0.8124984502792358,
+        "horse_activation": 0.39099907875061035,
+        "correlation": 0.5647682774248121
+      },
+      {
+        "neuron_idx": 416,
+        "zebra_activation": 2.0892558097839355,
+        "zebroid_activation": 1.027881383895874,
+        "horse_activation": 0.5945919752120972,
+        "correlation": 0.818497329748702
+      },
+      {
+        "neuron_idx": 417,
+        "zebra_activation": 2.4313206672668457,
+        "zebroid_activation": 1.1251847743988037,
+        "horse_activation": 0.03572029620409012,
+        "correlation": 0.793938054395112
+      },
+      {
+        "neuron_idx": 418,
+        "zebra_activation": 2.35911226272583,
+        "zebroid_activation": 0.8009003400802612,
+        "horse_activation": 0.0001853736030170694,
+        "correlation": 0.739055668179515
+      },
+      {
+        "neuron_idx": 419,
+        "zebra_activation": 2.457240581512451,
+        "zebroid_activation": 0.9492110013961792,
+        "horse_activation": 0.00468601007014513,
+        "correlation": 0.7838276543277349
+      },
+      {
+        "neuron_idx": 422,
+        "zebra_activation": 2.4466352462768555,
+        "zebroid_activation": 1.3122260570526123,
+        "horse_activation": 0.0022640929091721773,
+        "correlation": 0.7899913571224365
+      },
+      {
+        "neuron_idx": 429,
+        "zebra_activation": 1.970633864402771,
+        "zebroid_activation": 1.3366625308990479,
+        "horse_activation": 0.1440134048461914,
+        "correlation": 0.6654365458370112
+      },
+      {
+        "neuron_idx": 433,
+        "zebra_activation": 2.4736437797546387,
+        "zebroid_activation": 0.9597673416137695,
+        "horse_activation": 0.3833363950252533,
+        "correlation": 0.6409861491723767
+      },
+      {
+        "neuron_idx": 436,
+        "zebra_activation": 2.458418130874634,
+        "zebroid_activation": 1.1587541103363037,
+        "horse_activation": 0.34876346588134766,
+        "correlation": 0.6778048643404005
+      },
+      {
+        "neuron_idx": 437,
+        "zebra_activation": 1.6436281204223633,
+        "zebroid_activation": 0.7604929804801941,
+        "horse_activation": 0.03313678503036499,
+        "correlation": 0.5643765994943907
+      },
+      {
+        "neuron_idx": 444,
+        "zebra_activation": 1.4959089756011963,
+        "zebroid_activation": 0.9858972430229187,
+        "horse_activation": 0.0010494935559108853,
+        "correlation": 0.855478930302717
+      },
+      {
+        "neuron_idx": 446,
+        "zebra_activation": 2.978670120239258,
+        "zebroid_activation": 1.168471336364746,
+        "horse_activation": 0.07725753635168076,
+        "correlation": 0.6898914358163462
+      },
+      {
+        "neuron_idx": 447,
+        "zebra_activation": 1.851824164390564,
+        "zebroid_activation": 1.2242025136947632,
+        "horse_activation": 0.015230020508170128,
+        "correlation": 0.8242849214242494
+      },
+      {
+        "neuron_idx": 448,
+        "zebra_activation": 1.989972710609436,
+        "zebroid_activation": 1.1539440155029297,
+        "horse_activation": 0.17008230090141296,
+        "correlation": 0.8012195460452791
+      },
+      {
+        "neuron_idx": 452,
+        "zebra_activation": 2.552902936935425,
+        "zebroid_activation": 1.0361711978912354,
+        "horse_activation": 0.002451101318001747,
+        "correlation": 0.5150498406651606
+      },
+      {
+        "neuron_idx": 453,
+        "zebra_activation": 2.4409899711608887,
+        "zebroid_activation": 1.049055814743042,
+        "horse_activation": 0.06465338170528412,
+        "correlation": 0.5209235393257331
+      },
+      {
+        "neuron_idx": 456,
+        "zebra_activation": 2.3802361488342285,
+        "zebroid_activation": 1.0216375589370728,
+        "horse_activation": 0.01455552875995636,
+        "correlation": 0.7124639215590307
+      },
+      {
+        "neuron_idx": 459,
+        "zebra_activation": 2.512495517730713,
+        "zebroid_activation": 1.1915827989578247,
+        "horse_activation": 0.42449846863746643,
+        "correlation": 0.8656591841751068
+      },
+      {
+        "neuron_idx": 461,
+        "zebra_activation": 1.5340886116027832,
+        "zebroid_activation": 0.9073503613471985,
+        "horse_activation": 8.92482785275206e-05,
+        "correlation": 0.7350747906023022
+      },
+      {
+        "neuron_idx": 465,
+        "zebra_activation": 2.6624908447265625,
+        "zebroid_activation": 1.3374111652374268,
+        "horse_activation": 0.0,
+        "correlation": 0.8115758494411669
+      },
+      {
+        "neuron_idx": 469,
+        "zebra_activation": 2.125258445739746,
+        "zebroid_activation": 1.3111333847045898,
+        "horse_activation": 0.0028220871463418007,
+        "correlation": 0.8084109203623272
+      },
+      {
+        "neuron_idx": 472,
+        "zebra_activation": 2.356628894805908,
+        "zebroid_activation": 0.9600671529769897,
+        "horse_activation": 0.0,
+        "correlation": 0.733834139882059
+      },
+      {
+        "neuron_idx": 474,
+        "zebra_activation": 2.4969213008880615,
+        "zebroid_activation": 0.9875100255012512,
+        "horse_activation": 0.07367150485515594,
+        "correlation": 0.6183626432401707
+      },
+      {
+        "neuron_idx": 475,
+        "zebra_activation": 0.37476563453674316,
+        "zebroid_activation": 0.5768006443977356,
+        "horse_activation": 2.709627866744995,
+        "correlation": 0.7213713718930403
+      },
+      {
+        "neuron_idx": 476,
+        "zebra_activation": 2.057539939880371,
+        "zebroid_activation": 1.0436547994613647,
+        "horse_activation": 0.012315411120653152,
+        "correlation": 0.6738059477803915
+      },
+      {
+        "neuron_idx": 478,
+        "zebra_activation": 2.5485520362854004,
+        "zebroid_activation": 1.2824493646621704,
+        "horse_activation": 0.04411492869257927,
+        "correlation": 0.6879031432834151
+      },
+      {
+        "neuron_idx": 484,
+        "zebra_activation": 2.6340079307556152,
+        "zebroid_activation": 1.335062026977539,
+        "horse_activation": 0.1358020305633545,
+        "correlation": 0.6563873048794273
+      },
+      {
+        "neuron_idx": 488,
+        "zebra_activation": 0.4076915681362152,
+        "zebroid_activation": 0.4668223261833191,
+        "horse_activation": 0.022496609017252922,
+        "correlation": 0.6077322960359188
+      },
+      {
+        "neuron_idx": 489,
+        "zebra_activation": 2.409911632537842,
+        "zebroid_activation": 1.369903326034546,
+        "horse_activation": 0.0008778542396612465,
+        "correlation": 0.8740302220658032
+      },
+      {
+        "neuron_idx": 491,
+        "zebra_activation": 2.4279770851135254,
+        "zebroid_activation": 0.9523617625236511,
+        "horse_activation": 1.033898949623108,
+        "correlation": 0.5913688183360608
+      },
+      {
+        "neuron_idx": 492,
+        "zebra_activation": 2.52767014503479,
+        "zebroid_activation": 0.6996732354164124,
+        "horse_activation": 0.05283166095614433,
+        "correlation": 0.6779499140923755
+      },
+      {
+        "neuron_idx": 493,
+        "zebra_activation": 2.050480365753174,
+        "zebroid_activation": 0.6287869215011597,
+        "horse_activation": 0.3483899235725403,
+        "correlation": 0.6230239672834467
+      },
+      {
+        "neuron_idx": 495,
+        "zebra_activation": 1.6700092554092407,
+        "zebroid_activation": 0.5315707921981812,
+        "horse_activation": 0.0,
+        "correlation": 0.5912983538179336
+      },
+      {
+        "neuron_idx": 496,
+        "zebra_activation": 2.1090502738952637,
+        "zebroid_activation": 1.1603363752365112,
+        "horse_activation": 0.2636575698852539,
+        "correlation": 0.7832026242085913
+      },
+      {
+        "neuron_idx": 497,
+        "zebra_activation": 2.7531161308288574,
+        "zebroid_activation": 0.8563200831413269,
+        "horse_activation": 0.013426186516880989,
+        "correlation": 0.5731953012020973
+      },
+      {
+        "neuron_idx": 500,
+        "zebra_activation": 0.6190274953842163,
+        "zebroid_activation": 0.695238471031189,
+        "horse_activation": 1.9622102975845337,
+        "correlation": 0.8108528324821457
+      },
+      {
+        "neuron_idx": 503,
+        "zebra_activation": 1.9075828790664673,
+        "zebroid_activation": 1.1059722900390625,
+        "horse_activation": 1.3395732641220093,
+        "correlation": 0.6804424791514239
+      },
+      {
+        "neuron_idx": 506,
+        "zebra_activation": 2.8026270866394043,
+        "zebroid_activation": 1.172421932220459,
+        "horse_activation": 0.01684366725385189,
+        "correlation": 0.6746446630109563
+      },
+      {
+        "neuron_idx": 508,
+        "zebra_activation": 2.407562494277954,
+        "zebroid_activation": 1.2009305953979492,
+        "horse_activation": 0.0030706177931278944,
+        "correlation": 0.8311492812460993
+      },
+      {
+        "neuron_idx": 509,
+        "zebra_activation": 1.9001283645629883,
+        "zebroid_activation": 0.7229498028755188,
+        "horse_activation": 0.0026956829242408276,
+        "correlation": 0.6626357345106441
+      },
+      {
+        "neuron_idx": 511,
+        "zebra_activation": 0.5245908498764038,
+        "zebroid_activation": 0.512453556060791,
+        "horse_activation": 0.23637600243091583,
+        "correlation": 0.647165197100684
+      }
+    ],
+    "zebroid_horse_shared_neurons": [
+      {
+        "neuron_idx": 4,
+        "zebra_activation": 0.10303862392902374,
+        "zebroid_activation": 0.26622921228408813,
+        "horse_activation": 0.6053226590156555,
+        "correlation": 0.7404377474223997
+      },
+      {
+        "neuron_idx": 5,
+        "zebra_activation": 0.016068581491708755,
+        "zebroid_activation": 0.24741938710212708,
+        "horse_activation": 0.6094823479652405,
+        "correlation": 0.7028254983432434
+      },
+      {
+        "neuron_idx": 9,
+        "zebra_activation": 0.20105154812335968,
+        "zebroid_activation": 0.36342158913612366,
+        "horse_activation": 2.306486129760742,
+        "correlation": 0.585160382979382
+      },
+      {
+        "neuron_idx": 12,
+        "zebra_activation": 0.002464029472321272,
+        "zebroid_activation": 0.1445121169090271,
+        "horse_activation": 2.5904202461242676,
+        "correlation": 0.8050175603722844
+      },
+      {
+        "neuron_idx": 20,
+        "zebra_activation": 0.007803052663803101,
+        "zebroid_activation": 0.11025736480951309,
+        "horse_activation": 0.2221282720565796,
+        "correlation": 0.6821181944736543
+      },
+      {
+        "neuron_idx": 33,
+        "zebra_activation": 0.03685339540243149,
+        "zebroid_activation": 0.2377881109714508,
+        "horse_activation": 0.48613396286964417,
+        "correlation": 0.7223391490557165
+      },
+      {
+        "neuron_idx": 53,
+        "zebra_activation": 0.2969123125076294,
+        "zebroid_activation": 0.24749235808849335,
+        "horse_activation": 3.3024916648864746,
+        "correlation": 0.7404181751437391
+      },
+      {
+        "neuron_idx": 54,
+        "zebra_activation": 0.23427991569042206,
+        "zebroid_activation": 0.3186839520931244,
+        "horse_activation": 3.117786169052124,
+        "correlation": 0.4167348440744848
+      },
+      {
+        "neuron_idx": 60,
+        "zebra_activation": 0.0013335703406482935,
+        "zebroid_activation": 0.08299372345209122,
+        "horse_activation": 0.3264666497707367,
+        "correlation": 0.06313232446765987
+      },
+      {
+        "neuron_idx": 64,
+        "zebra_activation": 0.03497111797332764,
+        "zebroid_activation": 0.21378867328166962,
+        "horse_activation": 2.756223678588867,
+        "correlation": 0.7677808772063849
+      },
+      {
+        "neuron_idx": 69,
+        "zebra_activation": 0.13382700085639954,
+        "zebroid_activation": 0.23844429850578308,
+        "horse_activation": 3.414324998855591,
+        "correlation": 0.7646036546021011
+      },
+      {
+        "neuron_idx": 81,
+        "zebra_activation": 0.11765506118535995,
+        "zebroid_activation": 0.4361773133277893,
+        "horse_activation": 2.646310806274414,
+        "correlation": 0.5470105769545303
+      },
+      {
+        "neuron_idx": 88,
+        "zebra_activation": 0.0771443098783493,
+        "zebroid_activation": 0.19888629019260406,
+        "horse_activation": 3.5464866161346436,
+        "correlation": 0.6936126318244012
+      },
+      {
+        "neuron_idx": 91,
+        "zebra_activation": 0.12353628873825073,
+        "zebroid_activation": 0.4079877436161041,
+        "horse_activation": 3.059011459350586,
+        "correlation": 0.6027762471855469
+      },
+      {
+        "neuron_idx": 94,
+        "zebra_activation": 0.20518600940704346,
+        "zebroid_activation": 0.2748737335205078,
+        "horse_activation": 1.8415238857269287,
+        "correlation": 0.855662997846382
+      },
+      {
+        "neuron_idx": 103,
+        "zebra_activation": 0.35904061794281006,
+        "zebroid_activation": 0.21958830952644348,
+        "horse_activation": 0.280754029750824,
+        "correlation": 0.530832663679013
+      },
+      {
+        "neuron_idx": 115,
+        "zebra_activation": 0.014108779840171337,
+        "zebroid_activation": 0.08924154937267303,
+        "horse_activation": 0.5568513870239258,
+        "correlation": 0.49945005260211256
+      },
+      {
+        "neuron_idx": 129,
+        "zebra_activation": 0.010566369630396366,
+        "zebroid_activation": 0.2646082639694214,
+        "horse_activation": 2.8215556144714355,
+        "correlation": 0.7342307190658893
+      },
+      {
+        "neuron_idx": 131,
+        "zebra_activation": 0.010213356465101242,
+        "zebroid_activation": 0.10262534767389297,
+        "horse_activation": 1.7569786310195923,
+        "correlation": 0.90716315516518
+      },
+      {
+        "neuron_idx": 143,
+        "zebra_activation": 0.2314615249633789,
+        "zebroid_activation": 0.36678117513656616,
+        "horse_activation": 0.16657239198684692,
+        "correlation": 0.46140640766340085
+      },
+      {
+        "neuron_idx": 149,
+        "zebra_activation": 0.009096593596041203,
+        "zebroid_activation": 0.05790308117866516,
+        "horse_activation": 1.5748474597930908,
+        "correlation": 0.3743441258137197
+      },
+      {
+        "neuron_idx": 161,
+        "zebra_activation": 0.021449420601129532,
+        "zebroid_activation": 0.308927059173584,
+        "horse_activation": 0.8725711107254028,
+        "correlation": 0.691213792998115
+      },
+      {
+        "neuron_idx": 163,
+        "zebra_activation": 0.17278625071048737,
+        "zebroid_activation": 0.39354950189590454,
+        "horse_activation": 2.9342434406280518,
+        "correlation": 0.7215406564704954
+      },
+      {
+        "neuron_idx": 202,
+        "zebra_activation": 0.09301640093326569,
+        "zebroid_activation": 0.20646682381629944,
+        "horse_activation": 0.31972891092300415,
+        "correlation": 0.5009738400232959
+      },
+      {
+        "neuron_idx": 203,
+        "zebra_activation": 0.010879923589527607,
+        "zebroid_activation": 0.08671366423368454,
+        "horse_activation": 1.6290092468261719,
+        "correlation": 0.8442845157680924
+      },
+      {
+        "neuron_idx": 206,
+        "zebra_activation": 0.33585304021835327,
+        "zebroid_activation": 0.23786111176013947,
+        "horse_activation": 2.960930109024048,
+        "correlation": 0.8417205950891383
+      },
+      {
+        "neuron_idx": 207,
+        "zebra_activation": 0.004486362915486097,
+        "zebroid_activation": 0.10444936901330948,
+        "horse_activation": 3.546046018600464,
+        "correlation": 0.9381178901699561
+      },
+      {
+        "neuron_idx": 209,
+        "zebra_activation": 0.2143934965133667,
+        "zebroid_activation": 0.07912352681159973,
+        "horse_activation": 0.14777341485023499,
+        "correlation": 0.10297637192068661
+      },
+      {
+        "neuron_idx": 211,
+        "zebra_activation": 0.0035968467127531767,
+        "zebroid_activation": 0.13729386031627655,
+        "horse_activation": 0.39472144842147827,
+        "correlation": 0.6313273284793676
+      },
+      {
+        "neuron_idx": 212,
+        "zebra_activation": 0.3498474359512329,
+        "zebroid_activation": 0.24819961190223694,
+        "horse_activation": 3.3070220947265625,
+        "correlation": 0.7269156708765869
+      },
+      {
+        "neuron_idx": 226,
+        "zebra_activation": 0.0485292412340641,
+        "zebroid_activation": 0.2525041401386261,
+        "horse_activation": 2.0235376358032227,
+        "correlation": 0.7651090257532427
+      },
+      {
+        "neuron_idx": 227,
+        "zebra_activation": 0.002238358836621046,
+        "zebroid_activation": 0.06541876494884491,
+        "horse_activation": 0.35015031695365906,
+        "correlation": 0.14389315537547748
+      },
+      {
+        "neuron_idx": 237,
+        "zebra_activation": 0.08314262330532074,
+        "zebroid_activation": 0.12480143457651138,
+        "horse_activation": 2.57709002494812,
+        "correlation": 0.9750798248776242
+      },
+      {
+        "neuron_idx": 265,
+        "zebra_activation": 0.08605843037366867,
+        "zebroid_activation": 0.06568481028079987,
+        "horse_activation": 0.30105945467948914,
+        "correlation": 0.15830703878596697
+      },
+      {
+        "neuron_idx": 271,
+        "zebra_activation": 0.16124722361564636,
+        "zebroid_activation": 0.08060179650783539,
+        "horse_activation": 0.4039403796195984,
+        "correlation": 0.3569637678753462
+      },
+      {
+        "neuron_idx": 274,
+        "zebra_activation": 0.1839250773191452,
+        "zebroid_activation": 0.3254256844520569,
+        "horse_activation": 0.1871642768383026,
+        "correlation": 0.5198080619103596
+      },
+      {
+        "neuron_idx": 278,
+        "zebra_activation": 0.006514859851449728,
+        "zebroid_activation": 0.08542199432849884,
+        "horse_activation": 0.40893182158470154,
+        "correlation": 0.16048334286684113
+      },
+      {
+        "neuron_idx": 279,
+        "zebra_activation": 0.19520309567451477,
+        "zebroid_activation": 0.08090968430042267,
+        "horse_activation": 0.4929046630859375,
+        "correlation": 0.15320649689950622
+      },
+      {
+        "neuron_idx": 285,
+        "zebra_activation": 0.038760218769311905,
+        "zebroid_activation": 0.08114553987979889,
+        "horse_activation": 2.0623350143432617,
+        "correlation": 0.6516665266054703
+      },
+      {
+        "neuron_idx": 289,
+        "zebra_activation": 0.04425426572561264,
+        "zebroid_activation": 0.1385992467403412,
+        "horse_activation": 2.529972791671753,
+        "correlation": 0.9073958675947834
+      },
+      {
+        "neuron_idx": 294,
+        "zebra_activation": 0.15721818804740906,
+        "zebroid_activation": 0.07763687521219254,
+        "horse_activation": 0.5389471650123596,
+        "correlation": 0.243193637131497
+      },
+      {
+        "neuron_idx": 321,
+        "zebra_activation": 0.15297098457813263,
+        "zebroid_activation": 0.3368957042694092,
+        "horse_activation": 1.116721510887146,
+        "correlation": 0.8549297793525353
+      },
+      {
+        "neuron_idx": 328,
+        "zebra_activation": 0.0030871580820530653,
+        "zebroid_activation": 0.24953477084636688,
+        "horse_activation": 2.0948119163513184,
+        "correlation": 0.6736793513103093
+      },
+      {
+        "neuron_idx": 331,
+        "zebra_activation": 0.17509044706821442,
+        "zebroid_activation": 0.4135914742946625,
+        "horse_activation": 0.10452878475189209,
+        "correlation": 0.03151914491723721
+      },
+      {
+        "neuron_idx": 336,
+        "zebra_activation": 0.014705851674079895,
+        "zebroid_activation": 0.1846504658460617,
+        "horse_activation": 1.0594968795776367,
+        "correlation": 0.954357473684299
+      },
+      {
+        "neuron_idx": 344,
+        "zebra_activation": 0.007486880756914616,
+        "zebroid_activation": 0.09405385702848434,
+        "horse_activation": 1.3387349843978882,
+        "correlation": 0.5705806063929718
+      },
+      {
+        "neuron_idx": 361,
+        "zebra_activation": 0.26919880509376526,
+        "zebroid_activation": 0.6283191442489624,
+        "horse_activation": 2.8819289207458496,
+        "correlation": 0.7633680037551352
+      },
+      {
+        "neuron_idx": 367,
+        "zebra_activation": 0.13177308440208435,
+        "zebroid_activation": 0.3244248926639557,
+        "horse_activation": 0.042713187634944916,
+        "correlation": 0.2946483967877656
+      },
+      {
+        "neuron_idx": 368,
+        "zebra_activation": 0.41516122221946716,
+        "zebroid_activation": 0.2247513234615326,
+        "horse_activation": 1.0369021892547607,
+        "correlation": 0.8656967352125156
+      },
+      {
+        "neuron_idx": 369,
+        "zebra_activation": 0.11117219924926758,
+        "zebroid_activation": 0.3035857081413269,
+        "horse_activation": 2.503091812133789,
+        "correlation": 0.735151712275624
+      },
+      {
+        "neuron_idx": 374,
+        "zebra_activation": 8.932757191359997e-05,
+        "zebroid_activation": 0.06625189632177353,
+        "horse_activation": 1.4326664209365845,
+        "correlation": 0.3525992850651169
+      },
+      {
+        "neuron_idx": 387,
+        "zebra_activation": 0.02181505411863327,
+        "zebroid_activation": 0.092683345079422,
+        "horse_activation": 0.5312857031822205,
+        "correlation": 0.26386759749502686
+      },
+      {
+        "neuron_idx": 388,
+        "zebra_activation": 0.23104238510131836,
+        "zebroid_activation": 0.3766787052154541,
+        "horse_activation": 0.08266207575798035,
+        "correlation": 0.07584599708155938
+      },
+      {
+        "neuron_idx": 389,
+        "zebra_activation": 0.026611199602484703,
+        "zebroid_activation": 0.158108189702034,
+        "horse_activation": 1.4553440809249878,
+        "correlation": 0.7951111228757335
+      },
+      {
+        "neuron_idx": 390,
+        "zebra_activation": 0.23340670764446259,
+        "zebroid_activation": 0.5475012063980103,
+        "horse_activation": 0.16186998784542084,
+        "correlation": 0.06954530099346345
+      },
+      {
+        "neuron_idx": 400,
+        "zebra_activation": 0.02071584388613701,
+        "zebroid_activation": 0.13766802847385406,
+        "horse_activation": 0.7495794296264648,
+        "correlation": 0.7925963292195651
+      },
+      {
+        "neuron_idx": 402,
+        "zebra_activation": 0.260028213262558,
+        "zebroid_activation": 0.5493308901786804,
+        "horse_activation": 0.09621007740497589,
+        "correlation": 0.3357616507585451
+      },
+      {
+        "neuron_idx": 408,
+        "zebra_activation": 0.11255072057247162,
+        "zebroid_activation": 0.2202548086643219,
+        "horse_activation": 0.16052377223968506,
+        "correlation": 0.6464981785621207
+      },
+      {
+        "neuron_idx": 409,
+        "zebra_activation": 0.1352355182170868,
+        "zebroid_activation": 0.19027236104011536,
+        "horse_activation": 0.5214369893074036,
+        "correlation": 0.16365756113910604
+      },
+      {
+        "neuron_idx": 420,
+        "zebra_activation": 0.02960272505879402,
+        "zebroid_activation": 0.10621379315853119,
+        "horse_activation": 1.1068737506866455,
+        "correlation": 0.8960790090626319
+      },
+      {
+        "neuron_idx": 424,
+        "zebra_activation": 0.008818344213068485,
+        "zebroid_activation": 0.1421227604150772,
+        "horse_activation": 0.32370322942733765,
+        "correlation": 0.6295298860888627
+      },
+      {
+        "neuron_idx": 430,
+        "zebra_activation": 0.00455728592351079,
+        "zebroid_activation": 0.08899643272161484,
+        "horse_activation": 1.9125725030899048,
+        "correlation": 0.927800921608506
+      },
+      {
+        "neuron_idx": 439,
+        "zebra_activation": 0.004273063037544489,
+        "zebroid_activation": 0.08424554765224457,
+        "horse_activation": 0.766311526298523,
+        "correlation": 0.0743622305024638
+      },
+      {
+        "neuron_idx": 454,
+        "zebra_activation": 0.04921979829668999,
+        "zebroid_activation": 0.17603276669979095,
+        "horse_activation": 2.3013410568237305,
+        "correlation": 0.6761586327226605
+      },
+      {
+        "neuron_idx": 462,
+        "zebra_activation": 0.0,
+        "zebroid_activation": 0.059206634759902954,
+        "horse_activation": 0.8909700512886047,
+        "correlation": 0.3563179659518484
+      },
+      {
+        "neuron_idx": 463,
+        "zebra_activation": 0.0,
+        "zebroid_activation": 0.04782924801111221,
+        "horse_activation": 0.37804755568504333,
+        "correlation": 0.28744342845716947
+      },
+      {
+        "neuron_idx": 466,
+        "zebra_activation": 0.0,
+        "zebroid_activation": 0.0827704668045044,
+        "horse_activation": 1.2151639461517334,
+        "correlation": 0.9379463059594787
+      },
+      {
+        "neuron_idx": 468,
+        "zebra_activation": 0.24882471561431885,
+        "zebroid_activation": 0.07786782830953598,
+        "horse_activation": 0.14870402216911316,
+        "correlation": 0.48165122589945897
+      },
+      {
+        "neuron_idx": 486,
+        "zebra_activation": 0.26267796754837036,
+        "zebroid_activation": 0.07989241927862167,
+        "horse_activation": 0.7540753483772278,
+        "correlation": 0.16125813550873722
+      },
+      {
+        "neuron_idx": 487,
+        "zebra_activation": 0.017976781353354454,
+        "zebroid_activation": 0.22836387157440186,
+        "horse_activation": 0.16777798533439636,
+        "correlation": 0.4439174800568237
+      },
+      {
+        "neuron_idx": 499,
+        "zebra_activation": 0.0464252233505249,
+        "zebroid_activation": 0.23612003028392792,
+        "horse_activation": 0.4995063245296478,
+        "correlation": 0.8701948874294971
+      },
+      {
+        "neuron_idx": 507,
+        "zebra_activation": 0.049652643501758575,
+        "zebroid_activation": 0.2936337888240814,
+        "horse_activation": 0.3653372824192047,
+        "correlation": 0.7096160813017571
+      }
+    ],
+    "horse_neurons": [],
+    "zebra_specific_neurons": [
+      {
+        "neuron_idx": 61,
+        "zebra_activation": 0.7043664455413818,
+        "zebroid_activation": 0.22410699725151062,
+        "horse_activation": 0.03157483786344528
+      },
+      {
+        "neuron_idx": 158,
+        "zebra_activation": 0.834295928478241,
+        "zebroid_activation": 0.2801547646522522,
+        "horse_activation": 0.04537522420287132
+      },
+      {
+        "neuron_idx": 219,
+        "zebra_activation": 0.8698460459709167,
+        "zebroid_activation": 0.2674511969089508,
+        "horse_activation": 0.7598900198936462
+      },
+      {
+        "neuron_idx": 286,
+        "zebra_activation": 0.8880300521850586,
+        "zebroid_activation": 0.27721622586250305,
+        "horse_activation": 0.011497987434267998
+      },
+      {
+        "neuron_idx": 414,
+        "zebra_activation": 0.9151789546012878,
+        "zebroid_activation": 0.22230882942676544,
+        "horse_activation": 0.8916003108024597
+      }
+    ],
+    "generic_neurons": [
+      1,
+      28,
+      29,
+      52,
+      58,
+      87,
+      124,
+      130,
+      141,
+      144,
+      164,
+      165,
+      168,
+      170,
+      173,
+      188,
+      224,
+      238,
+      254,
+      256,
+      299,
+      306,
+      307,
+      358,
+      376,
+      386,
+      412,
+      441,
+      450,
+      460,
+      470,
+      490
+    ]
+  },
+  "resnet.fc.1": {
+    "layer_name": "resnet.fc.1",
+    "n_neurons": 512,
+    "stripe_neurons": [
+      {
+        "neuron_idx": 0,
+        "zebra_activation": 2.2342710494995117,
+        "zebroid_activation": 1.234008550643921,
+        "horse_activation": -3.567197322845459,
+        "correlation": 0.8032675015824452
+      },
+      {
+        "neuron_idx": 1,
+        "zebra_activation": 5.2877421379089355,
+        "zebroid_activation": 1.86235773563385,
+        "horse_activation": -1.8830020427703857,
+        "correlation": 0.6670227415298831
+      },
+      {
+        "neuron_idx": 2,
+        "zebra_activation": 7.061154842376709,
+        "zebroid_activation": 2.5444045066833496,
+        "horse_activation": 2.1371328830718994,
+        "correlation": 0.6306762189002794
+      },
+      {
+        "neuron_idx": 8,
+        "zebra_activation": 7.389897346496582,
+        "zebroid_activation": 3.147940158843994,
+        "horse_activation": 3.4311108589172363,
+        "correlation": 0.5900088398544048
+      },
+      {
+        "neuron_idx": 13,
+        "zebra_activation": 2.61830735206604,
+        "zebroid_activation": 1.1022889614105225,
+        "horse_activation": -3.0244431495666504,
+        "correlation": 0.8039344869248108
+      },
+      {
+        "neuron_idx": 27,
+        "zebra_activation": 3.123356580734253,
+        "zebroid_activation": 1.219334363937378,
+        "horse_activation": -0.026144694536924362,
+        "correlation": 0.6410012972606324
+      },
+      {
+        "neuron_idx": 29,
+        "zebra_activation": 3.2968497276306152,
+        "zebroid_activation": 1.1099755764007568,
+        "horse_activation": -1.314723253250122,
+        "correlation": 0.7060670405863634
+      },
+      {
+        "neuron_idx": 34,
+        "zebra_activation": 9.70531940460205,
+        "zebroid_activation": 3.9923598766326904,
+        "horse_activation": 1.6937843561172485,
+        "correlation": 0.6822515576450331
+      },
+      {
+        "neuron_idx": 40,
+        "zebra_activation": 3.8511109352111816,
+        "zebroid_activation": 2.0792794227600098,
+        "horse_activation": -0.7949280738830566,
+        "correlation": 0.6581678095637131
+      },
+      {
+        "neuron_idx": 41,
+        "zebra_activation": 3.2526721954345703,
+        "zebroid_activation": 0.9573874473571777,
+        "horse_activation": -1.4874217510223389,
+        "correlation": 0.6928357490106666
+      },
+      {
+        "neuron_idx": 42,
+        "zebra_activation": 4.10737943649292,
+        "zebroid_activation": 2.2320847511291504,
+        "horse_activation": -1.1316180229187012,
+        "correlation": 0.5584875025976412
+      },
+      {
+        "neuron_idx": 47,
+        "zebra_activation": 2.3598411083221436,
+        "zebroid_activation": 0.8043972253799438,
+        "horse_activation": 0.780786395072937,
+        "correlation": 0.6016883907372098
+      },
+      {
+        "neuron_idx": 48,
+        "zebra_activation": 3.4553444385528564,
+        "zebroid_activation": 1.1398842334747314,
+        "horse_activation": -1.2126505374908447,
+        "correlation": 0.6702291601301449
+      },
+      {
+        "neuron_idx": 54,
+        "zebra_activation": 1.898260474205017,
+        "zebroid_activation": 0.3816487193107605,
+        "horse_activation": 0.6981645822525024,
+        "correlation": 0.6210393351549606
+      },
+      {
+        "neuron_idx": 57,
+        "zebra_activation": 2.8737645149230957,
+        "zebroid_activation": 0.867847740650177,
+        "horse_activation": -0.8201913833618164,
+        "correlation": 0.6898338426123788
+      },
+      {
+        "neuron_idx": 60,
+        "zebra_activation": 5.7835822105407715,
+        "zebroid_activation": 2.797084331512451,
+        "horse_activation": -0.9379816055297852,
+        "correlation": 0.7210273978081352
+      },
+      {
+        "neuron_idx": 62,
+        "zebra_activation": 2.6426689624786377,
+        "zebroid_activation": 1.0267345905303955,
+        "horse_activation": 3.227921962738037,
+        "correlation": 0.5898514483051912
+      },
+      {
+        "neuron_idx": 64,
+        "zebra_activation": 5.659903526306152,
+        "zebroid_activation": 3.029071807861328,
+        "horse_activation": -0.6360872983932495,
+        "correlation": 0.550538363352737
+      },
+      {
+        "neuron_idx": 66,
+        "zebra_activation": 5.446489334106445,
+        "zebroid_activation": 1.9975179433822632,
+        "horse_activation": -0.49697381258010864,
+        "correlation": 0.6290572039812309
+      },
+      {
+        "neuron_idx": 75,
+        "zebra_activation": 3.2541613578796387,
+        "zebroid_activation": 1.1066774129867554,
+        "horse_activation": -2.0334250926971436,
+        "correlation": 0.6648361789520156
+      },
+      {
+        "neuron_idx": 76,
+        "zebra_activation": 7.95745325088501,
+        "zebroid_activation": 3.1495938301086426,
+        "horse_activation": 0.5202955007553101,
+        "correlation": 0.6944816560117195
+      },
+      {
+        "neuron_idx": 84,
+        "zebra_activation": 11.857887268066406,
+        "zebroid_activation": 5.064979076385498,
+        "horse_activation": -0.4791952967643738,
+        "correlation": 0.6830677073937823
+      },
+      {
+        "neuron_idx": 86,
+        "zebra_activation": 4.478145122528076,
+        "zebroid_activation": 2.6700797080993652,
+        "horse_activation": -1.8141376972198486,
+        "correlation": 0.7766242130156896
+      },
+      {
+        "neuron_idx": 90,
+        "zebra_activation": 2.0324652194976807,
+        "zebroid_activation": 1.1329480409622192,
+        "horse_activation": -0.14247603714466095,
+        "correlation": 0.6201071277920999
+      },
+      {
+        "neuron_idx": 91,
+        "zebra_activation": 3.9408397674560547,
+        "zebroid_activation": 2.0264294147491455,
+        "horse_activation": -2.295562267303467,
+        "correlation": 0.7907001662576071
+      },
+      {
+        "neuron_idx": 99,
+        "zebra_activation": 2.9681384563446045,
+        "zebroid_activation": 1.6488754749298096,
+        "horse_activation": -1.3217350244522095,
+        "correlation": 0.8111496544942094
+      },
+      {
+        "neuron_idx": 101,
+        "zebra_activation": 10.611200332641602,
+        "zebroid_activation": 4.171110153198242,
+        "horse_activation": 1.6505454778671265,
+        "correlation": 0.6348468078416961
+      },
+      {
+        "neuron_idx": 112,
+        "zebra_activation": 5.040226936340332,
+        "zebroid_activation": 2.436140537261963,
+        "horse_activation": -0.21124379336833954,
+        "correlation": 0.6439575666116636
+      },
+      {
+        "neuron_idx": 115,
+        "zebra_activation": 7.701877593994141,
+        "zebroid_activation": 4.0047502517700195,
+        "horse_activation": 2.1073479652404785,
+        "correlation": 0.6628488633985322
+      },
+      {
+        "neuron_idx": 120,
+        "zebra_activation": 3.027599334716797,
+        "zebroid_activation": 2.1529688835144043,
+        "horse_activation": -1.788818120956421,
+        "correlation": 0.6504224662323961
+      },
+      {
+        "neuron_idx": 150,
+        "zebra_activation": 5.270497798919678,
+        "zebroid_activation": 2.624546766281128,
+        "horse_activation": -0.06923223286867142,
+        "correlation": 0.605195315580093
+      },
+      {
+        "neuron_idx": 156,
+        "zebra_activation": 2.387011766433716,
+        "zebroid_activation": 1.2636390924453735,
+        "horse_activation": -2.7383627891540527,
+        "correlation": 0.8719310729315924
+      },
+      {
+        "neuron_idx": 158,
+        "zebra_activation": 11.718311309814453,
+        "zebroid_activation": 5.250550270080566,
+        "horse_activation": -0.45116671919822693,
+        "correlation": 0.6634858494207332
+      },
+      {
+        "neuron_idx": 161,
+        "zebra_activation": 3.2218947410583496,
+        "zebroid_activation": 0.8460246920585632,
+        "horse_activation": -1.9828169345855713,
+        "correlation": 0.6980463343773574
+      },
+      {
+        "neuron_idx": 164,
+        "zebra_activation": 2.12154483795166,
+        "zebroid_activation": 1.1595745086669922,
+        "horse_activation": -2.2114944458007812,
+        "correlation": 0.6302416461200767
+      },
+      {
+        "neuron_idx": 165,
+        "zebra_activation": 3.2379367351531982,
+        "zebroid_activation": 1.1348716020584106,
+        "horse_activation": -0.9447454214096069,
+        "correlation": 0.7025651877796661
+      },
+      {
+        "neuron_idx": 167,
+        "zebra_activation": 6.1567230224609375,
+        "zebroid_activation": 2.7702534198760986,
+        "horse_activation": 0.2278018295764923,
+        "correlation": 0.6454362337705517
+      },
+      {
+        "neuron_idx": 173,
+        "zebra_activation": 1.8082904815673828,
+        "zebroid_activation": 1.0029417276382446,
+        "horse_activation": -2.113342761993408,
+        "correlation": 0.6791070634579737
+      },
+      {
+        "neuron_idx": 175,
+        "zebra_activation": 3.4371140003204346,
+        "zebroid_activation": 1.6115305423736572,
+        "horse_activation": -1.192186951637268,
+        "correlation": 0.7280154051641333
+      },
+      {
+        "neuron_idx": 177,
+        "zebra_activation": 4.689148902893066,
+        "zebroid_activation": 2.1131539344787598,
+        "horse_activation": 1.4692579507827759,
+        "correlation": 0.540056274011811
+      },
+      {
+        "neuron_idx": 190,
+        "zebra_activation": 3.0469789505004883,
+        "zebroid_activation": 0.8558133244514465,
+        "horse_activation": -1.024168848991394,
+        "correlation": 0.6718741022568686
+      },
+      {
+        "neuron_idx": 194,
+        "zebra_activation": 2.6475508213043213,
+        "zebroid_activation": 0.44791364669799805,
+        "horse_activation": 3.0835087299346924,
+        "correlation": 0.5691865573073942
+      },
+      {
+        "neuron_idx": 206,
+        "zebra_activation": 6.989487648010254,
+        "zebroid_activation": 3.092700719833374,
+        "horse_activation": -2.406964063644409,
+        "correlation": 0.695494559882293
+      },
+      {
+        "neuron_idx": 213,
+        "zebra_activation": 5.145621299743652,
+        "zebroid_activation": 2.0317766666412354,
+        "horse_activation": 1.2544025182724,
+        "correlation": 0.5496473725140028
+      },
+      {
+        "neuron_idx": 219,
+        "zebra_activation": 5.966433525085449,
+        "zebroid_activation": 2.3006958961486816,
+        "horse_activation": 0.8888674974441528,
+        "correlation": 0.6019752753021622
+      },
+      {
+        "neuron_idx": 221,
+        "zebra_activation": 5.837615489959717,
+        "zebroid_activation": 2.3159902095794678,
+        "horse_activation": 1.7035030126571655,
+        "correlation": 0.6528744093812359
+      },
+      {
+        "neuron_idx": 222,
+        "zebra_activation": 2.359485387802124,
+        "zebroid_activation": 0.6485897302627563,
+        "horse_activation": -1.599735140800476,
+        "correlation": 0.7443988027515589
+      },
+      {
+        "neuron_idx": 223,
+        "zebra_activation": 3.3645386695861816,
+        "zebroid_activation": 1.0362014770507812,
+        "horse_activation": 1.1612929105758667,
+        "correlation": 0.6559432818172066
+      },
+      {
+        "neuron_idx": 225,
+        "zebra_activation": 9.705760955810547,
+        "zebroid_activation": 4.977154731750488,
+        "horse_activation": 0.1990673840045929,
+        "correlation": 0.6568824976841122
+      },
+      {
+        "neuron_idx": 228,
+        "zebra_activation": 1.750810980796814,
+        "zebroid_activation": 0.4961170554161072,
+        "horse_activation": -1.0883737802505493,
+        "correlation": 0.6956906767490789
+      },
+      {
+        "neuron_idx": 230,
+        "zebra_activation": 2.7462711334228516,
+        "zebroid_activation": 0.9229769706726074,
+        "horse_activation": -2.4303810596466064,
+        "correlation": 0.8030986771018452
+      },
+      {
+        "neuron_idx": 235,
+        "zebra_activation": 2.6095571517944336,
+        "zebroid_activation": 0.6152791380882263,
+        "horse_activation": -1.2722495794296265,
+        "correlation": 0.7430843698852633
+      },
+      {
+        "neuron_idx": 263,
+        "zebra_activation": 1.5497287511825562,
+        "zebroid_activation": 0.7086225748062134,
+        "horse_activation": -0.7334159016609192,
+        "correlation": 0.5851778346844729
+      },
+      {
+        "neuron_idx": 265,
+        "zebra_activation": 7.516156196594238,
+        "zebroid_activation": 2.770501136779785,
+        "horse_activation": 1.2790157794952393,
+        "correlation": 0.6910224043120222
+      },
+      {
+        "neuron_idx": 269,
+        "zebra_activation": 2.6668410301208496,
+        "zebroid_activation": 0.8191471099853516,
+        "horse_activation": -1.381124496459961,
+        "correlation": 0.7374582263288466
+      },
+      {
+        "neuron_idx": 270,
+        "zebra_activation": 4.428319454193115,
+        "zebroid_activation": 1.9283885955810547,
+        "horse_activation": -1.3989508152008057,
+        "correlation": 0.7702533726065282
+      },
+      {
+        "neuron_idx": 290,
+        "zebra_activation": 2.7693827152252197,
+        "zebroid_activation": 1.4007681608200073,
+        "horse_activation": -1.9551528692245483,
+        "correlation": 0.7675751805128939
+      },
+      {
+        "neuron_idx": 292,
+        "zebra_activation": 3.691357135772705,
+        "zebroid_activation": 1.3527997732162476,
+        "horse_activation": 0.9611164331436157,
+        "correlation": 0.5500884926292872
+      },
+      {
+        "neuron_idx": 293,
+        "zebra_activation": 4.061676979064941,
+        "zebroid_activation": 2.1752917766571045,
+        "horse_activation": -1.177554965019226,
+        "correlation": 0.7411252736534608
+      },
+      {
+        "neuron_idx": 296,
+        "zebra_activation": 2.397846221923828,
+        "zebroid_activation": 1.2847789525985718,
+        "horse_activation": -1.9228134155273438,
+        "correlation": 0.8312915159461418
+      },
+      {
+        "neuron_idx": 317,
+        "zebra_activation": 3.5688095092773438,
+        "zebroid_activation": 1.6070785522460938,
+        "horse_activation": 0.9041374325752258,
+        "correlation": 0.7481564546362056
+      },
+      {
+        "neuron_idx": 318,
+        "zebra_activation": 7.07982873916626,
+        "zebroid_activation": 3.4802870750427246,
+        "horse_activation": -0.7839102745056152,
+        "correlation": 0.7194381580586464
+      },
+      {
+        "neuron_idx": 328,
+        "zebra_activation": 2.1875438690185547,
+        "zebroid_activation": 0.5525991916656494,
+        "horse_activation": 1.481091856956482,
+        "correlation": 0.5037646861052224
+      },
+      {
+        "neuron_idx": 329,
+        "zebra_activation": 8.113361358642578,
+        "zebroid_activation": 3.742638111114502,
+        "horse_activation": -0.06820027530193329,
+        "correlation": 0.6464446965018527
+      },
+      {
+        "neuron_idx": 348,
+        "zebra_activation": 0.7135952115058899,
+        "zebroid_activation": 0.35538771748542786,
+        "horse_activation": -1.9368069171905518,
+        "correlation": 0.6562220957857268
+      },
+      {
+        "neuron_idx": 356,
+        "zebra_activation": 6.828596591949463,
+        "zebroid_activation": 2.6852285861968994,
+        "horse_activation": 1.3709211349487305,
+        "correlation": 0.6817310480438685
+      },
+      {
+        "neuron_idx": 360,
+        "zebra_activation": 8.650851249694824,
+        "zebroid_activation": 3.6314239501953125,
+        "horse_activation": 1.0068362951278687,
+        "correlation": 0.6234836478565229
+      },
+      {
+        "neuron_idx": 364,
+        "zebra_activation": 4.867293357849121,
+        "zebroid_activation": 1.6929649114608765,
+        "horse_activation": 0.33313536643981934,
+        "correlation": 0.6300236865540239
+      },
+      {
+        "neuron_idx": 366,
+        "zebra_activation": 5.201909065246582,
+        "zebroid_activation": 2.052562952041626,
+        "horse_activation": 3.424480438232422,
+        "correlation": 0.6329374345939905
+      },
+      {
+        "neuron_idx": 367,
+        "zebra_activation": 4.800426959991455,
+        "zebroid_activation": 2.0616674423217773,
+        "horse_activation": -0.5106750726699829,
+        "correlation": 0.6298264148958294
+      },
+      {
+        "neuron_idx": 375,
+        "zebra_activation": 6.530890464782715,
+        "zebroid_activation": 2.297919511795044,
+        "horse_activation": -0.9643641710281372,
+        "correlation": 0.6972525077004018
+      },
+      {
+        "neuron_idx": 377,
+        "zebra_activation": 5.367281913757324,
+        "zebroid_activation": 1.8676713705062866,
+        "horse_activation": 1.3665634393692017,
+        "correlation": 0.649356391370712
+      },
+      {
+        "neuron_idx": 380,
+        "zebra_activation": 3.3012213706970215,
+        "zebroid_activation": 1.5408344268798828,
+        "horse_activation": 2.038822650909424,
+        "correlation": 0.5941750731846845
+      },
+      {
+        "neuron_idx": 384,
+        "zebra_activation": 3.3519115447998047,
+        "zebroid_activation": 1.2402284145355225,
+        "horse_activation": 2.4632201194763184,
+        "correlation": 0.6530851320366686
+      },
+      {
+        "neuron_idx": 390,
+        "zebra_activation": 1.5299646854400635,
+        "zebroid_activation": 0.9945746660232544,
+        "horse_activation": -0.8616787791252136,
+        "correlation": 0.8066612439611176
+      },
+      {
+        "neuron_idx": 401,
+        "zebra_activation": 3.2474682331085205,
+        "zebroid_activation": 0.8649724125862122,
+        "horse_activation": -0.8923328518867493,
+        "correlation": 0.6076580682311541
+      },
+      {
+        "neuron_idx": 406,
+        "zebra_activation": 5.258350849151611,
+        "zebroid_activation": 2.94882869720459,
+        "horse_activation": -1.3502311706542969,
+        "correlation": 0.7647780643158688
+      },
+      {
+        "neuron_idx": 407,
+        "zebra_activation": 3.3846912384033203,
+        "zebroid_activation": 1.5456693172454834,
+        "horse_activation": 1.8086862564086914,
+        "correlation": 0.6806265617907079
+      },
+      {
+        "neuron_idx": 410,
+        "zebra_activation": 4.932621955871582,
+        "zebroid_activation": 2.586496114730835,
+        "horse_activation": -2.9782137870788574,
+        "correlation": 0.7426367543691622
+      },
+      {
+        "neuron_idx": 420,
+        "zebra_activation": 3.813192367553711,
+        "zebroid_activation": 2.251410722732544,
+        "horse_activation": -0.13423167169094086,
+        "correlation": 0.6003522894705351
+      },
+      {
+        "neuron_idx": 426,
+        "zebra_activation": 1.722988486289978,
+        "zebroid_activation": 0.47196975350379944,
+        "horse_activation": 0.3322433829307556,
+        "correlation": 0.6363623438404304
+      },
+      {
+        "neuron_idx": 427,
+        "zebra_activation": 5.261765480041504,
+        "zebroid_activation": 2.8802003860473633,
+        "horse_activation": -1.0518425703048706,
+        "correlation": 0.7529041509233111
+      },
+      {
+        "neuron_idx": 429,
+        "zebra_activation": 2.8395795822143555,
+        "zebroid_activation": 1.38015615940094,
+        "horse_activation": -2.903676748275757,
+        "correlation": 0.827224646304491
+      },
+      {
+        "neuron_idx": 430,
+        "zebra_activation": 4.619112014770508,
+        "zebroid_activation": 1.4351176023483276,
+        "horse_activation": -1.3098976612091064,
+        "correlation": 0.6803607277294228
+      },
+      {
+        "neuron_idx": 446,
+        "zebra_activation": 3.7593281269073486,
+        "zebroid_activation": 2.1339926719665527,
+        "horse_activation": 0.6322491765022278,
+        "correlation": 0.7395710695128092
+      },
+      {
+        "neuron_idx": 447,
+        "zebra_activation": 5.298320293426514,
+        "zebroid_activation": 3.1593408584594727,
+        "horse_activation": -0.01848774030804634,
+        "correlation": 0.5548218627873722
+      },
+      {
+        "neuron_idx": 449,
+        "zebra_activation": 5.157565116882324,
+        "zebroid_activation": 2.0720622539520264,
+        "horse_activation": -0.11880119144916534,
+        "correlation": 0.7187957362634693
+      },
+      {
+        "neuron_idx": 454,
+        "zebra_activation": 3.294675350189209,
+        "zebroid_activation": 1.243200421333313,
+        "horse_activation": 1.144216537475586,
+        "correlation": 0.624570864234912
+      },
+      {
+        "neuron_idx": 460,
+        "zebra_activation": 4.0618977546691895,
+        "zebroid_activation": 1.2552518844604492,
+        "horse_activation": 1.7788203954696655,
+        "correlation": 0.5349398676437408
+      },
+      {
+        "neuron_idx": 462,
+        "zebra_activation": 1.1551015377044678,
+        "zebroid_activation": 0.3285106420516968,
+        "horse_activation": -1.0922627449035645,
+        "correlation": 0.6882419856386798
+      },
+      {
+        "neuron_idx": 471,
+        "zebra_activation": 1.7666606903076172,
+        "zebroid_activation": 0.9815369844436646,
+        "horse_activation": -1.8898236751556396,
+        "correlation": 0.8292638661828253
+      },
+      {
+        "neuron_idx": 477,
+        "zebra_activation": 2.221567153930664,
+        "zebroid_activation": 1.6909420490264893,
+        "horse_activation": -0.8466957807540894,
+        "correlation": 0.8250028520507048
+      },
+      {
+        "neuron_idx": 489,
+        "zebra_activation": 4.3499531745910645,
+        "zebroid_activation": 2.57817006111145,
+        "horse_activation": -0.007179859094321728,
+        "correlation": 0.738890005611419
+      },
+      {
+        "neuron_idx": 497,
+        "zebra_activation": 2.197927951812744,
+        "zebroid_activation": 0.7717280387878418,
+        "horse_activation": -1.148345708847046,
+        "correlation": 0.7509235268882486
+      }
+    ],
+    "zebroid_horse_shared_neurons": [
+      {
+        "neuron_idx": 130,
+        "zebra_activation": -1.0727567672729492,
+        "zebroid_activation": 0.059561289846897125,
+        "horse_activation": 3.596892833709717,
+        "correlation": 0.5942949781720931
+      },
+      {
+        "neuron_idx": 183,
+        "zebra_activation": -0.8806354403495789,
+        "zebroid_activation": 0.024449694901704788,
+        "horse_activation": 2.66876482963562,
+        "correlation": 0.7052073551865242
+      },
+      {
+        "neuron_idx": 294,
+        "zebra_activation": -0.3531780540943146,
+        "zebroid_activation": 0.7691670060157776,
+        "horse_activation": 1.0839539766311646,
+        "correlation": 0.45254618187192075
+      },
+      {
+        "neuron_idx": 337,
+        "zebra_activation": 0.2196328341960907,
+        "zebroid_activation": 0.9400912523269653,
+        "horse_activation": 4.230700492858887,
+        "correlation": 0.5200592129305251
+      },
+      {
+        "neuron_idx": 431,
+        "zebra_activation": -0.035355836153030396,
+        "zebroid_activation": 0.468546062707901,
+        "horse_activation": 2.716582775115967,
+        "correlation": 0.4699382557846141
+      },
+      {
+        "neuron_idx": 510,
+        "zebra_activation": -0.20697066187858582,
+        "zebroid_activation": 0.19141772389411926,
+        "horse_activation": 3.706218719482422,
+        "correlation": 0.2999563549483971
+      }
+    ],
+    "horse_neurons": [
+      {
+        "neuron_idx": 11,
+        "zebra_activation": -2.6918625831604004,
+        "zebroid_activation": -0.8937168121337891,
+        "horse_activation": 2.6430444717407227
+      },
+      {
+        "neuron_idx": 20,
+        "zebra_activation": -2.1046054363250732,
+        "zebroid_activation": -1.0744389295578003,
+        "horse_activation": 0.7771899104118347
+      },
+      {
+        "neuron_idx": 23,
+        "zebra_activation": -5.0866804122924805,
+        "zebroid_activation": -2.2939860820770264,
+        "horse_activation": 1.0050379037857056
+      },
+      {
+        "neuron_idx": 26,
+        "zebra_activation": -2.0585761070251465,
+        "zebroid_activation": -1.1894299983978271,
+        "horse_activation": 0.9674595594406128
+      },
+      {
+        "neuron_idx": 33,
+        "zebra_activation": -2.619929075241089,
+        "zebroid_activation": -1.1550707817077637,
+        "horse_activation": 0.42556387186050415
+      },
+      {
+        "neuron_idx": 37,
+        "zebra_activation": -1.7504971027374268,
+        "zebroid_activation": -1.3662726879119873,
+        "horse_activation": 1.6919300556182861
+      },
+      {
+        "neuron_idx": 38,
+        "zebra_activation": -0.7264266014099121,
+        "zebroid_activation": -0.19465681910514832,
+        "horse_activation": 2.862560749053955
+      },
+      {
+        "neuron_idx": 43,
+        "zebra_activation": -2.899449586868286,
+        "zebroid_activation": -1.464246153831482,
+        "horse_activation": 1.8130004405975342
+      },
+      {
+        "neuron_idx": 44,
+        "zebra_activation": -5.4669904708862305,
+        "zebroid_activation": -2.8336148262023926,
+        "horse_activation": 1.6226470470428467
+      },
+      {
+        "neuron_idx": 50,
+        "zebra_activation": -2.3941287994384766,
+        "zebroid_activation": -0.9292672872543335,
+        "horse_activation": 1.7204227447509766
+      },
+      {
+        "neuron_idx": 63,
+        "zebra_activation": -0.4330461025238037,
+        "zebroid_activation": -0.32387515902519226,
+        "horse_activation": 3.581389904022217
+      },
+      {
+        "neuron_idx": 67,
+        "zebra_activation": -2.645470142364502,
+        "zebroid_activation": -1.0428154468536377,
+        "horse_activation": 0.8219725489616394
+      },
+      {
+        "neuron_idx": 74,
+        "zebra_activation": -4.7375688552856445,
+        "zebroid_activation": -2.444685459136963,
+        "horse_activation": 2.608656406402588
+      },
+      {
+        "neuron_idx": 77,
+        "zebra_activation": -1.963891625404358,
+        "zebroid_activation": -0.862930178642273,
+        "horse_activation": 1.7221513986587524
+      },
+      {
+        "neuron_idx": 82,
+        "zebra_activation": -4.078432559967041,
+        "zebroid_activation": -1.8394062519073486,
+        "horse_activation": 1.8140312433242798
+      },
+      {
+        "neuron_idx": 89,
+        "zebra_activation": -2.035926103591919,
+        "zebroid_activation": -0.8943357467651367,
+        "horse_activation": 2.5440566539764404
+      },
+      {
+        "neuron_idx": 92,
+        "zebra_activation": -3.58839750289917,
+        "zebroid_activation": -1.5967838764190674,
+        "horse_activation": 1.1645034551620483
+      },
+      {
+        "neuron_idx": 93,
+        "zebra_activation": -3.489793062210083,
+        "zebroid_activation": -1.9390074014663696,
+        "horse_activation": 0.8524764180183411
+      },
+      {
+        "neuron_idx": 94,
+        "zebra_activation": -2.408785343170166,
+        "zebroid_activation": -1.0655746459960938,
+        "horse_activation": 0.39987462759017944
+      },
+      {
+        "neuron_idx": 95,
+        "zebra_activation": -4.5774359703063965,
+        "zebroid_activation": -1.90469491481781,
+        "horse_activation": 3.389212131500244
+      },
+      {
+        "neuron_idx": 97,
+        "zebra_activation": -4.187979221343994,
+        "zebroid_activation": -2.314967155456543,
+        "horse_activation": 0.3094073534011841
+      },
+      {
+        "neuron_idx": 116,
+        "zebra_activation": -2.542402744293213,
+        "zebroid_activation": -0.8034507036209106,
+        "horse_activation": 2.086426258087158
+      },
+      {
+        "neuron_idx": 118,
+        "zebra_activation": -4.582575798034668,
+        "zebroid_activation": -2.1396729946136475,
+        "horse_activation": 1.6114416122436523
+      },
+      {
+        "neuron_idx": 121,
+        "zebra_activation": -1.497018814086914,
+        "zebroid_activation": -0.9289996027946472,
+        "horse_activation": 2.1338016986846924
+      },
+      {
+        "neuron_idx": 124,
+        "zebra_activation": -1.084080696105957,
+        "zebroid_activation": -0.4296523630619049,
+        "horse_activation": 3.2737979888916016
+      },
+      {
+        "neuron_idx": 140,
+        "zebra_activation": -1.22686767578125,
+        "zebroid_activation": -1.059211254119873,
+        "horse_activation": 1.2159764766693115
+      },
+      {
+        "neuron_idx": 145,
+        "zebra_activation": -4.942399024963379,
+        "zebroid_activation": -2.413055896759033,
+        "horse_activation": 1.1127469539642334
+      },
+      {
+        "neuron_idx": 154,
+        "zebra_activation": -5.02324104309082,
+        "zebroid_activation": -2.603388786315918,
+        "horse_activation": 0.44220471382141113
+      },
+      {
+        "neuron_idx": 159,
+        "zebra_activation": -3.3939547538757324,
+        "zebroid_activation": -1.4905891418457031,
+        "horse_activation": 0.4197026789188385
+      },
+      {
+        "neuron_idx": 160,
+        "zebra_activation": 0.08813643455505371,
+        "zebroid_activation": -0.04821408540010452,
+        "horse_activation": 0.7614028453826904
+      },
+      {
+        "neuron_idx": 172,
+        "zebra_activation": -3.3943450450897217,
+        "zebroid_activation": -1.4707261323928833,
+        "horse_activation": 3.039592981338501
+      },
+      {
+        "neuron_idx": 174,
+        "zebra_activation": -6.2912187576293945,
+        "zebroid_activation": -2.2671315670013428,
+        "horse_activation": 1.4398763179779053
+      },
+      {
+        "neuron_idx": 184,
+        "zebra_activation": -1.5027340650558472,
+        "zebroid_activation": -0.5238999128341675,
+        "horse_activation": 2.3665919303894043
+      },
+      {
+        "neuron_idx": 185,
+        "zebra_activation": -3.131647825241089,
+        "zebroid_activation": -1.430187463760376,
+        "horse_activation": 1.2052586078643799
+      },
+      {
+        "neuron_idx": 187,
+        "zebra_activation": -1.420301079750061,
+        "zebroid_activation": -0.8811817169189453,
+        "horse_activation": 0.6710032224655151
+      },
+      {
+        "neuron_idx": 193,
+        "zebra_activation": -1.0622727870941162,
+        "zebroid_activation": -0.9213083386421204,
+        "horse_activation": 0.3386230170726776
+      },
+      {
+        "neuron_idx": 200,
+        "zebra_activation": -4.4879279136657715,
+        "zebroid_activation": -1.903930425643921,
+        "horse_activation": 3.2866904735565186
+      },
+      {
+        "neuron_idx": 208,
+        "zebra_activation": 0.19775870442390442,
+        "zebroid_activation": -0.129551500082016,
+        "horse_activation": 1.4306004047393799
+      },
+      {
+        "neuron_idx": 218,
+        "zebra_activation": -2.6182303428649902,
+        "zebroid_activation": -1.257652997970581,
+        "horse_activation": 0.9005934000015259
+      },
+      {
+        "neuron_idx": 220,
+        "zebra_activation": 0.3482397198677063,
+        "zebroid_activation": -0.046030376106500626,
+        "horse_activation": 3.164621114730835
+      },
+      {
+        "neuron_idx": 226,
+        "zebra_activation": -2.024548292160034,
+        "zebroid_activation": -1.4546703100204468,
+        "horse_activation": 2.2983644008636475
+      },
+      {
+        "neuron_idx": 234,
+        "zebra_activation": -1.440835952758789,
+        "zebroid_activation": -0.7774136662483215,
+        "horse_activation": 2.8915963172912598
+      },
+      {
+        "neuron_idx": 238,
+        "zebra_activation": -1.361337423324585,
+        "zebroid_activation": -0.6710206866264343,
+        "horse_activation": 3.021092176437378
+      },
+      {
+        "neuron_idx": 239,
+        "zebra_activation": -3.3139729499816895,
+        "zebroid_activation": -1.1861979961395264,
+        "horse_activation": 1.200777292251587
+      },
+      {
+        "neuron_idx": 246,
+        "zebra_activation": -2.579280376434326,
+        "zebroid_activation": -0.6498566269874573,
+        "horse_activation": 0.7879427671432495
+      },
+      {
+        "neuron_idx": 250,
+        "zebra_activation": -4.077846527099609,
+        "zebroid_activation": -2.0202982425689697,
+        "horse_activation": 2.0439536571502686
+      },
+      {
+        "neuron_idx": 253,
+        "zebra_activation": -4.369329929351807,
+        "zebroid_activation": -2.2047126293182373,
+        "horse_activation": 0.9443660974502563
+      },
+      {
+        "neuron_idx": 254,
+        "zebra_activation": -3.36529278755188,
+        "zebroid_activation": -1.5575273036956787,
+        "horse_activation": 1.762835144996643
+      },
+      {
+        "neuron_idx": 256,
+        "zebra_activation": 0.20392605662345886,
+        "zebroid_activation": -0.123945452272892,
+        "horse_activation": 1.492085337638855
+      },
+      {
+        "neuron_idx": 260,
+        "zebra_activation": -3.8047878742218018,
+        "zebroid_activation": -1.7927106618881226,
+        "horse_activation": 0.858971118927002
+      },
+      {
+        "neuron_idx": 268,
+        "zebra_activation": -2.6569957733154297,
+        "zebroid_activation": -0.912202000617981,
+        "horse_activation": 2.396740436553955
+      },
+      {
+        "neuron_idx": 273,
+        "zebra_activation": -3.8081328868865967,
+        "zebroid_activation": -1.802415132522583,
+        "horse_activation": 2.376725435256958
+      },
+      {
+        "neuron_idx": 275,
+        "zebra_activation": -0.4828108251094818,
+        "zebroid_activation": -0.4686392843723297,
+        "horse_activation": 0.647561252117157
+      },
+      {
+        "neuron_idx": 287,
+        "zebra_activation": -3.7727465629577637,
+        "zebroid_activation": -1.830019235610962,
+        "horse_activation": 0.4732513427734375
+      },
+      {
+        "neuron_idx": 289,
+        "zebra_activation": -3.5547237396240234,
+        "zebroid_activation": -1.060853123664856,
+        "horse_activation": 1.045344352722168
+      },
+      {
+        "neuron_idx": 301,
+        "zebra_activation": -3.571199417114258,
+        "zebroid_activation": -1.1245871782302856,
+        "horse_activation": 2.440476894378662
+      },
+      {
+        "neuron_idx": 305,
+        "zebra_activation": -4.040055751800537,
+        "zebroid_activation": -1.9088433980941772,
+        "horse_activation": 2.4969301223754883
+      },
+      {
+        "neuron_idx": 307,
+        "zebra_activation": -3.3132615089416504,
+        "zebroid_activation": -1.2287302017211914,
+        "horse_activation": 2.3479671478271484
+      },
+      {
+        "neuron_idx": 316,
+        "zebra_activation": -2.1944003105163574,
+        "zebroid_activation": -1.4713252782821655,
+        "horse_activation": 0.5537979006767273
+      },
+      {
+        "neuron_idx": 320,
+        "zebra_activation": -0.8127361536026001,
+        "zebroid_activation": -0.5432098507881165,
+        "horse_activation": 0.3816329836845398
+      },
+      {
+        "neuron_idx": 323,
+        "zebra_activation": 0.08648307621479034,
+        "zebroid_activation": -0.016947109252214432,
+        "horse_activation": 3.9913992881774902
+      },
+      {
+        "neuron_idx": 327,
+        "zebra_activation": -3.256014585494995,
+        "zebroid_activation": -1.2993810176849365,
+        "horse_activation": 2.5002198219299316
+      },
+      {
+        "neuron_idx": 331,
+        "zebra_activation": -1.4629771709442139,
+        "zebroid_activation": -0.9350686073303223,
+        "horse_activation": 0.8936084508895874
+      },
+      {
+        "neuron_idx": 332,
+        "zebra_activation": -3.172595977783203,
+        "zebroid_activation": -1.1193902492523193,
+        "horse_activation": 2.654738664627075
+      },
+      {
+        "neuron_idx": 339,
+        "zebra_activation": -2.691697597503662,
+        "zebroid_activation": -1.240039587020874,
+        "horse_activation": 2.7455859184265137
+      },
+      {
+        "neuron_idx": 343,
+        "zebra_activation": -1.4768803119659424,
+        "zebroid_activation": -0.4906883239746094,
+        "horse_activation": 2.8284332752227783
+      },
+      {
+        "neuron_idx": 346,
+        "zebra_activation": -4.760695934295654,
+        "zebroid_activation": -2.261356830596924,
+        "horse_activation": 1.564052939414978
+      },
+      {
+        "neuron_idx": 347,
+        "zebra_activation": -2.336806297302246,
+        "zebroid_activation": -0.5817571878433228,
+        "horse_activation": 1.2221810817718506
+      },
+      {
+        "neuron_idx": 361,
+        "zebra_activation": -1.476477861404419,
+        "zebroid_activation": -0.5835595726966858,
+        "horse_activation": 0.5172397494316101
+      },
+      {
+        "neuron_idx": 365,
+        "zebra_activation": -0.7503014206886292,
+        "zebroid_activation": -0.662453830242157,
+        "horse_activation": 0.8691340684890747
+      },
+      {
+        "neuron_idx": 368,
+        "zebra_activation": -1.1469954252243042,
+        "zebroid_activation": -0.5948295593261719,
+        "horse_activation": 2.3328940868377686
+      },
+      {
+        "neuron_idx": 382,
+        "zebra_activation": -1.8249380588531494,
+        "zebroid_activation": -0.5091428756713867,
+        "horse_activation": 1.757594347000122
+      },
+      {
+        "neuron_idx": 397,
+        "zebra_activation": -5.11346960067749,
+        "zebroid_activation": -2.19767427444458,
+        "horse_activation": 2.689995288848877
+      },
+      {
+        "neuron_idx": 400,
+        "zebra_activation": -2.3234214782714844,
+        "zebroid_activation": -1.1990071535110474,
+        "horse_activation": 0.5658186078071594
+      },
+      {
+        "neuron_idx": 405,
+        "zebra_activation": -3.5170111656188965,
+        "zebroid_activation": -1.5024381875991821,
+        "horse_activation": 2.1390604972839355
+      },
+      {
+        "neuron_idx": 413,
+        "zebra_activation": -5.405710220336914,
+        "zebroid_activation": -2.285000801086426,
+        "horse_activation": 1.9294840097427368
+      },
+      {
+        "neuron_idx": 414,
+        "zebra_activation": -4.968593120574951,
+        "zebroid_activation": -2.140033006668091,
+        "horse_activation": 2.1782491207122803
+      },
+      {
+        "neuron_idx": 416,
+        "zebra_activation": -4.084635257720947,
+        "zebroid_activation": -2.0156047344207764,
+        "horse_activation": 0.6393287181854248
+      },
+      {
+        "neuron_idx": 434,
+        "zebra_activation": -1.994071364402771,
+        "zebroid_activation": -1.268509864807129,
+        "horse_activation": 2.551938533782959
+      },
+      {
+        "neuron_idx": 442,
+        "zebra_activation": -1.519968032836914,
+        "zebroid_activation": -0.9926077127456665,
+        "horse_activation": 0.5205709934234619
+      },
+      {
+        "neuron_idx": 444,
+        "zebra_activation": -1.973659873008728,
+        "zebroid_activation": -1.187088131904602,
+        "horse_activation": 1.4140956401824951
+      },
+      {
+        "neuron_idx": 452,
+        "zebra_activation": -2.23622727394104,
+        "zebroid_activation": -1.0370807647705078,
+        "horse_activation": 0.9354962110519409
+      },
+      {
+        "neuron_idx": 459,
+        "zebra_activation": -2.0366415977478027,
+        "zebroid_activation": -0.9093941450119019,
+        "horse_activation": 4.033188819885254
+      },
+      {
+        "neuron_idx": 464,
+        "zebra_activation": -2.9353888034820557,
+        "zebroid_activation": -1.6288950443267822,
+        "horse_activation": 1.1267318725585938
+      },
+      {
+        "neuron_idx": 472,
+        "zebra_activation": -3.7100682258605957,
+        "zebroid_activation": -1.6886926889419556,
+        "horse_activation": 0.6838597059249878
+      },
+      {
+        "neuron_idx": 482,
+        "zebra_activation": -1.297067403793335,
+        "zebroid_activation": -0.9060149192810059,
+        "horse_activation": 0.7001513242721558
+      },
+      {
+        "neuron_idx": 483,
+        "zebra_activation": -2.3320212364196777,
+        "zebroid_activation": -1.4594935178756714,
+        "horse_activation": 0.5862621068954468
+      }
+    ],
+    "zebra_specific_neurons": [
+      {
+        "neuron_idx": 73,
+        "zebra_activation": 0.6864691972732544,
+        "zebroid_activation": 0.10099676996469498,
+        "horse_activation": -0.19413061439990997
+      },
+      {
+        "neuron_idx": 123,
+        "zebra_activation": 0.6046448349952698,
+        "zebroid_activation": -0.09421024471521378,
+        "horse_activation": -2.8181867599487305
+      },
+      {
+        "neuron_idx": 245,
+        "zebra_activation": 1.9751198291778564,
+        "zebroid_activation": 0.2987714409828186,
+        "horse_activation": -2.024533987045288
+      },
+      {
+        "neuron_idx": 266,
+        "zebra_activation": 1.9196786880493164,
+        "zebroid_activation": 0.16987617313861847,
+        "horse_activation": -0.9409249424934387
+      },
+      {
+        "neuron_idx": 271,
+        "zebra_activation": 0.5953633189201355,
+        "zebroid_activation": -0.20435991883277893,
+        "horse_activation": -1.4835542440414429
+      },
+      {
+        "neuron_idx": 340,
+        "zebra_activation": 2.1996777057647705,
+        "zebroid_activation": 0.16122236847877502,
+        "horse_activation": 0.8791086077690125
+      },
+      {
+        "neuron_idx": 350,
+        "zebra_activation": 1.5765942335128784,
+        "zebroid_activation": 0.21118049323558807,
+        "horse_activation": -1.7698904275894165
+      },
+      {
+        "neuron_idx": 411,
+        "zebra_activation": 0.5478345155715942,
+        "zebroid_activation": -0.1053987368941307,
+        "horse_activation": -2.9727602005004883
+      },
+      {
+        "neuron_idx": 417,
+        "zebra_activation": 0.9640560150146484,
+        "zebroid_activation": 0.08834795653820038,
+        "horse_activation": -1.0026270151138306
+      },
+      {
+        "neuron_idx": 437,
+        "zebra_activation": 0.9492772817611694,
+        "zebroid_activation": -0.025610635057091713,
+        "horse_activation": 2.6445648670196533
+      },
+      {
+        "neuron_idx": 470,
+        "zebra_activation": 0.9268251657485962,
+        "zebroid_activation": 0.27083098888397217,
+        "horse_activation": -0.6716393232345581
+      }
+    ],
+    "generic_neurons": [
+      3,
+      6,
+      9,
+      10,
+      12,
+      14,
+      15,
+      16,
+      18,
+      19,
+      22,
+      24,
+      25,
+      28,
+      30,
+      31,
+      32,
+      39,
+      45,
+      46,
+      49,
+      52,
+      53,
+      55,
+      56,
+      58,
+      59,
+      61,
+      68,
+      69,
+      70,
+      71,
+      72,
+      78,
+      79,
+      83,
+      85,
+      87,
+      88,
+      96,
+      98,
+      100,
+      102,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      114,
+      117,
+      119,
+      122,
+      125,
+      126,
+      129,
+      131,
+      132,
+      133,
+      134,
+      135,
+      136,
+      137,
+      138,
+      141,
+      142,
+      143,
+      144,
+      146,
+      147,
+      148,
+      149,
+      151,
+      152,
+      153,
+      155,
+      162,
+      163,
+      166,
+      168,
+      169,
+      170,
+      171,
+      176,
+      178,
+      179,
+      180,
+      181,
+      182,
+      186,
+      188,
+      189,
+      191,
+      192,
+      195,
+      196,
+      197,
+      198,
+      202,
+      203,
+      204,
+      205,
+      207,
+      209,
+      210,
+      211,
+      212,
+      214,
+      215,
+      216,
+      217,
+      224,
+      227,
+      229,
+      231,
+      232,
+      236,
+      237,
+      240,
+      241,
+      242,
+      243,
+      247,
+      248,
+      249,
+      251,
+      252,
+      255,
+      258,
+      259,
+      262,
+      264,
+      267,
+      272,
+      274,
+      277,
+      278,
+      279,
+      280,
+      281,
+      282,
+      283,
+      285,
+      286,
+      295,
+      297,
+      298,
+      299,
+      300,
+      302,
+      303,
+      304,
+      306,
+      308,
+      309,
+      311,
+      312,
+      313,
+      314,
+      319,
+      321,
+      322,
+      324,
+      325,
+      326,
+      330,
+      333,
+      334,
+      335,
+      336,
+      338,
+      341,
+      342,
+      344,
+      345,
+      349,
+      351,
+      352,
+      353,
+      357,
+      358,
+      359,
+      362,
+      363,
+      369,
+      370,
+      371,
+      372,
+      373,
+      374,
+      376,
+      378,
+      379,
+      381,
+      383,
+      385,
+      386,
+      387,
+      388,
+      389,
+      391,
+      392,
+      393,
+      394,
+      395,
+      396,
+      398,
+      399,
+      402,
+      403,
+      404,
+      408,
+      409,
+      412,
+      415,
+      418,
+      419,
+      421,
+      422,
+      424,
+      425,
+      428,
+      432,
+      433,
+      435,
+      436,
+      438,
+      439,
+      440,
+      441,
+      443,
+      445,
+      448,
+      450,
+      451,
+      453,
+      455,
+      456,
+      457,
+      458,
+      461,
+      463,
+      465,
+      466,
+      467,
+      468,
+      469,
+      473,
+      474,
+      475,
+      476,
+      478,
+      479,
+      481,
+      484,
+      485,
+      486,
+      487,
+      488,
+      490,
+      491,
+      492,
+      493,
+      494,
+      496,
+      498,
+      499,
+      500,
+      501,
+      502,
+      504,
+      505,
+      506,
+      507,
+      508,
+      509,
+      511
+    ]
+  }
+}

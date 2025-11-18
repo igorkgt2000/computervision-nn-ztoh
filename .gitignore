@@ -1,0 +1,49 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# Model files (can be large)
+*.pth
+*.pkl
+*.h5
+*.ckpt
+
+# Wandb logs
+wandb/
+.wandb/
+
+# Environment
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary files
+temp_*.jpg
+temp_*.png
+*.tmp
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Results and outputs (optional - uncomment if you don't want to track these)
+# resultat/
+# differential_analysis_results/
+# feature_reweighting_results/
+

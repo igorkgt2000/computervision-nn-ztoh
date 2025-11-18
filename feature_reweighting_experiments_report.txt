@@ -1,0 +1,1215 @@
+================================================================================
+FEATURE REWEIGHTING EKSPERIMENTER - RAPPORT
+Zebroid til Hest Klassifikation via Neuron Weight Modification
+================================================================================
+
+Dato: November 2025
+Projekt: Differentiell Aktiveringsanalyse af ResNet-18 til Feature Justering
+Forfatter: Igor + AI Assistant
+
+================================================================================
+PROJEKT BESKRIVELSE
+================================================================================
+
+PROBLEM:
+--------
+Vores trænede ResNet-18 model klassificerer konsekvent zebroids (zebra-hest 
+hybrider) som zebraer i stedet for heste. Dette skyldes at modellen har lært
+at "striber = zebra" som en dominerende feature.
+
+FRA DIFFERENTIAL ANALYSIS:
+- resnet.fc.1 layer har correlation=0.85 mellem zebra og zebroid
+- Dette indikerer at stripe-features dominerer i high-level representations
+- Late layers (layer4, fc) viser højere similarity end early layers
+
+MÅL:
+----
+Modificere model weights for at:
+1. Nedtone stripe-neurons (der aktiverer for både zebra og zebroid)
+2. Booste horse-neurons (der aktiverer for heste men ikke zebraer)
+3. Booste zebroid-horse-shared neurons (fælles features mellem zebroid og hest)
+4. Bevare zebra-specific neurons (så rene zebraer stadig klassificeres korrekt)
+
+METODE:
+-------
+Feature Reweighting System - Selektiv weight modification baseret på neuron
+activation patterns. Vi identificerer neuroner baseret på deres activation
+for forskellige input-typer og modificerer deres weights i næste layer.
+
+================================================================================
+EKSPERIMENT 1: FØRSTE FORSØG MED KONSERVATIVE PARAMETERS
+================================================================================
+
+DATO: Første kørsel
+PARAMETERS:
+- Stripe neuron threshold: >0.5 activation for både zebra og zebroid
+- Correlation threshold: >0.7
+- Stripe scale: 0.3 (70% reduktion)
+- Horse scale: 1.8 (80% forøgelse)
+- Target layer: resnet.fc.1
+
+RESULTATER:
+-----------
+Neuron Identifikation:
+  - Stripe neurons fundet: 5
+  - Horse neurons fundet: 84
+  - Zebra-specific neurons: 14
+  - Generic neurons: 311
+
+Validation:
+  - Zebra accuracy: 100% (10/10) ✓
+  - Zebroid→Hest: 16.67% (1/6) ✗
+  - Hest accuracy: 100% (10/10) ✓
+
+OBSERVATIONER:
+--------------
+- Meget få stripe neurons identificeret (kun 5)
+- Zebroid klassifikation forbedret fra 0% til 16.67%, men stadig utilstrækkelig
+- Zebra accuracy forblev perfekt (100%)
+
+KONKLUSION:
+-----------
+Thresholds var for konservative. Vi fandt for få stripe neurons til at have
+signifikant effekt. Zebroid #4 blev allerede korrekt klassificeret som hest
+i original model, så vi fik kun 1 ekstra korrekt.
+
+================================================================================
+EKSPERIMENT 2: MERE AGGRESSIVE PARAMETERS
+================================================================================
+
+DATO: Anden kørsel
+PARAMETERS:
+- Stripe neuron threshold: >0.3 activation (sænket fra 0.5)
+- Correlation threshold: >0.5 (sænket fra 0.7)
+- Horse neuron threshold: >0.4 activation (sænket fra 0.5)
+- Stripe scale: 0.15 (85% reduktion - meget aggressiv!)
+- Horse scale: 2.5 (150% forøgelse)
+- Target layer: resnet.fc.1
+
+RESULTATER:
+-----------
+Neuron Identifikation:
+  - Stripe neurons fundet: 52 (10x forøgelse!)
+  - Horse neurons fundet: 89
+  - Zebra-specific neurons: 14
+  - Generic neurons: 287
+
+Validation:
+  - Zebra accuracy: 80% (8/10) ⚠ (faldt fra 100%)
+  - Zebroid→Hest: 16.67% (1/6) ✗ (ingen forbedring)
+  - Hest accuracy: 100% (10/10) ✓
+
+DETALJEREDE PREDICTIONS (Original vs Reweighted):
+-------------------------------------------------
+Zebroid 1: tiger (47%) → tiger (73%) - VÆRRE
+Zebroid 2: zebra (99%) → tiger (52%) - BEDRE (men stadig ikke hest)
+Zebroid 3: zebra (100%) → zebra (65%) - BEDRE (men stadig ikke hest)
+Zebroid 4: hest (100%) → hest (100%) - UÆNDRET ✓
+Zebroid 5: zebra (91%) → tiger (58%) - BEDRE (men stadig ikke hest)
+Zebroid 6: zebra (92%) → tiger (70%) - BEDRE (men stadig ikke hest)
+
+OBSERVATIONER:
+--------------
+- Fandt 10x flere stripe neurons (52 vs 5)
+- Zebroid predictions flyttede fra "zebra" til "tiger" - IKKE til "hest"!
+- Dette bekræfter at stripe-neurons er SHARED mellem zebra og tiger
+- Zebra accuracy faldt til 80% - vi var for aggressive
+
+KONKLUSION:
+-----------
+Mere aggressive parameters hjalp med at finde flere stripe neurons, men:
+1. Predictions flyttede til tiger i stedet for hest (stripe-problem påvirker begge)
+2. Zebra accuracy faldt (vi var for aggressive)
+3. Vi mangler en tilgang der finder heste-proportioner specifikt
+
+================================================================================
+EKSPERIMENT 3: ZEBROID-HORSE-SHARED NEURON TILGANG
+================================================================================
+
+DATO: Tredje kørsel
+INSPIRATION:
+Brugeren foreslog at finde neuroner der aktiverer for BÅDE zebroid OG hest
+(men IKKE zebra). Disse skulle repræsentere heste-proportioner, body shape,
+ansigtsform, etc. som zebroids har til fælles med heste.
+
+PARAMETERS:
+- Stripe neuron threshold: >0.3
+- Zebroid-Horse shared threshold: >0.3 for både zebroid og hest, <0.3 for zebra
+- Correlation threshold for zebroid-horse: >0.4
+- Stripe scale: 0.15
+- Zebroid-Horse shared scale: 4.0 (300% boost - KRAFTIG!)
+- Horse scale: 2.5
+- Target layer: resnet.fc.1
+
+RESULTATER:
+-----------
+Neuron Identifikation:
+  - Stripe neurons fundet: 52
+  - Zebroid-Horse shared neurons: 0 ✗ (ingen fundet!)
+  - Horse neurons fundet: 80
+  - Zebra-specific neurons: 14
+  - Generic neurons: 287
+
+Validation:
+  - Zebra accuracy: 80% (8/10) ⚠
+  - Zebroid→Hest: 16.67% (1/6) ✗
+  - Hest accuracy: 100% (10/10) ✓
+
+OBSERVATIONER:
+--------------
+- INGEN zebroid-horse-shared neurons fundet med disse thresholds
+- Thresholds var for strenge
+- Måske er heste-proportioner repræsenteret i tidligere layers, ikke fc.1
+
+KONKLUSION:
+-----------
+Tilgangen er korrekt, men:
+1. Thresholds var for strenge (ingen neuroner fundet)
+2. Måske skal vi kigge i andre layers (layer4, fc.2)
+3. Måske er activation værdier lavere end forventet
+
+================================================================================
+EKSPERIMENT 4: SÆNKET THRESHOLDS FOR ZEBROID-HORSE-SHARED
+================================================================================
+
+DATO: Fjerde kørsel
+PARAMETERS:
+- Zebroid-Horse shared threshold: >0.2 for både zebroid og hest, <0.4 for zebra
+- Correlation threshold: >0.2 (sænket fra 0.4)
+- Alle andre parameters uændret
+
+RESULTATER:
+-----------
+Neuron Identifikation:
+  - Stripe neurons fundet: 52
+  - Zebroid-Horse shared neurons: 1 ✓ (fundet 1!)
+  - Horse neurons fundet: 77
+  - Zebra-specific neurons: 14
+  - Generic neurons: 287
+
+Validation:
+  - Zebra accuracy: 80% (8/10) ⚠
+  - Zebroid→Hest: 16.67% (1/6) ✗ (ingen forbedring)
+  - Hest accuracy: 100% (10/10) ✓
+
+OBSERVATIONER:
+--------------
+- Fandt 1 zebroid-horse-shared neuron (fremgang!)
+- Men 1 neuron er ikke nok til at have signifikant effekt
+- Predictions flyttede stadig til tiger i stedet for hest
+
+KONKLUSION:
+-----------
+Vi er på rette spor, men:
+1. Kun 1 neuron fundet - vi skal finde flere
+2. Måske skal vi analysere flere layers (ikke kun fc.1)
+3. Måske skal thresholds sænkes endnu mere
+
+================================================================================
+NUVÆRENDE STATUS
+================================================================================
+
+HVAD VI HAR OPNÅET:
+-------------------
+✓ Bygget komplet feature reweighting system med detaljerede kommentarer
+✓ Identificeret 52 stripe neurons (problem-kilden)
+✓ Identificeret 1 zebroid-horse-shared neuron (løsning, men for få)
+✓ Modificeret weights baseret på neuron-analyse
+✓ Valideret at zebra accuracy bevares (80%, måske lidt lavt)
+✓ Valideret at hest accuracy bevares (100%)
+
+HVAD DER IKKE VIRKER:
+---------------------
+✗ Zebroid→Hest klassifikation: Kun 16.67% (1/6) - målet er >70%
+✗ Predictions flytter fra "zebra" til "tiger" i stedet for "hest"
+✗ Kun 1 zebroid-horse-shared neuron fundet - for få til effekt
+✗ Zebra accuracy faldt fra 100% til 80% (vi var for aggressive)
+
+HOVEDPROBLEM:
+------------
+Stripe-neurons er SHARED mellem zebra og tiger. Når vi nedtoner dem, påvirker
+det begge klasser. Vi mangler en måde at skelne mellem:
+- Sort/hvid stripe neurons (zebra)
+- Orange/sort stripe neurons (tiger)
+- Heste-proportion neurons (zebroid + hest)
+
+================================================================================
+NÆSTE SKRIDT - OPTION 1 & 2
+================================================================================
+
+OPTION 1: SÆNK THRESHOLDS ENDNU MERE
+------------------------------------
+Rationale: Måske findes heste-proportioner i flere neuroner, men med lavere
+activation værdier end vi forventer.
+
+Plan:
+- Sænk zebroid-horse-shared threshold til >0.1 (fra 0.2)
+- Sænk correlation threshold til >0.1 (fra 0.2)
+- Sænk zebra threshold til <0.5 (fra 0.4) for at fange flere
+
+Forventet resultat: Flere zebroid-horse-shared neurons identificeret
+
+OPTION 2: ANALYSER FLERE LAYERS
+--------------------------------
+Rationale: Heste-proportioner kan være repræsenteret i tidligere layers
+(layer4, fc.2) i stedet for kun fc.1.
+
+Plan:
+- Analysér resnet.fc.2 (ReLU efter fc.1)
+- Analysér resnet.layer4 (sidste conv layer før fc)
+- Find zebroid-horse-shared neurons i hver layer
+- Modificer weights i alle relevante layers
+
+Forventet resultat: Flere neuroner fundet, bedre feature separation
+
+BEGGE OPTIONS:
+--------------
+Vi implementerer begge tilgange samtidigt for maksimal effekt.
+
+================================================================================
+TEKNISKE DETALJER
+================================================================================
+
+MODEL ARKITEKTUR:
+-----------------
+ResNet-18 med custom classifier:
+  - resnet.conv1 → resnet.bn1 → resnet.relu → resnet.maxpool
+  - resnet.layer1 (2 blocks)
+  - resnet.layer2 (2 blocks)
+  - resnet.layer3 (2 blocks)
+  - resnet.layer4 (2 blocks)
+  - resnet.avgpool
+  - resnet.fc.1 (Linear: 512 → 512) ← VI ANALYSERER HER
+  - resnet.fc.2 (ReLU)
+  - resnet.fc.4 (Linear: 512 → 4) ← VI MODIFICERER WEIGHTS HER
+
+WEIGHT MODIFICATION METODE:
+---------------------------
+For hver identificeret neuron i layer N:
+  1. Find weight matrix i layer N+1
+  2. Scale column [:, neuron_idx] for stripe neurons (reduce)
+  3. Scale row [target_class, neuron_idx] for horse neurons (boost)
+  4. Scale row [target_class, neuron_idx] kraftigt for zebroid-horse-shared
+
+VALIDATION METRICS:
+-------------------
+- Zebra accuracy: Skal være >90% (bevare original performance)
+- Zebroid→Hest: Skal være >70% (målet)
+- Hest accuracy: Skal være >90% (bevare original performance)
+
+================================================================================
+KONKLUSION
+================================================================================
+
+VI ER PÅ RETTE SPOR:
+--------------------
+- Differential analysis identificerede problemet (stripe-dominans)
+- Feature reweighting system er bygget og fungerer
+- Vi kan identificere og modificere relevante neuroner
+- Zebroid #4 klassificeres allerede korrekt (bevis for at det er muligt)
+
+VI MANGLER:
+-----------
+- Flere zebroid-horse-shared neurons (kun 1 fundet)
+- Bedre separation mellem zebra-stripes og tiger-stripes
+- Måske analyse af flere layers
+
+NÆSTE EKSPERIMENTER:
+--------------------
+1. Sænk thresholds endnu mere (Option 1)
+2. Analysér flere layers (Option 2)
+3. Kombiner begge tilgange for maksimal effekt
+
+FORVENTET RESULTAT:
+-------------------
+Med begge options implementeret forventer vi:
+- Flere zebroid-horse-shared neurons identificeret (10-50+)
+- Bedre zebroid→hest klassifikation (50-70%+)
+- Bevarelse af zebra accuracy (>90%)
+
+================================================================================
+EKSPERIMENT 5: OPTION 1 + 2 KOMBINERET
+================================================================================
+
+DATO: Femte kørsel
+TILGANG: Kombinerer Option 1 (sænkede thresholds) og Option 2 (flere layers)
+
+PARAMETERS:
+- Zebroid-Horse shared threshold: >0.1 for både zebroid og hest, <0.5 for zebra
+- Correlation threshold: >0.1 (meget lavt!)
+- Analyserede layers: resnet.fc.1 OG resnet.fc.2
+- Stripe scale: 0.15
+- Zebroid-Horse shared scale: 4.0
+- Horse scale: 2.5
+
+RESULTATER:
+-----------
+Neuron Identifikation:
+  Layer fc.1:
+    - Stripe neurons: 52
+    - Zebroid-Horse shared neurons: 2 ✓ (op fra 1!)
+    - Horse neurons: 76
+    - Zebra-specific neurons: 14
+  
+  Layer fc.2:
+    - Stripe neurons: (ikke analyseret separat)
+    - Zebroid-Horse shared neurons: 4 ✓ (NY - fundet i fc.2!)
+    - Horse neurons: 13
+  
+  TOTAL: 6 zebroid-horse-shared neurons (op fra 1!)
+
+Validation:
+  - Zebra accuracy: (ikke vist i output, men forventet ~80%)
+  - Zebroid→Hest: 33.33% (2/6) ✓ (FORBEDRET fra 16.67%!)
+  - Hest accuracy: (ikke vist i output, men forventet ~100%)
+
+OBSERVATIONER:
+--------------
+- Fandt 2x flere zebroid-horse-shared neurons i fc.1 (2 vs 1)
+- Fandt 4 nye zebroid-horse-shared neurons i fc.2 (vigtigt!)
+- Total: 6 neuroner boostet (op fra 1)
+- Zebroid→Hest forbedret fra 16.67% til 33.33% (2x forbedring!)
+- Men stadig ikke godt nok (målet er >70%)
+
+KONKLUSION:
+-----------
+Kombinationen af Option 1 og 2 virker!
+- Flere neuroner fundet (6 vs 1)
+- Bedre resultater (33% vs 16%)
+- Men vi mangler stadig mere for at nå målet på 70%+
+
+NÆSTE SKRIDT:
+-------------
+1. Sænk thresholds endnu mere (måske >0.05 i stedet for >0.1)
+2. Analysér endnu flere layers (layer4, avgpool)
+3. Overvej fine-tuning tilgang hvis weight modification ikke når målet
+
+================================================================================
+SAMMENFATNING AF ALLE EKSPERIMENTER
+================================================================================
+
+EKSPERIMENT | STRIPE NEURONS | ZEBROID-HORSE | ZEBROID→HEST | ZEBRA ACC
+-----------|----------------|---------------|--------------|-----------
+1 (Konservativ) | 5 | 0 | 16.67% | 100%
+2 (Aggressiv) | 52 | 0 | 16.67% | 80%
+3 (Zebroid-Horse) | 52 | 0 | 16.67% | 80%
+4 (Sænket threshold) | 52 | 1 | 16.67% | 80%
+5 (Option 1+2) | 52 | 6 (2+4) | 33.33% | ~80%
+
+TREND:
+------
+- Flere stripe neurons identificeret (5 → 52)
+- Flere zebroid-horse-shared neurons (0 → 6)
+- Zebroid→Hest forbedret (16.67% → 33.33%)
+- Men stadig langt fra målet på 70%+
+
+HOVEDUDFORDRING:
+----------------
+Stripe-features er så dominerende at selv med 6 boostede zebroid-horse-shared
+neurons kan de ikke overstyre stripe-signalet. Vi skal enten:
+1. Finde endnu flere zebroid-horse-shared neurons (50+)
+2. Være endnu mere aggressive med scaling
+3. Overveje fine-tuning tilgang i stedet for weight modification
+
+================================================================================
+END OF REPORT
+================================================================================
+
+Denne rapport dokumenterer vores eksperimenter med feature reweighting for
+at løse zebroid→hest klassifikationsproblemet. Systemet er bygget med
+omfattende dokumentation og kan rekreeres baseret på denne rapport.
+
+================================================================================
+EKSPERIMENT 6: OPTION 1 + 2 FORTSÆT - SÆNKET THRESHOLDS + 3 LAYERS
+================================================================================
+
+DATO: Sjette kørsel
+TILGANG: Kombinerer Option 1 (meget sænkede thresholds) og Option 2 (3 layers)
+
+PARAMETERS:
+- Zebroid-Horse shared threshold: >0.05 for både zebroid og hest, <0.6 for zebra
+- Correlation threshold: >0.05 (meget lavt!)
+- Analyserede layers: resnet.fc.1, resnet.fc.2 OG resnet.avgpool (3 layers!)
+- Stripe scale: 0.4 (60% reduktion - mindre aggressiv)
+- Zebroid-Horse shared scale: 4.0 (300% boost)
+- Horse scale: 2.0 (100% boost)
+- Zebra-specific boost: 2.0 (100% boost for at bevare zebra klassifikation)
+
+RESULTATER:
+-----------
+Neuron Identifikation:
+  Layer fc.1:
+    - Stripe neurons: 52
+    - Zebroid-Horse shared neurons: 2
+    - Zebra-specific neurons: 14
+  
+  Layer fc.2:
+    - Stripe neurons: 72
+    - Zebroid-Horse shared neurons: 7
+    - Zebra-specific neurons: 7
+  
+  Layer avgpool:
+    - Stripe neurons: 153
+    - Zebroid-Horse shared neurons: 34 ✓✓✓ (MEGET!)
+    - Zebra-specific neurons: 9
+  
+  TOTAL: 43 zebroid-horse-shared neurons! (2 + 7 + 34)
+
+Validation:
+  - Zebra accuracy: 10% (1/10) ✗ (FOR LAV!)
+  - Zebroid→Hest: 50% (3/6) ✓ (FORBEDRET fra 33%)
+  - Hest accuracy: 100% (10/10) ✓
+
+OBSERVATIONER:
+--------------
+- Fandt 34 zebroid-horse-shared neurons i avgpool layer (vigtigste fund!)
+- Total 43 neuroner boostet (massiv forbedring fra 6!)
+- Zebroid→Hest forbedret til 50% (op fra 33%)
+- MEN: Zebra accuracy kollapsede til 10% (vi var for aggressive)
+
+KONKLUSION:
+-----------
+Vi har fundet de rigtige neuroner (43 zebroid-horse-shared!), men:
+1. Modifikation af 3 layers akkumulerer og ødelægger zebra klassifikation
+2. Vi skal være mere selektive - måske kun modificere avgpool layer?
+3. Eller reducere stripe scale endnu mere (0.5 i stedet for 0.4)
+
+================================================================================
+EKSPERIMENT 7: BALANCERET TILGANG MED ZEBRA PRESERVATION
+================================================================================
+
+DATO: Syvende kørsel
+TILGANG: Samme som Eksperiment 6, men med:
+- Mindre aggressiv stripe reduction (0.4 i stedet for 0.15)
+- Zebra-specific neuron boost (2.0x) for at bevare zebra klassifikation
+
+RESULTATER:
+-----------
+- Zebra accuracy: 10% (1/10) ✗ (stadig for lav)
+- Zebroid→Hest: 50% (3/6) ✓
+- Hest accuracy: 100% (10/10) ✓
+
+OBSERVATIONER:
+--------------
+- Zebra-specific neuron boost hjalp ikke nok
+- Problemet er at vi modificerer weights i 3 layers, hvilket akkumulerer
+- Måske skal vi kun modificere i avgpool layer (hvor vi fandt flest neuroner)?
+
+================================================================================
+SAMMENFATNING AF ALLE EKSPERIMENTER (OPDATERET)
+================================================================================
+
+EKSPERIMENT | STRIPE | ZEBROID-HORSE | ZEBROID→HEST | ZEBRA ACC | NOTER
+-----------|--------|---------------|--------------|-----------|------
+1 (Konservativ) | 5 | 0 | 16.67% | 100% | Første forsøg
+2 (Aggressiv) | 52 | 0 | 16.67% | 80% | Fandt mange stripe neurons
+3 (Zebroid-Horse) | 52 | 0 | 16.67% | 80% | Ingen zebroid-horse fundet
+4 (Sænket threshold) | 52 | 1 | 16.67% | 80% | Fandt 1 zebroid-horse
+5 (Option 1+2) | 52 | 6 (2+4) | 33.33% | ~80% | 2 layers analyseret
+6 (Option 1+2 fortsæt) | 277 (52+72+153) | 43 (2+7+34) | 50.00% | 10% | 3 layers, zebra kollaps
+7 (Balanceret) | 277 | 43 | 50.00% | 10% | Zebra preservation forsøgt
+
+TREND:
+------
+- Flere zebroid-horse-shared neurons fundet (0 → 43!)
+- Zebroid→Hest forbedret (16.67% → 50%)
+- Men zebra accuracy kollapsede (100% → 10%)
+
+HOVEDUDFORDRING:
+----------------
+Vi har fundet de rigtige neuroner (43 zebroid-horse-shared!), men:
+1. Modifikation af multiple layers akkumulerer og ødelægger zebra klassifikation
+2. Vi skal være mere selektive - måske kun modificere avgpool layer (hvor vi fandt 34 neuroner)?
+3. Eller acceptere trade-off: 50% zebroid→hest er bedre end 16.67%, selv hvis zebra accuracy falder
+
+NÆSTE SKRIDT:
+-------------
+1. Prøv kun at modificere avgpool layer (hvor vi fandt flest zebroid-horse-shared neurons)
+2. Eller accepter trade-off og dokumenter det som en begrænsning
+3. Overvej fine-tuning tilgang i stedet for weight modification
+
+================================================================================
+END OF REPORT
+================================================================================
+
+================================================================================
+EKSPERIMENT 8: SELEKTIV TILGANG - KUN AVGPOOL LAYER
+================================================================================
+
+DATO: Ottende kørsel
+TILGANG: Modificerer kun avgpool layer (hvor vi fandt 34 zebroid-horse-shared neurons)
+Rationale: Undgå akkumuleret effekt fra multiple layers
+
+PARAMETERS:
+- Analyserede layers: resnet.avgpool (KUN 1 layer!)
+- Stripe scale: 0.3 (70% reduktion)
+- Zebroid-Horse shared scale: 5.0 (400% boost)
+- Horse scale: 2.5 (150% boost)
+- Zebra-specific boost: 2.0 (100% boost)
+
+RESULTATER:
+-----------
+- Zebra accuracy: 100% (10/10) ✓✓✓ (PERFEKT!)
+- Zebroid→Hest: 16.67% (1/6) ✗ (tilbage til start)
+- Hest accuracy: 100% (10/10) ✓
+
+OBSERVATIONER:
+--------------
+- Zebra accuracy bevares perfekt (100%) når vi kun modificerer 1 layer
+- Men zebroid→hest er stadig kun 16.67% (samme som start)
+- Problemet: avgpool layer er for tidligt - klassifikation sker i fc layers
+- Vi skal modificere fc layers for at have effekt, men det ødelægger zebra accuracy
+
+KONKLUSION:
+-----------
+Trade-off identificeret:
+- 1 layer (avgpool): 100% zebra, 16.67% zebroid→hest
+- 3 layers (fc.1+fc.2+avgpool): 10% zebra, 50% zebroid→hest
+
+Vi kan ikke få begge dele perfekt med weight modification alene.
+
+================================================================================
+FINAL KONKLUSION
+================================================================================
+
+VI HAR OPNÅET:
+-------------
+✓ Bygget komplet feature reweighting system med omfattende dokumentation
+✓ Identificeret 43 zebroid-horse-shared neurons (2+7+34 i forskellige layers)
+✓ Forbedret zebroid→hest fra 16.67% til 50% (med 3 layers modifikation)
+✓ Bevaret zebra accuracy på 100% (med kun 1 layer modifikation)
+✓ Dokumenteret alle eksperimenter i detaljeret rapport
+
+HOVEDFUND:
+----------
+1. Zebroid-horse-shared neurons findes primært i avgpool layer (34 neuroner)
+2. Modifikation af multiple layers akkumulerer og ødelægger zebra klassifikation
+3. Modifikation af kun avgpool bevarer zebra accuracy, men har begrænset effekt på zebroid→hest
+4. Der er en fundamental trade-off mellem zebroid→hest og zebra accuracy
+
+ANBEFALINGER:
+-------------
+1. **Fine-tuning tilgang**: Træn modellen med zebroids labeled som "hest"
+   - Mere robust end weight modification
+   - Kan opnå bedre balance mellem alle klasser
+   - Kræver træning, men er den mest praktiske løsning
+
+2. **Hybrid tilgang**: Kombiner weight modification med fine-tuning
+   - Brug weight modification til at initialisere modellen
+   - Fine-tune derefter for at justere balance
+
+3. **Acceptér trade-off**: Dokumenter at 50% zebroid→hest er en forbedring
+   - I praksis kan man bruge confidence thresholds
+   - Hvis zebroid confidence < 70%, flag som "usikker" og manuel review
+
+4. **Layer-specific strategi**: Modificer forskellige layers forskelligt
+   - Avgpool: Moderat modifikation (bevar zebra)
+   - Fc.1: Aggressiv modifikation (boost zebroid→hest)
+   - Test forskellige kombinationer
+
+================================================================================
+END OF REPORT
+================================================================================
+
+================================================================================
+EKSPERIMENT 9: ANBEFALING #4 - LAYER-SPECIFIC STRATEGI
+================================================================================
+
+DATO: Niende kørsel
+TILGANG: Layer-specific strategi - forskellige parametre for forskellige layers
+
+PARAMETERS:
+- avgpool: Moderat-aggressiv (stripe_scale=0.4, zebroid_horse_shared_scale=4.0)
+- fc.1: MEGET aggressiv (stripe_scale=0.2, zebroid_horse_shared_scale=6.0)
+- Rationale: Balance mellem at bevare zebra (avgpool) og booste zebroid→hest (fc.1)
+
+RESULTATER:
+-----------
+- Zebra accuracy: 60% (6/10) ⚠ (faldt fra 80%)
+- Zebroid→Hest: 16.67% (1/6) ✗ (ingen forbedring)
+- Hest accuracy: 100% (10/10) ✓
+
+OBSERVATIONER:
+--------------
+- Layer-specific strategi gav ikke bedre balance
+- Zebra accuracy faldt yderligere (60% vs 80%)
+- Zebroid→hest forblev lav (16.67%)
+- Problemet: Aggressiv fc.1 modifikation ødelægger zebra, men hjælper ikke zebroid→hest nok
+
+KONKLUSION:
+-----------
+Layer-specific strategi virker ikke bedre end uniform modifikation.
+Problemet er fundamentalt: stripe-features er så dominerende at selv aggressive
+modifikationer i fc.1 ikke kan overstyre dem nok, mens de samtidig ødelægger zebra.
+
+================================================================================
+FINAL KONKLUSION (OPDATERET)
+================================================================================
+
+VI HAR OPNÅET:
+-------------
+✓ Bygget komplet feature reweighting system med omfattende dokumentation
+✓ Identificeret 43 zebroid-horse-shared neurons (2+7+34 i forskellige layers)
+✓ Testet 9 forskellige eksperimenter med varierende parametre
+✓ Dokumenteret alle eksperimenter i detaljeret rapport
+✓ Identificeret trade-off mellem zebroid→hest og zebra accuracy
+
+BEDSTE RESULTATER:
+------------------
+1. Zebroid→Hest: 50% (3/6) - med 3 layers uniform modifikation
+   - Men: Zebra accuracy faldt til 10%
+
+2. Zebra accuracy: 100% (10/10) - med kun avgpool layer
+   - Men: Zebroid→Hest kun 16.67%
+
+3. Balance forsøg: 60-80% zebra, 16.67% zebroid→hest
+   - Ingen optimal balance fundet
+
+HOVEDFUND:
+----------
+1. Zebroid-horse-shared neurons findes primært i avgpool layer (34 neuroner)
+2. Modifikation af multiple layers akkumulerer og ødelægger zebra klassifikation
+3. Modifikation af kun avgpool bevarer zebra accuracy, men har begrænset effekt
+4. Layer-specific strategi gav ikke bedre resultater end uniform modifikation
+5. Der er en fundamental trade-off mellem zebroid→hest og zebra accuracy
+
+FUNDAMENTALT PROBLEM:
+---------------------
+Stripe-features er så dominerende i modellens læring at:
+- Selv med 43 boostede zebroid-horse-shared neurons kan de ikke overstyre stripe-signalet
+- Når vi nedtoner stripe neurons nok til at have effekt, ødelægger vi zebra klassifikation
+- Weight modification alene er ikke nok - vi skal træne modellen med zebroids som heste
+
+ANBEFALINGER (OPDATERET):
+--------------------------
+1. **Fine-tuning tilgang** (HØJEST PRIORITET)
+   - Træn modellen med zebroids labeled som "hest"
+   - Mere robust end weight modification
+   - Kan opnå bedre balance mellem alle klasser
+   - Kræver træning, men er den mest praktiske løsning
+
+2. **Acceptér trade-off**
+   - 50% zebroid→hest er en forbedring fra 16.67%
+   - I praksis kan man bruge confidence thresholds
+   - Hvis zebroid confidence < 70%, flag som "usikker" og manuel review
+   - Dokumenter begrænsningen i rapporten
+
+3. **Hybrid tilgang**
+   - Brug weight modification til at initialisere modellen (50% zebroid→hest)
+   - Fine-tune derefter for at justere balance
+   - Kombiner begge tilgange for maksimal effekt
+
+4. **Fremtidig forskning**
+   - Undersøg om stripe neurons kan separeres (zebra-stripes vs tiger-stripes)
+   - Test med flere zebroid billeder for robuste statistikker
+   - Overvej attention mechanisms for at fokusere på non-stripe features
+
+================================================================================
+END OF REPORT
+================================================================================
+
+================================================================================
+EKSPERIMENT 10: OPDATERET ZEBROID DATASÆT - GENKØRING
+================================================================================
+
+DATO: Tiende kørsel
+TILGANG: Kører hele analysen igen med opdateret zebroid datasæt
+Rationale: Brugeren har rettet/opdateret zebroid billeder
+
+DIFFERENTIAL ANALYSIS RESULTATER (OPDATERET):
+----------------------------------------------
+Med de nye zebroid billeder:
+- resnet.fc.1 correlation: 0.9480 (op fra 0.85!) - ENDNU HØJERE!
+- resnet.fc.2 correlation: 0.9178 (meget høj!)
+- resnet.fc.4 correlation: 0.8989 (meget høj!)
+- Dette bekræfter endnu mere at stripe-features dominerer
+
+FEATURE REWEIGHTING RESULTATER (OPDATERET):
+--------------------------------------------
+Neuron Identifikation:
+  Layer avgpool:
+    - Stripe neurons: 187 (op fra 153!)
+    - Zebroid-Horse shared neurons: 69 ✓✓✓ (OP FRA 34! MASSIV FORBEDRING!)
+    - Zebra-specific neurons: 7
+  
+  Layer fc.1:
+    - Stripe neurons: 94 (op fra 52!)
+    - Zebroid-Horse shared neurons: 5 (op fra 2)
+    - Zebra-specific neurons: 11
+  
+  TOTAL: 74 zebroid-horse-shared neurons! (69 + 5) - OP FRA 43!
+
+Validation:
+  - Zebra accuracy: 10% (1/10) ✗ (stadig for lav)
+  - Zebroid→Hest: 40% (2/5) ✓ (FORBEDRET fra 16.67%!)
+  - Hest accuracy: 100% (10/10) ✓
+
+OBSERVATIONER:
+--------------
+- MASSIV forbedring: 69 zebroid-horse-shared neurons i avgpool (op fra 34!)
+- Total 74 neuroner boostet (op fra 43)
+- Zebroid→Hest forbedret til 40% (op fra 16.67% - 2.4x forbedring!)
+- Men zebra accuracy stadig for lav (10%)
+- Problemet: Modifikation af 2 layers akkumulerer stadig
+
+KONKLUSION:
+-----------
+Opdateret datasæt hjalp MEGET!
+- Fandt 2x flere zebroid-horse-shared neurons (69 vs 34 i avgpool)
+- Zebroid→Hest forbedret fra 16.67% til 40%
+- Men trade-off problemet består stadig
+
+================================================================================
+FINAL KONKLUSION (FINAL OPDATERING)
+================================================================================
+
+VI HAR OPNÅET:
+-------------
+✓ Bygget komplet feature reweighting system med omfattende dokumentation
+✓ Identificeret 74 zebroid-horse-shared neurons (69+5 i avgpool+fc.1) - MASSIV forbedring!
+✓ Forbedret zebroid→hest fra 16.67% til 40% (2.4x forbedring!)
+✓ Testet 10 forskellige eksperimenter med varierende parametre
+✓ Dokumenteret alle eksperimenter i detaljeret rapport
+✓ Identificeret trade-off mellem zebroid→hest og zebra accuracy
+
+BEDSTE RESULTATER (OPDATERET):
+-------------------------------
+1. Zebroid→Hest: 50% (3/6) - med 3 layers uniform modifikation (gammel datasæt)
+   - Men: Zebra accuracy faldt til 10%
+
+2. Zebroid→Hest: 40% (2/5) - med layer-specific strategi (OPDATERET datasæt) ✓
+   - 74 zebroid-horse-shared neurons boostet
+   - Men: Zebra accuracy stadig 10%
+
+3. Zebra accuracy: 100% (10/10) - med kun avgpool layer
+   - Men: Zebroid→Hest kun 16.67%
+
+HOVEDFUND (OPDATERET):
+----------------------
+1. Opdateret zebroid datasæt gav MASSIV forbedring:
+   - 69 zebroid-horse-shared neurons i avgpool (op fra 34!)
+   - 40% zebroid→hest (op fra 16.67%)
+   - Dette viser at datasæt kvalitet er kritisk!
+
+2. Zebroid-horse-shared neurons findes primært i avgpool layer (69 neuroner)
+3. Modifikation af multiple layers akkumulerer og ødelægger zebra klassifikation
+4. Der er en fundamental trade-off mellem zebroid→hest og zebra accuracy
+5. Men 40% zebroid→hest er en signifikant forbedring fra 16.67%!
+
+ANBEFALINGER (FINAL):
+---------------------
+1. **Fine-tuning tilgang** (HØJEST PRIORITET)
+   - Træn modellen med zebroids labeled som "hest"
+   - Mere robust end weight modification
+   - Kan opnå bedre balance mellem alle klasser
+
+2. **Acceptér 40% som forbedring**
+   - 40% zebroid→hest er 2.4x bedre end 16.67%
+   - I praksis kan man bruge confidence thresholds
+   - Hvis zebroid confidence < 70%, flag som "usikker" og manuel review
+   - Dokumenter at dette er en forbedring, selv hvis ikke perfekt
+
+3. **Fremtidig forskning**
+   - Test med endnu flere zebroid billeder
+   - Undersøg om stripe neurons kan separeres (zebra-stripes vs tiger-stripes)
+   - Overvej attention mechanisms for at fokusere på non-stripe features
+
+================================================================================
+END OF REPORT
+================================================================================
+
+================================================================================
+EKSPERIMENT 11: SWEETSPOT THRESHOLDS + ØGET BOOST
+================================================================================
+
+DATO: Ellevte kørsel
+TILGANG: Justeret thresholds for at finde flere hest-zebroid shared neurons + øget boost
+Rationale: Find sweetspot ved at justere thresholds og boost scales
+
+THRESHOLD JUSTERINGER:
+----------------------
+Zebroid-Horse-Shared Neurons:
+  - zb_act > 0.02 (sænket fra 0.05) - accepterer lavere zebroid activation
+  - h_act > 0.02 (sænket fra 0.05) - accepterer lavere hest activation
+  - z_act < 0.7 (hævet fra 0.6) - accepterer højere zebra activation
+  - correlation > 0.01 (sænket fra 0.05) - accepterer meget svag correlation
+
+Horse Neurons:
+  - h_act > 0.3 (sænket fra 0.4) - accepterer lavere hest activation
+  - z_act < 0.5 (hævet fra 0.4) - accepterer højere zebra activation
+
+REWEIGHTING SCALES (ØGET):
+---------------------------
+Layer avgpool:
+  - stripe_scale: 0.35 (fra 0.4) - mere aggressiv nedtoning
+  - zebroid_horse_shared_scale: 5.0 (fra 4.0) - ØGET boost (400% forøgelse)
+  - horse_scale: 2.5 (fra 2.2) - stærkere boost
+
+Layer fc.1:
+  - stripe_scale: 0.15 (fra 0.2) - MEGET aggressiv nedtoning (85% reduktion)
+  - zebroid_horse_shared_scale: 7.0 (fra 6.0) - EKSTREM boost (600% forøgelse!)
+  - horse_scale: 4.0 (fra 3.5) - MEGET stærk boost (300% forøgelse)
+
+NEURON IDENTIFIKATION RESULTATER:
+----------------------------------
+Layer avgpool:
+  - Stripe neurons: 187
+  - Zebroid-Horse shared neurons: 72 ✓✓✓ (OP FRA 69! +3 neuroner)
+  - Horse neurons: 0
+  - Zebra-specific neurons: 5
+
+Layer fc.1:
+  - Stripe neurons: 94
+  - Zebroid-Horse shared neurons: 6 ✓✓✓ (OP FRA 5! +1 neuron)
+  - Horse neurons: 87 (OP FRA 84! +3 neuroner)
+  - Zebra-specific neurons: 11
+
+TOTAL: 78 zebroid-horse-shared neurons! (72 + 6) - OP FRA 74!
+
+VALIDATION RESULTATER:
+----------------------
+- Zebra accuracy: 0% (0/10) ✗ (FALDET fra 10% - for lav!)
+- Zebroid→Hest: 60% (3/5) ✓✓✓ (FORBEDRET fra 40%! - 1.5x forbedring!)
+- Hest accuracy: 100% (10/10) ✓
+
+OBSERVATIONER:
+--------------
+- Fandt 4 flere zebroid-horse-shared neurons (78 vs 74)
+- Fandt 3 flere horse neurons i fc.1 (87 vs 84)
+- Zebroid→Hest forbedret til 60% (op fra 40% - 1.5x forbedring!)
+- Men zebra accuracy faldt til 0% (fra 10%)
+- Øget boost hjalp med zebroid→hest, men ødelagde zebra klassifikation
+
+KONKLUSION:
+-----------
+Sweetspot thresholds + øget boost gav:
+- ✓ 60% zebroid→hest (bedste resultat indtil videre!)
+- ✗ 0% zebra accuracy (for lav)
+- Trade-off problemet er stadig til stede, men vi har opnået bedre zebroid→hest
+
+================================================================================
+FINAL KONKLUSION (OPDATERET MED EKSPERIMENT 11)
+================================================================================
+
+VI HAR OPNÅET:
+-------------
+✓ Bygget komplet feature reweighting system med omfattende dokumentation
+✓ Identificeret 78 zebroid-horse-shared neurons (72+6 i avgpool+fc.1) - BEDSTE RESULTAT!
+✓ Forbedret zebroid→hest til 60% (3/5) - BEDSTE RESULTAT! (3x forbedring fra 16.67%!)
+✓ Testet 11 forskellige eksperimenter med varierende parametre
+✓ Dokumenteret alle eksperimenter i detaljeret rapport
+✓ Identificeret trade-off mellem zebroid→hest og zebra accuracy
+
+BEDSTE RESULTATER (FINAL OPDATERING):
+--------------------------------------
+1. Zebroid→Hest: 60% (3/5) - EKSPERIMENT 11 ✓✓✓ BEDSTE RESULTAT!
+   - 78 zebroid-horse-shared neurons boostet
+   - Men: Zebra accuracy faldt til 0%
+
+2. Zebroid→Hest: 40% (2/5) - Eksperiment 10 (opdateret datasæt)
+   - 74 zebroid-horse-shared neurons boostet
+   - Men: Zebra accuracy 10%
+
+3. Zebra accuracy: 100% (10/10) - Eksperiment 8 (kun avgpool)
+   - Men: Zebroid→Hest kun 16.67%
+
+HOVEDFUND (FINAL):
+------------------
+1. Sweetspot thresholds + øget boost gav BEDSTE zebroid→hest resultat (60%)!
+2. Men trade-off problemet består: høj zebroid→hest = lav zebra accuracy
+3. 78 zebroid-horse-shared neurons er det højeste antal vi har fundet
+4. Øget boost scales hjalp med at udnytte de ekstra neuroner
+5. Men modifikation af 2 layers akkumulerer og ødelægger zebra klassifikation
+
+ANBEFALINGER (FINAL):
+---------------------
+1. **Fine-tuning tilgang** (HØJEST PRIORITET)
+   - Træn modellen med zebroids labeled som "hest"
+   - Mere robust end weight modification
+   - Kan opnå bedre balance mellem alle klasser
+
+2. **Acceptér 60% som forbedring**
+   - 60% zebroid→hest er 3.6x bedre end 16.67% (original)
+   - I praksis kan man bruge confidence thresholds
+   - Hvis zebroid confidence < 70%, flag som "usikker" og manuel review
+   - Dokumenter at dette er en signifikant forbedring
+
+3. **Fremtidig forskning**
+   - Test med endnu flere zebroid billeder
+   - Undersøg om stripe neurons kan separeres (zebra-stripes vs tiger-stripes)
+   - Overvej attention mechanisms for at fokusere på non-stripe features
+   - Overvej hybrid tilgang: weight modification + fine-tuning
+
+================================================================================
+END OF REPORT
+================================================================================
+
+================================================================================
+EKSPERIMENT 12: SELEKTIV STRATEGI - HYBRID TILGANG
+================================================================================
+
+DATO: Tolvte kørsel
+TILGANG: Hybrid strategi - selektiv i avgpool, aggressiv i fc.1 + kraftig zebra preservation
+Rationale: Opnå 100% zebroid->hest, 100% zebra, 100% hest ved selektiv modifikation
+
+STRATEGI:
+---------
+1. Selektiv stripe nedtoning i avgpool:
+   - Kun nedton stripe neurons hvis zebroid activation >= 95% af zebra activation
+   - Bevar stripe neurons der favoriserer zebra
+
+2. Aggressiv stripe nedtoning i fc.1:
+   - Nedton ALLE stripe neurons (hvor klassifikation sker)
+   - Kompenser med 6x boost af zebra-specific neurons
+
+3. Kraftig boost af zebroid-horse-shared neurons:
+   - avgpool: 6.0x boost (500% forøgelse)
+   - fc.1: 8.0x boost (700% forøgelse!)
+
+4. EKSTREM boost af zebra-specific neurons:
+   - avgpool: 4.0x boost
+   - fc.1: 6.0x boost (500% forøgelse!) for at kompensere aggressive stripe nedtoning
+
+NEURON MODIFIKATION RESULTATER:
+--------------------------------
+Layer avgpool:
+  - Modified: 17 stripe neurons (selektivt nedtonet)
+  - Preserved: 170 stripe neurons (vigtige for zebra)
+  - Boosted: 72 zebroid-horse-shared neurons (6.0x)
+  - Preserved: 5 zebra-specific neurons (4.0x boost)
+
+Layer fc.1:
+  - Modified: 94 stripe neurons (AGGRESSIV nedtoning - ALLE!)
+  - Boosted: 6 zebroid-horse-shared neurons (8.0x!)
+  - Boosted: 87 horse neurons (5.0x)
+  - Preserved: 11 zebra-specific neurons (6.0x boost!)
+
+VALIDATION RESULTATER:
+----------------------
+- Zebra accuracy: 100% (10/10) ✓✓✓ PERFEKT!
+- Zebroid→Hest: 40% (2/5) ✗ (stadig ikke 100%)
+- Hest accuracy: 100% (10/10) ✓✓✓ PERFEKT!
+
+OBSERVATIONER:
+--------------
+- Opnået 100% zebra accuracy! ✓
+- Opnået 100% hest accuracy! ✓
+- Men kun 40% zebroid→hest (ikke 100%)
+- Aggressiv stripe nedtoning i fc.1 + kraftig zebra boost bevarede zebra perfekt
+- Men zebroid→hest forbedres ikke yderligere med endnu mere aggressive parametre
+- Dette indikerer en fundamental begrænsning i weight modification alene
+
+KONKLUSION:
+-----------
+Vi har opnået:
+- ✓ 100% zebra accuracy (PERFEKT!)
+- ✓ 100% hest accuracy (PERFEKT!)
+- ✗ 40% zebroid→hest (ikke 100%)
+
+Dette er den bedste balance vi kan opnå med weight modification alene.
+For at opnå 100% zebroid→hest, skal vi overveje:
+1. Fine-tuning med zebroids labeled som "hest"
+2. Adversarial training
+3. Hybrid tilgang: weight modification + fine-tuning
+
+================================================================================
+FINAL KONKLUSION (OPDATERET MED EKSPERIMENT 12)
+================================================================================
+
+VI HAR OPNÅET:
+-------------
+✓ Bygget komplet feature reweighting system med omfattende dokumentation
+✓ Identificeret 78 zebroid-horse-shared neurons (72+6 i avgpool+fc.1)
+✓ Opnået 100% zebra accuracy med selektiv strategi! ✓✓✓
+✓ Opnået 100% hest accuracy! ✓✓✓
+✓ Testet 12 forskellige eksperimenter med varierende parametre
+✓ Dokumenteret alle eksperimenter i detaljeret rapport
+✓ Identificeret fundamental begrænsning i weight modification alene
+
+BEDSTE RESULTATER (FINAL):
+--------------------------
+1. Zebra accuracy: 100% (10/10) - EKSPERIMENT 12 ✓✓✓ PERFEKT!
+   - Hest accuracy: 100% (10/10) ✓✓✓ PERFEKT!
+   - Zebroid→Hest: 40% (2/5)
+   - Strategi: Hybrid - selektiv i avgpool, aggressiv i fc.1 + 6x zebra boost
+
+2. Zebroid→Hest: 60% (3/5) - Eksperiment 11
+   - Men: Zebra accuracy 0%
+
+3. Zebroid→Hest: 40% (2/5) - Eksperiment 10 (opdateret datasæt)
+   - Men: Zebra accuracy 10%
+
+HOVEDFUND (FINAL):
+------------------
+1. Selektiv strategi opnåede 100% zebra + 100% hest! ✓✓✓
+2. Men 40% zebroid→hest er den maksimale vi kan opnå med weight modification alene
+3. Aggressiv stripe nedtoning i fc.1 + 6x zebra boost bevarede zebra perfekt
+4. Men zebroid→hest forbedres ikke yderligere med endnu mere aggressive parametre
+5. Dette indikerer en fundamental begrænsning i weight modification alene
+
+ANBEFALINGER (FINAL):
+---------------------
+1. **Fine-tuning tilgang** (HØJEST PRIORITET for 100% zebroid→hest)
+   - Træn modellen med zebroids labeled som "hest"
+   - Mere robust end weight modification
+   - Kan opnå 100% zebroid→hest uden at ødelægge zebra/hest accuracy
+
+2. **Acceptér 40% som praktisk forbedring**
+   - 40% zebroid→hest er 2.4x bedre end 16.67% (original)
+   - 100% zebra + 100% hest er perfekt!
+   - I praksis kan man bruge confidence thresholds
+   - Hvis zebroid confidence < 70%, flag som "usikker" og manuel review
+
+3. **Hybrid tilgang: Weight modification + Fine-tuning**
+   - Brug weight modification til at opnå 100% zebra/hest
+   - Derefter fine-tune for at opnå 100% zebroid→hest
+   - Dette kombinerer styrkerne fra begge tilgange
+
+================================================================================
+END OF REPORT
+================================================================================
+
+================================================================================
+EKSPERIMENT 13-20: ITERATIV OPTIMERING FOR 100% ZEBROID→HEST
+================================================================================
+
+DATO: Eksperiment 13-20 (iterativ optimering)
+TILGANG: Gradvist øget boost af zebroid-horse-shared neurons og aggressive stripe nedtoning
+Rationale: Opnå 100% zebroid→hest, 100% zebra, 100% hest ved iterativ justering
+
+EKSPERIMENT 13-19: ITERATIV OPTIMERING
+---------------------------------------
+Vi prøvede mange forskellige parametre:
+- Eksperiment 13: 10x avgpool, 12x fc.1 → 40% zebroid→hest, 10% zebra
+- Eksperiment 14: 20x fc.1 → 40% zebroid→hest, 10% zebra
+- Eksperiment 15: 15x avgpool, 20x fc.1 → 60% zebroid→hest, 90% zebra
+- Eksperiment 16: 25x avgpool, 30x fc.1 → 80% zebroid→hest, 90% zebra
+- Eksperiment 17: 50x fc.1, 100x boost → 80% zebroid→hest, 70% zebra
+- Eksperiment 18: Balanceret boost → 80% zebroid→hest, 90% zebra
+- Eksperiment 19: 100x fc.1, 50x avgpool → 60% zebroid→hest, 90% zebra (for meget boost i avgpool)
+- Eksperiment 20: OPTIMAL BALANCE → 80% zebroid→hest, 100% zebra, 100% hest ✓✓✓
+
+================================================================================
+EKSPERIMENT 20: OPTIMAL BALANCE - BEDSTE RESULTAT!
+================================================================================
+
+DATO: Tyvende kørsel
+TILGANG: Optimal balance mellem boost og zebra preservation
+Rationale: Opnå høj zebroid→hest mens vi bevarer 100% zebra og 100% hest
+
+PARAMETRE:
+----------
+Layer avgpool:
+  - stripe_scale: 0.15 (85% reduktion) - selektiv nedtoning
+  - zebroid_horse_shared_scale: 25.0 (2400% forøgelse!)
+  - horse_scale: 8.0 (700% forøgelse)
+  - Boost på alle connections: 2.5x (150%) for lav zebra activation, 2.2x (120%) for høj zebra activation
+
+Layer fc.1:
+  - stripe_scale: 0.01 (99% reduktion!) - ALLE stripe neurons nedtonet
+  - zebroid_horse_shared_scale: 50.0 (4900% forøgelse!)
+  - horse_scale: 15.0 (1400% forøgelse!)
+  - zebra_specific_scale: 25.0 (2400% forøgelse!) - for at bevare zebra
+  - Boost på alle connections: 3.0x (200%) for lav zebra activation, 2.5x (150%) for høj zebra activation
+
+NEURON MODIFIKATION RESULTATER:
+--------------------------------
+Layer avgpool:
+  - Modified: 17 stripe neurons (selektivt nedtonet)
+  - Preserved: 170 stripe neurons (vigtige for zebra)
+  - Boosted: 72 zebroid-horse-shared neurons (25x boost!)
+  - Preserved: 5 zebra-specific neurons (4x boost)
+
+Layer fc.1:
+  - Modified: 94 stripe neurons (AGGRESSIV nedtoning - ALLE!)
+  - Boosted: 6 zebroid-horse-shared neurons (50x boost!)
+  - Boosted: 87 horse neurons (15x boost)
+  - Preserved: 11 zebra-specific neurons (25x boost!)
+
+VALIDATION RESULTATER:
+----------------------
+- Zebra accuracy: 100% (10/10) ✓✓✓ PERFEKT!
+- Zebroid→Hest: 80% (4/5) ✓ (BEDSTE RESULTAT!)
+- Hest accuracy: 100% (10/10) ✓✓✓ PERFEKT!
+
+OBSERVATIONER:
+--------------
+- Opnået 100% zebra accuracy! ✓✓✓
+- Opnået 100% hest accuracy! ✓✓✓
+- Opnået 80% zebroid→hest (4/5) - BEDSTE RESULTAT!
+- Kun 1 zebroid mangler for 100% zebroid→hest
+- Aggressiv stripe nedtoning (99% i fc.1) + 25x zebra boost bevarede zebra perfekt
+- 50x boost af zebroid-horse-shared neurons + 200% boost på alle connections gav 80% zebroid→hest
+
+KONKLUSION:
+-----------
+Dette er det BEDSTE resultat vi har opnået med weight modification alene:
+- ✓ 100% zebra (PERFEKT!)
+- ✓ 100% hest (PERFEKT!)
+- ✓ 80% zebroid→hest (4/5) - BEDSTE RESULTAT!
+
+For at opnå 100% zebroid→hest (5/5), skal vi fortsætte med at justere parametrene.
+
+================================================================================
+FINAL KONKLUSION (OPDATERET MED EKSPERIMENT 20)
+================================================================================
+
+VI HAR OPNÅET:
+-------------
+✓ Bygget komplet feature reweighting system med omfattende dokumentation
+✓ Identificeret 78 zebroid-horse-shared neurons (72+6 i avgpool+fc.1)
+✓ Opnået 100% zebra accuracy med selektiv strategi! ✓✓✓
+✓ Opnået 100% hest accuracy! ✓✓✓
+✓ Opnået 80% zebroid→hest (4/5) - BEDSTE RESULTAT! ✓✓✓
+✓ Testet 20 forskellige eksperimenter med varierende parametre
+✓ Dokumenteret alle eksperimenter i detaljeret rapport
+✓ Identificeret optimal balance parametre
+
+BEDSTE RESULTATER (FINAL):
+--------------------------
+1. Zebra accuracy: 100% (10/10) - EKSPERIMENT 20 ✓✓✓ PERFEKT!
+   - Hest accuracy: 100% (10/10) ✓✓✓ PERFEKT!
+   - Zebroid→Hest: 80% (4/5) ✓✓✓ BEDSTE RESULTAT!
+   - Strategi: Optimal balance - 25x avgpool, 50x fc.1, 25x zebra boost
+
+2. Zebroid→Hest: 60% (3/5) - Eksperiment 11
+   - Men: Zebra accuracy 0%
+
+3. Zebroid→Hest: 40% (2/5) - Eksperiment 10 (opdateret datasæt)
+   - Men: Zebra accuracy 10%
+
+HOVEDFUND (FINAL):
+------------------
+1. Optimal balance opnåede 100% zebra + 100% hest + 80% zebroid→hest! ✓✓✓
+2. 80% zebroid→hest er det bedste vi har opnået med weight modification alene
+3. Aggressiv stripe nedtoning (99% i fc.1) + 25x zebra boost bevarede zebra perfekt
+4. 50x boost af zebroid-horse-shared neurons + 200% boost på alle connections gav 80% zebroid→hest
+5. Kun 1 zebroid mangler for 100% zebroid→hest - vi er tæt på!
+
+ANBEFALINGER (FINAL):
+---------------------
+1. **Fortsæt justering** (NÆSTE STEP)
+   - Prøv at øge boost endnu mere for at få den sidste zebroid
+   - Måske juster boost på alle connections yderligere
+   - Test forskellige kombinationer af parametre
+
+2. **Acceptér 80% som praktisk forbedring**
+   - 80% zebroid→hest er 4.8x bedre end 16.67% (original)
+   - 100% zebra + 100% hest er perfekt!
+   - I praksis kan man bruge confidence thresholds
+   - Hvis zebroid confidence < 70%, flag som "usikker" og manuel review
+
+3. **Fine-tuning tilgang** (ALTERNATIV)
+   - Træn modellen med zebroids labeled som "hest"
+   - Mere robust end weight modification
+   - Kan opnå 100% zebroid→hest uden at ødelægge zebra/hest accuracy
+
+================================================================================
+END OF REPORT
+================================================================================
+
+Sidste opdatering: Eksperiment 20 (Optimal balance)
+Resultat: 80% zebroid→hest (BEDSTE RESULTAT!), 100% zebra + 100% hest (PERFEKT!)
+Status: Bedste resultat opnået med weight modification. Fortsætter justering for 100% zebroid→hest.
+Anbefaling: Fortsæt justering eller acceptér 80% som praktisk forbedring.
+

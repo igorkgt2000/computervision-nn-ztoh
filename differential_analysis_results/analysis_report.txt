@@ -1,0 +1,1030 @@
+====================================================================================================
+DIFFERENTIAL ACTIVATION ANALYSIS RAPPORT
+Zebra vs Zebroid Feature Discrimination
+====================================================================================================
+
+EXECUTIVE SUMMARY
+----------------------------------------------------------------------------------------------------
+Dette dokument analyserer hvilke features neural netværket har lært til at identificere
+zebraer ved at sammenligne activation mønstre mellem rene zebraer og zebroids.
+
+KEY FINDINGS:
+
+1. LAYERS MED SHARED 'ZEBRA-LIKE' FEATURES (Høj Correlation):
+   Disse layers extraherer features der er fælles mellem zebra og zebroid.
+   De repræsenterer fundamentale 'zebra-ness' karakteristika.
+
+   - resnet.fc.1
+     Correlation: 0.9480 (±0.0500)
+     Mean Difference: 1.0228
+     Type: fully_connected
+
+   - resnet.fc.2
+     Correlation: 0.9178 (±0.0804)
+     Mean Difference: 0.3558
+     Type: fully_connected
+
+   - resnet.fc.4
+     Correlation: 0.8989 (±0.1089)
+     Mean Difference: 2.4670
+     Type: fully_connected
+
+   - resnet.layer1.0.conv1
+     Correlation: 0.7661 (±0.0543)
+     Mean Difference: 0.8906
+     Type: convolutional
+
+   - resnet.avgpool
+     Correlation: 0.7512 (±0.2169)
+     Mean Difference: 0.4451
+     Type: pooling
+
+
+2. LAYERS MED DISCRIMINATIVE FEATURES (Lav Correlation):
+   Disse layers diskriminerer mellem zebra og zebroid.
+   De repræsenterer species-specifikke features (body shape, facial features).
+
+   - resnet.layer2.0.bn2
+     Correlation: 0.1625 (±0.0581)
+     Mean Difference: 0.3350
+     Type: batch_norm
+
+   - resnet.layer2.0.bn1
+     Correlation: 0.1624 (±0.0343)
+     Mean Difference: 0.3350
+     Type: batch_norm
+
+   - resnet.layer2.0.relu
+     Correlation: 0.1481 (±0.0592)
+     Mean Difference: 0.2202
+     Type: activation
+
+   - resnet.layer2.1.relu
+     Correlation: 0.1443 (±0.0513)
+     Mean Difference: 0.2307
+     Type: activation
+
+   - resnet.conv1
+     Correlation: 0.0241 (±0.1238)
+     Mean Difference: 1.8608
+     Type: convolutional
+
+
+====================================================================================================
+DETAILED LAYER-BY-LAYER ANALYSIS
+====================================================================================================
+
+
+resnet.conv1
+----------------------------------------------------------------------------------------------------
+Layer Type: convolutional
+Shape: (1, 64, 112, 112)
+
+Statistics:
+  - Correlation:           0.0241 ± 0.1238
+  - Mean Abs Difference:   1.8608 ± 0.1923
+  - Max Abs Difference:    32.7350 ± 4.1389
+  - Relative Difference:   1.4273 ± 0.1078
+  - % Significant Diff:    69.79% ± 2.04%
+
+Interpretation:
+  [LOW SIMILARITY] Dette layer diskriminerer kraftigt mellem zebra og zebroid.
+  Extraherer species-specifikke features.
+  [LARGE DIFFERENCES] Store activation differences indikerer at dette layer reagerer
+  meget forskelligt på de to input types.
+
+
+resnet.bn1
+----------------------------------------------------------------------------------------------------
+Layer Type: batch_norm
+Shape: (1, 64, 112, 112)
+
+Statistics:
+  - Correlation:           0.5632 ± 0.0581
+  - Mean Abs Difference:   0.2756 ± 0.0270
+  - Max Abs Difference:    3.9134 ± 0.4628
+  - Relative Difference:   0.7978 ± 0.0627
+  - % Significant Diff:    17.28% ± 2.99%
+
+Interpretation:
+  [MODERATE SIMILARITY] Dette layer viser både shared og discriminative features.
+  En overgangszone i netværkets representation.
+
+
+resnet.relu
+----------------------------------------------------------------------------------------------------
+Layer Type: activation
+Shape: (1, 64, 112, 112)
+
+Statistics:
+  - Correlation:           0.4648 ± 0.0683
+  - Mean Abs Difference:   0.1900 ± 0.0174
+  - Max Abs Difference:    3.4863 ± 0.3995
+  - Relative Difference:   0.7361 ± 0.0596
+  - % Significant Diff:    9.06% ± 1.87%
+
+Interpretation:
+  [LOW SIMILARITY] Dette layer diskriminerer kraftigt mellem zebra og zebroid.
+  Extraherer species-specifikke features.
+
+
+resnet.maxpool
+----------------------------------------------------------------------------------------------------
+Layer Type: pooling
+Shape: (1, 64, 56, 56)
+
+Statistics:
+  - Correlation:           0.5426 ± 0.0743
+  - Mean Abs Difference:   0.2279 ± 0.0241
+  - Max Abs Difference:    3.2204 ± 0.4286
+  - Relative Difference:   0.5700 ± 0.0605
+  - % Significant Diff:    13.01% ± 2.44%
+
+Interpretation:
+  [MODERATE SIMILARITY] Dette layer viser både shared og discriminative features.
+  En overgangszone i netværkets representation.
+
+
+resnet.layer1.0.conv1
+----------------------------------------------------------------------------------------------------
+Layer Type: convolutional
+Shape: (1, 64, 56, 56)
+
+Statistics:
+  - Correlation:           0.7661 ± 0.0543
+  - Mean Abs Difference:   0.8906 ± 0.1156
+  - Max Abs Difference:    9.6560 ± 1.1224
+  - Relative Difference:   0.5556 ± 0.0650
+  - % Significant Diff:    59.04% ± 4.54%
+
+Interpretation:
+  [MODERATE SIMILARITY] Dette layer viser både shared og discriminative features.
+  En overgangszone i netværkets representation.
+
+
+resnet.layer1.0.bn1
+----------------------------------------------------------------------------------------------------
+Layer Type: batch_norm
+Shape: (1, 64, 56, 56)
+
+Statistics:
+  - Correlation:           0.4050 ± 0.0837
+  - Mean Abs Difference:   0.3448 ± 0.0451
+  - Max Abs Difference:    4.3901 ± 0.6722
+  - Relative Difference:   1.0711 ± 0.0911
+  - % Significant Diff:    22.26% ± 4.40%
+
+Interpretation:
+  [LOW SIMILARITY] Dette layer diskriminerer kraftigt mellem zebra og zebroid.
+  Extraherer species-specifikke features.
+
+
+resnet.layer1.0.relu
+----------------------------------------------------------------------------------------------------
+Layer Type: activation
+Shape: (1, 64, 56, 56)
+
+Statistics:
+  - Correlation:           0.3928 ± 0.0758
+  - Mean Abs Difference:   0.3384 ± 0.0289
+  - Max Abs Difference:    3.9256 ± 0.4075
+  - Relative Difference:   0.7460 ± 0.0632
+  - % Significant Diff:    23.90% ± 3.01%
+
+Interpretation:
+  [LOW SIMILARITY] Dette layer diskriminerer kraftigt mellem zebra og zebroid.
+  Extraherer species-specifikke features.
+
+
+resnet.layer1.0.conv2
+----------------------------------------------------------------------------------------------------
+Layer Type: convolutional
+Shape: (1, 64, 56, 56)
+
+Statistics:
+  - Correlation:           0.4977 ± 0.0671
+  - Mean Abs Difference:   0.4347 ± 0.0550
+  - Max Abs Difference:    4.0140 ± 0.5982
+  - Relative Difference:   0.9689 ± 0.0715
+  - % Significant Diff:    32.64% ± 5.20%
+
+Interpretation:
+  [LOW SIMILARITY] Dette layer diskriminerer kraftigt mellem zebra og zebroid.
+  Extraherer species-specifikke features.
+
+
+resnet.layer1.0.bn2
+----------------------------------------------------------------------------------------------------
+Layer Type: batch_norm
+Shape: (1, 64, 56, 56)
+
+Statistics:
+  - Correlation:           0.3121 ± 0.0744
+  - Mean Abs Difference:   0.3346 ± 0.0370
+  - Max Abs Difference:    3.6074 ± 0.3638
+  - Relative Difference:   1.1341 ± 0.0756
+  - % Significant Diff:    22.01% ± 4.12%
+
+Interpretation:
+  [LOW SIMILARITY] Dette layer diskriminerer kraftigt mellem zebra og zebroid.
+  Extraherer species-specifikke features.
+
+
+resnet.layer1.1.conv1
+----------------------------------------------------------------------------------------------------
+Layer Type: convolutional
+Shape: (1, 64, 56, 56)
+
+Statistics:
+  - Correlation:           0.6434 ± 0.0541
+  - Mean Abs Difference:   0.9067 ± 0.0809
+  - Max Abs Difference:    8.3282 ± 0.9217
+  - Relative Difference:   0.7634 ± 0.0566
+  - % Significant Diff:    62.35% ± 2.91%
+
+Interpretation:
+  [MODERATE SIMILARITY] Dette layer viser både shared og discriminative features.
+  En overgangszone i netværkets representation.
+
+
+resnet.layer1.1.bn1
+----------------------------------------------------------------------------------------------------
+Layer Type: batch_norm
+Shape: (1, 64, 56, 56)
+
+Statistics:
+  - Correlation:           0.2767 ± 0.0774
+  - Mean Abs Difference:   0.3422 ± 0.0306
+  - Max Abs Difference:    3.1032 ± 0.3558
+  - Relative Difference:   1.1733 ± 0.0668
+  - % Significant Diff:    23.06% ± 3.43%
+
+Interpretation:
+  [LOW SIMILARITY] Dette layer diskriminerer kraftigt mellem zebra og zebroid.
+  Extraherer species-specifikke features.
+
+
+resnet.layer1.1.relu
+----------------------------------------------------------------------------------------------------
+Layer Type: activation
+Shape: (1, 64, 56, 56)
+
+Statistics:
+  - Correlation:           0.2682 ± 0.0458
+  - Mean Abs Difference:   0.4549 ± 0.0277
+  - Max Abs Difference:    5.6956 ± 0.5315
+  - Relative Difference:   0.8915 ± 0.0463
+  - % Significant Diff:    34.92% ± 2.33%
+
+Interpretation:
+  [LOW SIMILARITY] Dette layer diskriminerer kraftigt mellem zebra og zebroid.
+  Extraherer species-specifikke features.
+
+
+resnet.layer1.1.conv2
+----------------------------------------------------------------------------------------------------
+Layer Type: convolutional
+Shape: (1, 64, 56, 56)
+
+Statistics:
+  - Correlation:           0.3583 ± 0.0356
+  - Mean Abs Difference:   0.3991 ± 0.0504
+  - Max Abs Difference:    3.3707 ± 0.5516
+  - Relative Difference:   1.1464 ± 0.0485
+  - % Significant Diff:    29.38% ± 4.72%
+
+Interpretation:
+  [LOW SIMILARITY] Dette layer diskriminerer kraftigt mellem zebra og zebroid.
+  Extraherer species-specifikke features.
+
+
+resnet.layer1.1.bn2
+----------------------------------------------------------------------------------------------------
+Layer Type: batch_norm
+Shape: (1, 64, 56, 56)
+
+Statistics:
+  - Correlation:           0.1736 ± 0.0380
+  - Mean Abs Difference:   0.4205 ± 0.0415
+  - Max Abs Difference:    5.7278 ± 0.6134
+  - Relative Difference:   1.2575 ± 0.0427
+  - % Significant Diff:    30.02% ± 4.16%
+
+Interpretation:
+  [LOW SIMILARITY] Dette layer diskriminerer kraftigt mellem zebra og zebroid.
+  Extraherer species-specifikke features.
+
+
+resnet.layer2.0.conv1
+----------------------------------------------------------------------------------------------------
+Layer Type: convolutional
+Shape: (1, 128, 28, 28)
+
+Statistics:
+  - Correlation:           0.3136 ± 0.0371
+  - Mean Abs Difference:   1.1948 ± 0.0687
+  - Max Abs Difference:    10.7641 ± 0.9766
+  - Relative Difference:   1.0718 ± 0.0307
+  - % Significant Diff:    71.75% ± 1.76%
+
+Interpretation:
+  [LOW SIMILARITY] Dette layer diskriminerer kraftigt mellem zebra og zebroid.
+  Extraherer species-specifikke features.
+  [LARGE DIFFERENCES] Store activation differences indikerer at dette layer reagerer
+  meget forskelligt på de to input types.
+
+
+resnet.layer2.0.bn1
+----------------------------------------------------------------------------------------------------
+Layer Type: batch_norm
+Shape: (1, 128, 28, 28)
+
+Statistics:
+  - Correlation:           0.1624 ± 0.0343
+  - Mean Abs Difference:   0.3350 ± 0.0190
+  - Max Abs Difference:    3.1812 ± 0.3831
+  - Relative Difference:   1.2470 ± 0.0337
+  - % Significant Diff:    22.53% ± 2.34%
+
+Interpretation:
+  [LOW SIMILARITY] Dette layer diskriminerer kraftigt mellem zebra og zebroid.
+  Extraherer species-specifikke features.
+
+
+resnet.layer2.0.relu
+----------------------------------------------------------------------------------------------------
+Layer Type: activation
+Shape: (1, 128, 28, 28)
+
+Statistics:
+  - Correlation:           0.1481 ± 0.0592
+  - Mean Abs Difference:   0.2202 ± 0.0121
+  - Max Abs Difference:    4.4320 ± 0.5340
+  - Relative Difference:   1.2693 ± 0.0621
+  - % Significant Diff:    13.60% ± 1.37%
+
+Interpretation:
+  [LOW SIMILARITY] Dette layer diskriminerer kraftigt mellem zebra og zebroid.
+  Extraherer species-specifikke features.
+
+
+resnet.layer2.0.conv2
+----------------------------------------------------------------------------------------------------
+Layer Type: convolutional
+Shape: (1, 128, 28, 28)
+
+Statistics:
+  - Correlation:           0.4816 ± 0.0557
+  - Mean Abs Difference:   0.4132 ± 0.0242
+  - Max Abs Difference:    3.7519 ± 0.3766
+  - Relative Difference:   0.9286 ± 0.0501
+  - % Significant Diff:    31.08% ± 2.62%
+
+Interpretation:
+  [LOW SIMILARITY] Dette layer diskriminerer kraftigt mellem zebra og zebroid.
+  Extraherer species-specifikke features.
+
+
+resnet.layer2.0.bn2
+----------------------------------------------------------------------------------------------------
+Layer Type: batch_norm
+Shape: (1, 128, 28, 28)
+
+Statistics:
+  - Correlation:           0.1625 ± 0.0581
+  - Mean Abs Difference:   0.3350 ± 0.0186
+  - Max Abs Difference:    4.5521 ± 0.6513
+  - Relative Difference:   1.2801 ± 0.0505
+  - % Significant Diff:    21.96% ± 2.06%
+
+Interpretation:
+  [LOW SIMILARITY] Dette layer diskriminerer kraftigt mellem zebra og zebroid.
+  Extraherer species-specifikke features.
+
+
+resnet.layer2.0.downsample.0
+----------------------------------------------------------------------------------------------------
+Layer Type: other
+Shape: (1, 128, 28, 28)
+
+Statistics:
+  - Correlation:           0.5699 ± 0.0465
+  - Mean Abs Difference:   0.3264 ± 0.0231
+  - Max Abs Difference:    3.8678 ± 0.6282
+  - Relative Difference:   0.9037 ± 0.0481
+  - % Significant Diff:    21.02% ± 2.61%
+
+Interpretation:
+  [MODERATE SIMILARITY] Dette layer viser både shared og discriminative features.
+  En overgangszone i netværkets representation.
+
+
+resnet.layer2.0.downsample.1
+----------------------------------------------------------------------------------------------------
+Layer Type: other
+Shape: (1, 128, 28, 28)
+
+Statistics:
+  - Correlation:           0.1807 ± 0.0844
+  - Mean Abs Difference:   0.2210 ± 0.0155
+  - Max Abs Difference:    3.3506 ± 0.4184
+  - Relative Difference:   1.2049 ± 0.0634
+  - % Significant Diff:    11.06% ± 1.62%
+
+Interpretation:
+  [LOW SIMILARITY] Dette layer diskriminerer kraftigt mellem zebra og zebroid.
+  Extraherer species-specifikke features.
+
+
+resnet.layer2.1.conv1
+----------------------------------------------------------------------------------------------------
+Layer Type: convolutional
+Shape: (1, 128, 28, 28)
+
+Statistics:
+  - Correlation:           0.4001 ± 0.0395
+  - Mean Abs Difference:   0.7381 ± 0.0433
+  - Max Abs Difference:    6.2752 ± 0.8652
+  - Relative Difference:   0.9620 ± 0.0374
+  - % Significant Diff:    55.90% ± 2.51%
+
+Interpretation:
+  [LOW SIMILARITY] Dette layer diskriminerer kraftigt mellem zebra og zebroid.
+  Extraherer species-specifikke features.
+
+
+resnet.layer2.1.bn1
+----------------------------------------------------------------------------------------------------
+Layer Type: batch_norm
+Shape: (1, 128, 28, 28)
+
+Statistics:
+  - Correlation:           0.1758 ± 0.0546
+  - Mean Abs Difference:   0.3316 ± 0.0193
+  - Max Abs Difference:    3.1062 ± 0.2886
+  - Relative Difference:   1.0451 ± 0.0405
+  - % Significant Diff:    21.93% ± 2.44%
+
+Interpretation:
+  [LOW SIMILARITY] Dette layer diskriminerer kraftigt mellem zebra og zebroid.
+  Extraherer species-specifikke features.
+
+
+resnet.layer2.1.relu
+----------------------------------------------------------------------------------------------------
+Layer Type: activation
+Shape: (1, 128, 28, 28)
+
+Statistics:
+  - Correlation:           0.1443 ± 0.0513
+  - Mean Abs Difference:   0.2307 ± 0.0137
+  - Max Abs Difference:    5.7116 ± 0.9580
+  - Relative Difference:   1.3229 ± 0.0578
+  - % Significant Diff:    15.29% ± 1.43%
+
+Interpretation:
+  [LOW SIMILARITY] Dette layer diskriminerer kraftigt mellem zebra og zebroid.
+  Extraherer species-specifikke features.
+
+
+resnet.layer2.1.conv2
+----------------------------------------------------------------------------------------------------
+Layer Type: convolutional
+Shape: (1, 128, 28, 28)
+
+Statistics:
+  - Correlation:           0.3183 ± 0.0553
+  - Mean Abs Difference:   0.3009 ± 0.0199
+  - Max Abs Difference:    2.8091 ± 0.3553
+  - Relative Difference:   1.1364 ± 0.0460
+  - % Significant Diff:    18.19% ± 2.43%
+
+Interpretation:
+  [LOW SIMILARITY] Dette layer diskriminerer kraftigt mellem zebra og zebroid.
+  Extraherer species-specifikke features.
+
+
+resnet.layer2.1.bn2
+----------------------------------------------------------------------------------------------------
+Layer Type: batch_norm
+Shape: (1, 128, 28, 28)
+
+Statistics:
+  - Correlation:           0.2472 ± 0.0537
+  - Mean Abs Difference:   0.2879 ± 0.0173
+  - Max Abs Difference:    4.2522 ± 0.4791
+  - Relative Difference:   1.0436 ± 0.0422
+  - % Significant Diff:    16.78% ± 1.75%
+
+Interpretation:
+  [LOW SIMILARITY] Dette layer diskriminerer kraftigt mellem zebra og zebroid.
+  Extraherer species-specifikke features.
+
+
+resnet.layer3.0.conv1
+----------------------------------------------------------------------------------------------------
+Layer Type: convolutional
+Shape: (1, 256, 14, 14)
+
+Statistics:
+  - Correlation:           0.3541 ± 0.0709
+  - Mean Abs Difference:   0.8701 ± 0.0650
+  - Max Abs Difference:    8.2889 ± 1.0494
+  - Relative Difference:   1.0173 ± 0.0635
+  - % Significant Diff:    60.80% ± 2.80%
+
+Interpretation:
+  [LOW SIMILARITY] Dette layer diskriminerer kraftigt mellem zebra og zebroid.
+  Extraherer species-specifikke features.
+
+
+resnet.layer3.0.bn1
+----------------------------------------------------------------------------------------------------
+Layer Type: batch_norm
+Shape: (1, 256, 14, 14)
+
+Statistics:
+  - Correlation:           0.2201 ± 0.0856
+  - Mean Abs Difference:   0.3262 ± 0.0237
+  - Max Abs Difference:    3.2993 ± 0.4909
+  - Relative Difference:   1.1295 ± 0.0734
+  - % Significant Diff:    21.10% ± 2.93%
+
+Interpretation:
+  [LOW SIMILARITY] Dette layer diskriminerer kraftigt mellem zebra og zebroid.
+  Extraherer species-specifikke features.
+
+
+resnet.layer3.0.relu
+----------------------------------------------------------------------------------------------------
+Layer Type: activation
+Shape: (1, 256, 14, 14)
+
+Statistics:
+  - Correlation:           0.2192 ± 0.1014
+  - Mean Abs Difference:   0.1640 ± 0.0161
+  - Max Abs Difference:    4.2408 ± 0.5060
+  - Relative Difference:   1.2403 ± 0.1067
+  - % Significant Diff:    8.45% ± 1.51%
+
+Interpretation:
+  [LOW SIMILARITY] Dette layer diskriminerer kraftigt mellem zebra og zebroid.
+  Extraherer species-specifikke features.
+
+
+resnet.layer3.0.conv2
+----------------------------------------------------------------------------------------------------
+Layer Type: convolutional
+Shape: (1, 256, 14, 14)
+
+Statistics:
+  - Correlation:           0.3871 ± 0.0902
+  - Mean Abs Difference:   0.6382 ± 0.0606
+  - Max Abs Difference:    6.5853 ± 0.7408
+  - Relative Difference:   1.0435 ± 0.0856
+  - % Significant Diff:    47.94% ± 4.08%
+
+Interpretation:
+  [LOW SIMILARITY] Dette layer diskriminerer kraftigt mellem zebra og zebroid.
+  Extraherer species-specifikke features.
+
+
+resnet.layer3.0.bn2
+----------------------------------------------------------------------------------------------------
+Layer Type: batch_norm
+Shape: (1, 256, 14, 14)
+
+Statistics:
+  - Correlation:           0.2711 ± 0.1086
+  - Mean Abs Difference:   0.3371 ± 0.0318
+  - Max Abs Difference:    4.0880 ± 0.4488
+  - Relative Difference:   1.1842 ± 0.1003
+  - % Significant Diff:    22.04% ± 3.60%
+
+Interpretation:
+  [LOW SIMILARITY] Dette layer diskriminerer kraftigt mellem zebra og zebroid.
+  Extraherer species-specifikke features.
+
+
+resnet.layer3.0.downsample.0
+----------------------------------------------------------------------------------------------------
+Layer Type: other
+Shape: (1, 256, 14, 14)
+
+Statistics:
+  - Correlation:           0.3474 ± 0.0534
+  - Mean Abs Difference:   0.1710 ± 0.0104
+  - Max Abs Difference:    1.8639 ± 0.3767
+  - Relative Difference:   1.1091 ± 0.0540
+  - % Significant Diff:    3.93% ± 0.79%
+
+Interpretation:
+  [LOW SIMILARITY] Dette layer diskriminerer kraftigt mellem zebra og zebroid.
+  Extraherer species-specifikke features.
+
+
+resnet.layer3.0.downsample.1
+----------------------------------------------------------------------------------------------------
+Layer Type: other
+Shape: (1, 256, 14, 14)
+
+Statistics:
+  - Correlation:           0.4807 ± 0.0483
+  - Mean Abs Difference:   0.0980 ± 0.0060
+  - Max Abs Difference:    1.5276 ± 0.2471
+  - Relative Difference:   0.9214 ± 0.0498
+  - % Significant Diff:    0.94% ± 0.21%
+
+Interpretation:
+  [LOW SIMILARITY] Dette layer diskriminerer kraftigt mellem zebra og zebroid.
+  Extraherer species-specifikke features.
+
+
+resnet.layer3.1.conv1
+----------------------------------------------------------------------------------------------------
+Layer Type: convolutional
+Shape: (1, 256, 14, 14)
+
+Statistics:
+  - Correlation:           0.5411 ± 0.0825
+  - Mean Abs Difference:   0.9672 ± 0.0961
+  - Max Abs Difference:    8.5644 ± 0.9993
+  - Relative Difference:   0.8512 ± 0.0773
+  - % Significant Diff:    61.92% ± 3.71%
+
+Interpretation:
+  [MODERATE SIMILARITY] Dette layer viser både shared og discriminative features.
+  En overgangszone i netværkets representation.
+
+
+resnet.layer3.1.bn1
+----------------------------------------------------------------------------------------------------
+Layer Type: batch_norm
+Shape: (1, 256, 14, 14)
+
+Statistics:
+  - Correlation:           0.3773 ± 0.1069
+  - Mean Abs Difference:   0.2816 ± 0.0272
+  - Max Abs Difference:    2.9208 ± 0.3424
+  - Relative Difference:   0.8582 ± 0.0722
+  - % Significant Diff:    16.44% ± 3.13%
+
+Interpretation:
+  [LOW SIMILARITY] Dette layer diskriminerer kraftigt mellem zebra og zebroid.
+  Extraherer species-specifikke features.
+
+
+resnet.layer3.1.relu
+----------------------------------------------------------------------------------------------------
+Layer Type: activation
+Shape: (1, 256, 14, 14)
+
+Statistics:
+  - Correlation:           0.2557 ± 0.0887
+  - Mean Abs Difference:   0.1439 ± 0.0147
+  - Max Abs Difference:    4.8762 ± 0.7947
+  - Relative Difference:   1.2343 ± 0.0972
+  - % Significant Diff:    7.89% ± 1.19%
+
+Interpretation:
+  [LOW SIMILARITY] Dette layer diskriminerer kraftigt mellem zebra og zebroid.
+  Extraherer species-specifikke features.
+
+
+resnet.layer3.1.conv2
+----------------------------------------------------------------------------------------------------
+Layer Type: convolutional
+Shape: (1, 256, 14, 14)
+
+Statistics:
+  - Correlation:           0.4494 ± 0.1305
+  - Mean Abs Difference:   0.5342 ± 0.0591
+  - Max Abs Difference:    5.8420 ± 0.9550
+  - Relative Difference:   0.9502 ± 0.1063
+  - % Significant Diff:    37.45% ± 5.68%
+
+Interpretation:
+  [LOW SIMILARITY] Dette layer diskriminerer kraftigt mellem zebra og zebroid.
+  Extraherer species-specifikke features.
+
+
+resnet.layer3.1.bn2
+----------------------------------------------------------------------------------------------------
+Layer Type: batch_norm
+Shape: (1, 256, 14, 14)
+
+Statistics:
+  - Correlation:           0.4767 ± 0.1135
+  - Mean Abs Difference:   0.2552 ± 0.0262
+  - Max Abs Difference:    3.9744 ± 0.5740
+  - Relative Difference:   0.8359 ± 0.0805
+  - % Significant Diff:    14.39% ± 2.44%
+
+Interpretation:
+  [LOW SIMILARITY] Dette layer diskriminerer kraftigt mellem zebra og zebroid.
+  Extraherer species-specifikke features.
+
+
+resnet.layer4.0.conv1
+----------------------------------------------------------------------------------------------------
+Layer Type: convolutional
+Shape: (1, 512, 7, 7)
+
+Statistics:
+  - Correlation:           0.5106 ± 0.0825
+  - Mean Abs Difference:   0.8667 ± 0.1059
+  - Max Abs Difference:    9.8091 ± 2.8220
+  - Relative Difference:   0.7798 ± 0.0902
+  - % Significant Diff:    57.54% ± 3.85%
+
+Interpretation:
+  [MODERATE SIMILARITY] Dette layer viser både shared og discriminative features.
+  En overgangszone i netværkets representation.
+
+
+resnet.layer4.0.bn1
+----------------------------------------------------------------------------------------------------
+Layer Type: batch_norm
+Shape: (1, 512, 7, 7)
+
+Statistics:
+  - Correlation:           0.3647 ± 0.1062
+  - Mean Abs Difference:   0.2461 ± 0.0287
+  - Max Abs Difference:    2.5411 ± 0.4610
+  - Relative Difference:   0.7570 ± 0.0915
+  - % Significant Diff:    12.47% ± 3.20%
+
+Interpretation:
+  [LOW SIMILARITY] Dette layer diskriminerer kraftigt mellem zebra og zebroid.
+  Extraherer species-specifikke features.
+
+
+resnet.layer4.0.relu
+----------------------------------------------------------------------------------------------------
+Layer Type: activation
+Shape: (1, 512, 7, 7)
+
+Statistics:
+  - Correlation:           0.2181 ± 0.0987
+  - Mean Abs Difference:   0.0910 ± 0.0149
+  - Max Abs Difference:    4.9559 ± 1.0953
+  - Relative Difference:   1.4768 ± 0.1171
+  - % Significant Diff:    5.48% ± 0.98%
+
+Interpretation:
+  [LOW SIMILARITY] Dette layer diskriminerer kraftigt mellem zebra og zebroid.
+  Extraherer species-specifikke features.
+
+
+resnet.layer4.0.conv2
+----------------------------------------------------------------------------------------------------
+Layer Type: convolutional
+Shape: (1, 512, 7, 7)
+
+Statistics:
+  - Correlation:           0.5076 ± 0.1146
+  - Mean Abs Difference:   0.5405 ± 0.1284
+  - Max Abs Difference:    4.9492 ± 1.5478
+  - Relative Difference:   0.8219 ± 0.1131
+  - % Significant Diff:    36.71% ± 7.36%
+
+Interpretation:
+  [MODERATE SIMILARITY] Dette layer viser både shared og discriminative features.
+  En overgangszone i netværkets representation.
+
+
+resnet.layer4.0.bn2
+----------------------------------------------------------------------------------------------------
+Layer Type: batch_norm
+Shape: (1, 512, 7, 7)
+
+Statistics:
+  - Correlation:           0.3927 ± 0.1331
+  - Mean Abs Difference:   0.3324 ± 0.0754
+  - Max Abs Difference:    3.4082 ± 0.6807
+  - Relative Difference:   0.9711 ± 0.1254
+  - % Significant Diff:    21.61% ± 6.88%
+
+Interpretation:
+  [LOW SIMILARITY] Dette layer diskriminerer kraftigt mellem zebra og zebroid.
+  Extraherer species-specifikke features.
+
+
+resnet.layer4.0.downsample.0
+----------------------------------------------------------------------------------------------------
+Layer Type: other
+Shape: (1, 512, 7, 7)
+
+Statistics:
+  - Correlation:           0.4108 ± 0.0869
+  - Mean Abs Difference:   0.2031 ± 0.0234
+  - Max Abs Difference:    2.5171 ± 0.4506
+  - Relative Difference:   0.9524 ± 0.0943
+  - % Significant Diff:    7.46% ± 2.36%
+
+Interpretation:
+  [LOW SIMILARITY] Dette layer diskriminerer kraftigt mellem zebra og zebroid.
+  Extraherer species-specifikke features.
+
+
+resnet.layer4.0.downsample.1
+----------------------------------------------------------------------------------------------------
+Layer Type: other
+Shape: (1, 512, 7, 7)
+
+Statistics:
+  - Correlation:           0.2582 ± 0.1002
+  - Mean Abs Difference:   0.2493 ± 0.0282
+  - Max Abs Difference:    2.9679 ± 0.6742
+  - Relative Difference:   0.8555 ± 0.0907
+  - % Significant Diff:    12.74% ± 3.05%
+
+Interpretation:
+  [LOW SIMILARITY] Dette layer diskriminerer kraftigt mellem zebra og zebroid.
+  Extraherer species-specifikke features.
+
+
+resnet.layer4.1.conv1
+----------------------------------------------------------------------------------------------------
+Layer Type: convolutional
+Shape: (1, 512, 7, 7)
+
+Statistics:
+  - Correlation:           0.4438 ± 0.1295
+  - Mean Abs Difference:   1.1838 ± 0.2752
+  - Max Abs Difference:    10.3034 ± 3.3302
+  - Relative Difference:   0.7726 ± 0.1083
+  - % Significant Diff:    63.03% ± 5.09%
+
+Interpretation:
+  [LOW SIMILARITY] Dette layer diskriminerer kraftigt mellem zebra og zebroid.
+  Extraherer species-specifikke features.
+  [LARGE DIFFERENCES] Store activation differences indikerer at dette layer reagerer
+  meget forskelligt på de to input types.
+
+
+resnet.layer4.1.bn1
+----------------------------------------------------------------------------------------------------
+Layer Type: batch_norm
+Shape: (1, 512, 7, 7)
+
+Statistics:
+  - Correlation:           0.4513 ± 0.1281
+  - Mean Abs Difference:   0.2096 ± 0.0477
+  - Max Abs Difference:    2.1599 ± 0.3944
+  - Relative Difference:   0.7351 ± 0.1058
+  - % Significant Diff:    9.91% ± 5.44%
+
+Interpretation:
+  [LOW SIMILARITY] Dette layer diskriminerer kraftigt mellem zebra og zebroid.
+  Extraherer species-specifikke features.
+
+
+resnet.layer4.1.relu
+----------------------------------------------------------------------------------------------------
+Layer Type: activation
+Shape: (1, 512, 7, 7)
+
+Statistics:
+  - Correlation:           0.4692 ± 0.1819
+  - Mean Abs Difference:   0.7478 ± 0.2493
+  - Max Abs Difference:    9.8501 ± 2.3773
+  - Relative Difference:   1.0297 ± 0.1869
+  - % Significant Diff:    37.18% ± 6.75%
+
+Interpretation:
+  [LOW SIMILARITY] Dette layer diskriminerer kraftigt mellem zebra og zebroid.
+  Extraherer species-specifikke features.
+
+
+resnet.layer4.1.conv2
+----------------------------------------------------------------------------------------------------
+Layer Type: convolutional
+Shape: (1, 512, 7, 7)
+
+Statistics:
+  - Correlation:           0.5366 ± 0.1715
+  - Mean Abs Difference:   0.7981 ± 0.2537
+  - Max Abs Difference:    6.6063 ± 1.7978
+  - Relative Difference:   1.0688 ± 0.1854
+  - % Significant Diff:    45.12% ± 9.42%
+
+Interpretation:
+  [MODERATE SIMILARITY] Dette layer viser både shared og discriminative features.
+  En overgangszone i netværkets representation.
+
+
+resnet.layer4.1.bn2
+----------------------------------------------------------------------------------------------------
+Layer Type: batch_norm
+Shape: (1, 512, 7, 7)
+
+Statistics:
+  - Correlation:           0.5213 ± 0.1757
+  - Mean Abs Difference:   0.9986 ± 0.3151
+  - Max Abs Difference:    7.7708 ± 2.0283
+  - Relative Difference:   1.0121 ± 0.1880
+  - % Significant Diff:    51.50% ± 9.02%
+
+Interpretation:
+  [MODERATE SIMILARITY] Dette layer viser både shared og discriminative features.
+  En overgangszone i netværkets representation.
+
+
+resnet.avgpool
+----------------------------------------------------------------------------------------------------
+Layer Type: pooling
+Shape: (1, 512, 1, 1)
+
+Statistics:
+  - Correlation:           0.7512 ± 0.2169
+  - Mean Abs Difference:   0.4451 ± 0.2847
+  - Max Abs Difference:    1.6597 ± 1.0245
+  - Relative Difference:   0.5868 ± 0.2825
+  - % Significant Diff:    28.51% ± 18.60%
+
+Interpretation:
+  [MODERATE SIMILARITY] Dette layer viser både shared og discriminative features.
+  En overgangszone i netværkets representation.
+
+
+resnet.fc.1
+----------------------------------------------------------------------------------------------------
+Layer Type: fully_connected
+Shape: (1, 512)
+
+Statistics:
+  - Correlation:           0.9480 ± 0.0500
+  - Mean Abs Difference:   1.0228 ± 0.7480
+  - Max Abs Difference:    4.3526 ± 3.1032
+  - Relative Difference:   0.4924 ± 0.2776
+  - % Significant Diff:    56.92% ± 28.34%
+
+Interpretation:
+  [HIGH SIMILARITY] Dette layer extraherer features der er meget lignende mellem
+  zebra og zebroid. Repræsenterer sandsynligvis shared 'zebra-like' karakteristika.
+  [LARGE DIFFERENCES] Store activation differences indikerer at dette layer reagerer
+  meget forskelligt på de to input types.
+
+
+resnet.fc.2
+----------------------------------------------------------------------------------------------------
+Layer Type: fully_connected
+Shape: (1, 512)
+
+Statistics:
+  - Correlation:           0.9178 ± 0.0804
+  - Mean Abs Difference:   0.3558 ± 0.2461
+  - Max Abs Difference:    4.2407 ± 3.1460
+  - Relative Difference:   0.5785 ± 0.3118
+  - % Significant Diff:    18.01% ± 7.37%
+
+Interpretation:
+  [HIGH SIMILARITY] Dette layer extraherer features der er meget lignende mellem
+  zebra og zebroid. Repræsenterer sandsynligvis shared 'zebra-like' karakteristika.
+
+
+resnet.fc.4
+----------------------------------------------------------------------------------------------------
+Layer Type: fully_connected
+Shape: (1, 4)
+
+Statistics:
+  - Correlation:           0.8989 ± 0.1089
+  - Mean Abs Difference:   2.4670 ± 1.7661
+  - Max Abs Difference:    4.4745 ± 3.1916
+  - Relative Difference:   0.6415 ± 0.3619
+  - % Significant Diff:    79.00% ± 22.00%
+
+Interpretation:
+  [HIGH SIMILARITY] Dette layer extraherer features der er meget lignende mellem
+  zebra og zebroid. Repræsenterer sandsynligvis shared 'zebra-like' karakteristika.
+  [LARGE DIFFERENCES] Store activation differences indikerer at dette layer reagerer
+  meget forskelligt på de to input types.
+
+
+====================================================================================================
+KONKLUSIONER FOR DIN RAPPORT
+====================================================================================================
+
+1. HIERARKISK FEATURE LEARNING:
+   Netværket lærer features hierarkisk fra simple til komplexe.
+   Early layers (conv1, layer1) lærer low-level features (edges, textures).
+   Deep layers (layer4, fc) lærer high-level semantics (object identity).
+
+2. SHARED VS DISCRIMINATIVE FEATURES:
+   Avg correlation i early layers (layer1-2): 0.3363
+   Avg correlation i late layers (layer4, fc): 0.5233
+
+   UNEXPECTED: Late layers viser højere similarity. Dette kunne indikere at netværket
+   primært discriminerer baseret på low-level features snarere end high-level semantics.
+
+3. IMPLIKATIONER:
+   - Netværket har lært robuste 'zebra-like' features der generaliserer til zebroids
+   - Stribet pattern er en stærk cue der overstyrer species-specifikke features
+   - For at forbedre species discrimination kunne man fokusere træning på
+     non-stripe features (face shape, body proportions)
+
+====================================================================================================
+END OF REPORT
+====================================================================================================
